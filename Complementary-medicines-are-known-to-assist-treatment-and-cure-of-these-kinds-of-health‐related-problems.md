@@ -2,7 +2,10 @@
 - [Acupunture](https://en.wikipedia.org/wiki/Acupuncture)
 - [Reiki Therapy](https://en.wikipedia.org/wiki/Reiki)
 
-See a list of useful links for more information. <br>
+See a list of useful links for more information. 
+https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Useful-Links
+
+<br>
 Stay safe.
 
 <p align="center">
