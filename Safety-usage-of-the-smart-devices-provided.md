@@ -1,3 +1,10 @@
+[PCB-Prototyping-Catalogue](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue)  >>   [Home-Automation](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Home-Automation)  >>  [Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)
+
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 22-06-2024
+</p>
+
 The smart safety & health solutions available below, are for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks.  
 
 <p align="center">
