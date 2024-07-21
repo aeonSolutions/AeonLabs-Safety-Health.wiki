@@ -100,9 +100,11 @@ Complementary medicines known to assist treatment and cure of these kinds of hea
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
 
 <br>
+### Visual Signs  of a Wireless Invisible Aggression 
+[continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Visual-Signs--of-a-Wireless-Invisible-Aggression)
 
-### Knonw symptoms of a wireless aggression
-[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Knonw-symptoms-of-a-wireless-aggression)....
+### Known Symptoms of Wireless Aggression
+[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Knonw-symptoms-of-a-wireless-aggression)...
 
 ### Known Medical Conditions with Root Cause Some Type of Wireless Aggression
 View a list of Known Medical Conditions related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
