@@ -7,6 +7,16 @@ Last update: 21-07-2024
 
 <div align="justify">
 
+### Cutaneous Eruptions
+ [TdDo]
+
+# 
+
+### Gray Hair
+[ToDo]
+
+#
+
 ### [Filaggrin Deficiency](https://en.wikipedia.org/wiki/Filaggrin)
 Filaggrin deficiency can result in a damaged, sensitive, and 'leaky' skin barrier that allows higher than normal water loss (which can lead to dry, scaly skin), as well as allowing harmful substances to get through the epidermis, where they can trigger responses from itchiness to extra dry, sensitive skin and allergies.
 
@@ -18,6 +28,21 @@ Electromagnetic aggressive environments are known to cause skin wear and even sk
   </a> <br>
    <sup> Click on the photo to zoom</sup>
 </p>
+
+#
+
+### Localized Extreme Muscle Tension
+[ToDo]
+
+#
+
+### Pressure-Like Sensation Around the Ears
+[ToDo]
+
+#
+
+### Localized Patches of Skin Abrasion
+[ToDo]
 
 #
 
