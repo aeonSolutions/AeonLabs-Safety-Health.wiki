@@ -103,3 +103,6 @@ Complementary medicines known to assist treatment and cure of these kinds of hea
 
 ### Important Publications
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
+
+### Known Medical Conditions with Root Cause Some Type of Wireless Aggression
+View a list of Known Medical Conditions related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
