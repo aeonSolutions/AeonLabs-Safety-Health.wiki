@@ -26,6 +26,20 @@ Electromagnetic aggressive environments are known to damage hair in a person's b
 
 #
 
+### Herpes
+[ToDo]
+
+Electromagnetic aggressive environments are known to create the necessary conditions for the medical condition "Herpes" to appear in a person's body. View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
+
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/herpes.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/herpes.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
+#
+
 ### [Filaggrin Deficiency](https://en.wikipedia.org/wiki/Filaggrin)
 Filaggrin deficiency can result in a damaged, sensitive, and 'leaky' skin barrier that allows higher than normal water loss (which can lead to dry, scaly skin), as well as allowing harmful substances to get through the epidermis, where they can trigger responses from itchiness to extra dry, sensitive skin and allergies.
 
