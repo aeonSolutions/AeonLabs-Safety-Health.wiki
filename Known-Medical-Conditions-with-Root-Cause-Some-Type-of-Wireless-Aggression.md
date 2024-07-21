@@ -12,6 +12,13 @@ Filaggrin deficiency can result in a damaged, sensitive, and 'leaky' skin barrie
 
 Electromagnetic aggressive environments are known to cause skin wear and even skin damage to the point of creating the necessary conditions for the appearance of this medical condition known as "Filaggrin Deficiency". View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information. 
 
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/Filiggrin%20deficiency.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/Filiggrin%20deficiency.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
 #
 
 </div>
