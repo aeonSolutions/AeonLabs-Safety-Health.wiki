@@ -79,11 +79,6 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 
 <br>
 
-### Knonw symptoms of a wireless aggression
-[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Knonw-symptoms-of-a-wireless-aggression)....
-
-<br>
-
 ### Where to complaint, where to report
 If you are a Portuguese citizen can raise a complaint on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH). 
 
@@ -103,6 +98,11 @@ Complementary medicines known to assist treatment and cure of these kinds of hea
 
 ### Important Publications
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
+
+<br>
+
+### Knonw symptoms of a wireless aggression
+[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Knonw-symptoms-of-a-wireless-aggression)....
 
 ### Known Medical Conditions with Root Cause Some Type of Wireless Aggression
 View a list of Known Medical Conditions related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
