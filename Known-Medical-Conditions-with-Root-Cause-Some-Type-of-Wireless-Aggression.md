@@ -100,4 +100,18 @@ Electromagnetic aggressive environments are known to cause sting-like pain in a 
 
 #
 
+### Roten Teeth and Broken Teeth 
+[ToDo]
+
+Electromagnetic aggressive environments are known to cause rotten teeth in a person's body. View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
+
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/rotten_teeth.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/rotten_teeth.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
+#
+
 </div>
