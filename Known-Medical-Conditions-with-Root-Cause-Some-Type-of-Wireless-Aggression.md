@@ -8,7 +8,7 @@ Last update: 21-07-2024
 <div align="justify">
 
 ### Cutaneous Eruptions
- [TdDo]
+ [ToDo]
 
 # 
 
