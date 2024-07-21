@@ -100,6 +100,7 @@ Complementary medicines known to assist treatment and cure of these kinds of hea
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
 
 <br>
+
 ### Visual Signs  of a Wireless Invisible Aggression 
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Visual-Signs--of-a-Wireless-Invisible-Aggression)
 
