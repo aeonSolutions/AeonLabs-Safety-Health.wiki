@@ -98,4 +98,8 @@ Complementary medicines known to assist treatment and cure of these kinds of hea
 
 ### Commerical Health-related wearables
 [Continue reading here....](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables)
+
 <br>
+
+### Important Publications
+View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
