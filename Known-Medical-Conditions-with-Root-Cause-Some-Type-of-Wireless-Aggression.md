@@ -15,6 +15,8 @@ Last update: 21-07-2024
 ### Gray Hair
 [ToDo]
 
+Electromagnetic aggressive environments are known to damage hair in a person's body. View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
+
 #
 
 ### [Filaggrin Deficiency](https://en.wikipedia.org/wiki/Filaggrin)
@@ -34,10 +36,14 @@ Electromagnetic aggressive environments are known to cause skin wear and even sk
 ### Localized Extreme Muscle Tension
 [ToDo]
 
+Electromagnetic aggressive environments are known to cause extreme muscle tension in a person's body. View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
+
 #
 
 ### Pressure-Like Sensation Around the Ears
 [ToDo]
+
+Electromagnetic aggressive environments are known to cause pressure-like sensation and even pressure-like pain in a person's body. View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
 
 #
 
@@ -48,6 +54,8 @@ Electromagnetic aggressive environments are known to cause skin wear and even sk
 
 ### Localized Sting-Like Pain 
 [ToDo]
+
+Electromagnetic aggressive environments are known to cause sting-like pain in a person's body. View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
 
 #
 
