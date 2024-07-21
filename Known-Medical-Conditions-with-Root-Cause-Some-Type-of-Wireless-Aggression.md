@@ -78,6 +78,13 @@ Electromagnetic aggressive environments are known to cause pressure-like sensati
 ### Localized Patches of Skin Abrasion
 [ToDo]
 
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/skin_abbrasion_chest.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/skin_abbrasion_chest.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
 #
 
 ### Localized Sting-Like Pain 
