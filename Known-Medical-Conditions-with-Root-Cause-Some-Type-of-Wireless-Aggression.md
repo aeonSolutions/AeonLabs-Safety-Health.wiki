@@ -17,6 +17,13 @@ Last update: 21-07-2024
 
 Electromagnetic aggressive environments are known to damage hair in a person's body. View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
 
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/gray_hair.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/gray_hair.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
 #
 
 ### [Filaggrin Deficiency](https://en.wikipedia.org/wiki/Filaggrin)
