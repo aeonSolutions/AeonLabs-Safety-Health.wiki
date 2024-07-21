@@ -25,6 +25,12 @@ Electromagnetic aggressive environments are known to damage hair in a person's b
 </p>
 
 #
+### Hair Loss
+[ToDo]
+
+Electromagnetic aggressive environments are known to create the necessary conditions for the medical condition known as "Hair Loss". View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
+
+#
 
 ### Herpes
 [ToDo]
