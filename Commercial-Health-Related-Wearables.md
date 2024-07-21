@@ -20,8 +20,8 @@ The accuracy of the smartwatch is not the most important requirement. What is im
 - Smartwatches are mainly electronic devices and are prone to electromagnetic and even photonic interference., causing temporary malfunction and incorrect sensor measurements. This is expected for this kind of device. Therefore, it is important for the user to be willing to learn and document all errors a smartwatch may produce when collecting sensor measurements and append it to any kind of abnormal event it may be happening, simply because it is, most likely, a result of some kind of wireless aggression.
 
 ### 2023 Medical Grade Smart Watch 
-<sup> [Buy one here](https://s.click.aliexpress.com/e/_DdOPKhh) </sup>
-This smartwatch is able to detect some types of wireless aggressions....
+<sup> [Buy one here](https://s.click.aliexpress.com/e/_DdOPKhh) </sup> <br>
+This smartwatch is able to detect some types of wireless aggressions although not part of the functionalities its functionalities and therefore it does not synchronize such information to the mobile App. Still, it will raise a warning with a beep every time an aggression is made in the vicinity where the smartwatch is. 
 
 <p align="center">
   <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/smartwatch_abnormalities_in_health.jpg">
