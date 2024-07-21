@@ -1,4 +1,4 @@
-[Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)  >> Important Publications
+[Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)  >> Commercial Health Related Wearables
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
