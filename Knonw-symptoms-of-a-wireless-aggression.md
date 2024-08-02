@@ -7,8 +7,8 @@ Last update: 2-08-2024
 
 The omnipresence of electrical appliances in our daily life is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Some studies have uncovered statistical correlations, but fail to explain the causal link. When in doubt, the precautionary principle is applied[1]. 
 
-### [Biological effects and harmful effects](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#biological-effects-and-harmful-effects)
-The biological effects of non-ionizing electromagnetic fields on our body are not necessarily harmful to health. 
+### [Biological effects and harmful effects](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#biological-effects-and-harmful-effects) <sup>[1]</sup>
+The biological effects of non-ionizing electromagnetic fields on our bodies are not necessarily harmful to health. 
 
 A biological effect is often the simple expression of a spontaneous regulation of the body in response to an external stimulation: for example, the skin reddens on contact with the cold and the ear warms up in contact with the phone.  
 
@@ -16,7 +16,7 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 
 <br>
 
-### [Extremely low frequencies (ELF)](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#extremely-low-frequencies-elf-)
+### [Extremely low frequencies (ELF)](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#extremely-low-frequencies-elf-)<sup>[1]</sup>
 The lower the frequencies, the greater the differences between the electric field and the magnetic field. 
 
 The electric field does not pass through the body (or to only a slight degree) and can easily be blocked by a wall, vegetation, etc.
@@ -32,14 +32,14 @@ The effects of the magnetic field on high-voltage power lines are more controver
 
 <br>
 
-### [Low frequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#low-frequencies)
+### [Low frequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#low-frequencies)<sup>[1]</sup>
 At low frequencies, electric and magnetic fields generate low-intensity currents that flow around the body, called “induced currents”. 
 
-These currents are already naturally present in the body. But beyond a certain intensity, much higher than is common in our daily life, the induced currents can cause the stimulation of excitable tissues (flash of light, contraction of the muscles etc.). 
+These currents are already naturally present in the body. But beyond a certain intensity, much higher than is common in our daily life, the induced currents can cause the stimulation of excitable tissues (flash of light, contraction of the muscles, etc.). 
 
 <br>
 
-### [Radiofrequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#radiofrequencies)
+### [Radiofrequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#radiofrequencies)<sup>[1]</sup>
 The electromagnetic fields of radio frequencies can have a thermal effect: the body absorbs radio waves that it converts into heat. 
 
 The magnitude used to represent energy to heat conversion is the Specific Absorption Rate (SAR) which is expressed in Watt/kg.
@@ -48,7 +48,7 @@ These thermal effects above 4W/kg can be harmful. The onset of the thermal effec
 
 <br>
 
-### [Ionizing radiation](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#ionizing-radiation)
+### [Ionizing radiation](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#ionizing-radiation)<sup>[1]</sup>
 Ionizing radiation damages tissues and organs depending on the [dose received or absorbed (Gy)](https://www.sciensano.be/fr/sujets-sante/champs-electromagnetiques-incl-ionisants-en-non-ionisants).
 
 Beyond certain thresholds, ionizing radiation can alter the functioning of tissues and organs and produce acute effects:
@@ -64,7 +64,7 @@ The damage depends on the type of radiation and the sensitivity of the different
 
 <br>
 
-### [Electromagnetic hypersensitivity](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#electromagnetic-hypersensitivity)
+### [Electromagnetic hypersensitivity](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#electromagnetic-hypersensitivity)<sup>[1]</sup>
 Electrohypersensitive people complain of symptoms that they attribute to the proximity or use of equipment generating electromagnetic fields of different frequencies (low frequency and radio frequency range). The reported symptoms are very diverse, such as headaches, tiredness, sleep, digestion, concentration and memory problems, anxiety and depressive tendencies, cardiac arrhythmia, muscle pain…
 
 To date, there is no specific profile of symptoms that allows a diagnosis. The symptoms can be similar to other disorders or diseases and are frequently encountered in the general population.
