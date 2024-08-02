@@ -23,11 +23,12 @@ The electric field does not pass through the body (or to only a slight degree) a
 
 Near a high-voltage power line, we can observe some sensations that are related to the electric field:
 
-superficial tickling of the skin
-tingling
-slight electric shocks (when touching a metal object near a high-voltage power line)
-crackling noise (when it is raining near a high-voltage power line).
-The effects of the magnetic field of high voltage power lines are more controversial. A low but prolonged exposure may increase the risk of childhood leukemia without any biological mechanism having been demonstrated to date. In fact, there is currently no scientific consensus on the causal links between ELF electromagnetic fields and childhood leukemia.
+- superficial tickling of the skin
+- tingling
+- slight electric shocks (when touching a metal object near a high-voltage power line)
+- crackling noise (when it is raining near a high-voltage power line).
+
+The effects of the magnetic field on high-voltage power lines are more controversial. A low but prolonged exposure may increase the risk of childhood leukemia without any biological mechanism having been demonstrated to date. In fact, there is currently no scientific consensus on the causal links between ELF electromagnetic fields and childhood leukemia.
 
 <br>
 
@@ -38,7 +39,7 @@ These currents are already naturally present in the body. But beyond a certain i
 
 <br>
 
-[Radiofrequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#radiofrequencies)
+### [Radiofrequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#radiofrequencies)
 The electromagnetic fields of radio frequencies can have a thermal effect: the body absorbs radio waves that it converts into heat. 
 
 The magnitude used to represent energy to heat conversion is the Specific Absorption Rate (SAR) which is expressed in Watt/kg.
@@ -47,15 +48,16 @@ These thermal effects above 4W/kg can be harmful. The onset of the thermal effec
 
 <br>
 
-[Ionizing radiation](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#ionizing-radiation)
+### [Ionizing radiation](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#ionizing-radiation)
 Ionizing radiation damages tissues and organs depending on the [dose received or absorbed (Gy)](https://www.sciensano.be/fr/sujets-sante/champs-electromagnetiques-incl-ionisants-en-non-ionisants).
 
 Beyond certain thresholds, ionizing radiation can alter the functioning of tissues and organs and produce acute effects:
 
-rash
-hair loss
-radiological burns
-acute radiation syndrome. 
+- rash
+- hair loss
+- radiological burns
+- acute radiation syndrome. 
+
 The threshold for the occurrence of [acute radiation syndrome(link is external)](http://www.greenfacts.org/fr/glossaire/pqrs/syndrome-irradiation-aigue.htm) is around 1 Sv.
 
 The damage depends on the type of radiation and the sensitivity of the different tissues and organs. As ionizing radiation increases, the dangers also increase.
@@ -71,13 +73,15 @@ The majority of exposure studies conducted to date have not demonstrated a causa
 
 <br>
 
-**Thermo and hygrometer imbalances**
+### Thermo and hygrometer imbalances
 - Extreme localized muscle tension
 - Extremely localized muscle relaxation
   
 Thermo and hygrometer imbalances require immediate wear of protective clothes regardless of weather or season. in particular, wearing a winter polar jacket (impermeable) during all times the aggression is happening and until the victim's body starts to be hot and comfortable to the point of showing a pink face.  The author recommends one from the "North Face" brand or with equal thermal and hygrometic properties. 
 
-**Tinnitus and Insomnias** <br>
+<br>
+
+### Tinnitus and Insomnias
 Tinnitus is the term for hearing sounds that come from inside your body, rather than from an outside source. It's often described as “ringing in the ears”, although several sounds can be heard, including buzzing. humming. grinding. It’s often described as “ringing in the ears”, although several sounds can be heard, including:
 - buzzing
 - humming
