@@ -115,6 +115,8 @@ If you are a Portuguese citizen, only on the [Portuguese army website](https://c
 - Time and date of the event
 - Full location details ( if possible include GPS coordinates) 
 
+To this date, sending a live stream of data to the authorities and law enforcement is not possible. There's no API made available. As a temporary solution, I advise using a "data repository" and a Facebook page to log, maintain, and track the history of aggressions. 
+
 <br>
 
 ## Medicine
