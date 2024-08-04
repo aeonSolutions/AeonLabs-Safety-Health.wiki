@@ -5,6 +5,8 @@
 Last update: 22-06-2024
 </p>
 
+<div align="justify">
+
 The smart safety & health solutions available below, are for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks.  
 
 <p align="center">
@@ -49,6 +51,8 @@ DRYAD | No | No
 Mendeley | Yes | No
 Data in Brief: | No | No
 Scientific Data | No | No
+
+</div>
 
 ### Commercial Health-related wearables
 [Continue reading here....](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables)
