@@ -109,7 +109,7 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 <br>
 
 ## Where to complaint, where to report
-If you are a Portuguese citizen, only on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH) is possible to raise a complaint about "Bio-Terrorism". It is an early development platform that lacks many important features. When complaining make sure to add the following specific data to the description box:
+If you are a Portuguese citizen, only on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH) it is possible to raise a complaint about "Bio-Terrorism". It is an early development platform that lacks many important features. When complaining make sure to add the following specific data to the description box:
 - Sub-type of wireless aggression ( electromagnetic, acoustic, photonic, thermal, etc)
 - Full name of the victim and his\her citizen ID
 - Time and date of the event
