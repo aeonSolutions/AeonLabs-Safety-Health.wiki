@@ -50,4 +50,11 @@ Mendeley | Yes | No
 Data in Brief: | No | No
 Scientific Data | No | No
 
+### Commercial Health-related wearables
+[Continue reading here....](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables)
+
+To view a list of open hardware electronics related to health, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
+
+<br>
+
 </div>
