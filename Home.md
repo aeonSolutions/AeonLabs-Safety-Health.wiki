@@ -44,6 +44,13 @@ The smart safety & health solutions available on this repository, are for the ki
 
 [Continue reading ...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)
 
+#### Commercial Health-related wearables
+[Continue reading here....](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables)
+
+To view a list of open hardware electronics related to health, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
+
+<br>
+
 <br>
 
 ### Sponsors
@@ -127,13 +134,6 @@ Complementary medicines are known to assist treatment and cure of these kinds of
 
 #### Conventional Western Medicine
 Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To view a list of Known Medical Conditions related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
-
-<br>
-
-### Commercial Health-related wearables
-[Continue reading here....](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables)
-
-To view a list of open hardware electronics related to health, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
 <br>
 
