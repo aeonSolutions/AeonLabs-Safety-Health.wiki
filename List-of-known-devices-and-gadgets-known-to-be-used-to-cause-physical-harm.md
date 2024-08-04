@@ -10,4 +10,10 @@ Last update: 04-08-2024
 **[Ultrasonic Sound Gun (Parametric Speaker)](www.instructables.com/Ultrasonic-Sound-Gun-Parametric-Speaker/)** <br>
 For this project, I built a gun that shoots out a narrow beam of ultrasonic audio. The sound can only be heard by people inside the narrow beam, or through a nearby source when the audio gets demodulated.
 
+<br>
+
+**[Turning Sound Into a Laser](https://www.youtube.com/watch?v=aBdVfUnS-pM)**
+Using non-linear acoustics, I'm able to focus audible sound like a laser.  I go over some basic principles of operation, how I designed the circuit, and how you can build your own.
+
+
 </div>
