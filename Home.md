@@ -114,8 +114,7 @@ If you are a Portuguese citizen, only on the [Portuguese army website](https://c
 
 To this date, sending a live stream of data to the authorities and law enforcement is not possible. There's no API made available. As a temporary solution, I advise using a "data repository" and a Facebook page to log, maintain, and track the history of aggressions. 
 
-⚠️ **I strongly recommend and advise having a Facebook page, to Log any case of aggression or personal damage made to one's body**,  
-set up with minimum access to other profiles and limited to close/trustworthy network connections, for instance, family and friends, to enable automated and real-time analysis for near real-time identification of this type of wireless aggression at a distance, made by authorities and third-party unknown organizations and individuals, so the aggression and the aggressor can be identified in the shortest amount of time possible, preferably in the order of milliseconds.  
+⚠️ **I strongly recommend and advise having a Facebook page, to Log any case of aggression or personal damage made to one's body**, set up with minimum access to other profiles and limited to close/trustworthy network connections, for instance, family and friends, to enable automated and real-time analysis for near real-time identification of this type of wireless aggression at a distance, made by authorities and third-party unknown organizations and individuals, so the aggression and the aggressor can be identified in the shortest amount of time possible, preferably in the order of milliseconds.  
 
 Stay safe. 
 
