@@ -17,4 +17,7 @@ Sciensano connects health, science and society and can count on more than 900 st
 
 As our name suggests, science and health are central to our mission. Sciensano’s strength and uniqueness lie within the holistic and multidisciplinary approach to health. More particularly we focus on the close and indissoluble interconnection between human and animal health and their environment (the “One health” concept). By combining different research perspectives within this framework, Sciensano contributes in its unique way to everybody’s health.
 
+- [Belgian Earth Oversation](https://eo.belspo.be/en) <br>
+You're curious about the world? Then this is the place for you. Here you'll be able to learn all there is to learn about remote sensing - the science (and art!) of observing the Earth.
+
 </div>
