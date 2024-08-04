@@ -93,7 +93,11 @@ I feel like spinning in the air and I become dizzy and faint.
 
 <br>
 
-## When someone is involved in some kind of EMF...
+## When someone is involved in some kind of aggression at a distance
+Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the aggressor can set up the attack in so many different ways that makes it even harder to detect it.  
+
+Wireless invisible aggressions' main target is the neurobiology in a person's body. The fast and easier targets are the sensing ability, for instance, listening \ hearing, seeing, feeling touching, and smelling.  The wireless aggressions that mimic natural patterns, frequencies, vibrations, and radiation are the ones used to deceive and steal someone. For instance, natural nature sounds such as water in a river, artificial sun rays from a hot summer day, and many more. 
+
 In a simplistic way, whenever someone denies or refuses to talk about any type of distant neurosensory aggression it is because...
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)...
 
