@@ -51,8 +51,6 @@ To view a list of open hardware electronics related to health, [click here](http
 
 <br>
 
-<br>
-
 ### Sponsors
 Most recent sponsorships made for this project were made by:
 - [Maria Jesus Amorim](https://www.facebook.com/mariajesus.amorim) with a sponsorship of 800€.
@@ -95,7 +93,6 @@ I feel like spinning in the air and I become dizzy and faint.
 
 [Continue reading here...]()
 
-
 <br>
 
 ## When someone is involved in some kind of EMF...
@@ -118,11 +115,6 @@ If you are a Portuguese citizen, only on the [Portuguese army website](https://c
 - Time and date of the event
 - Full location details ( if possible include GPS coordinates) 
 
-
-<br>
-
-#
-
 <br>
 
 ## Medicine
@@ -137,7 +129,7 @@ Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To vi
 
 <br>
 
-### Important Publications
+## Important Publications
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
 
 <br>
