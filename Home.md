@@ -112,3 +112,6 @@ View a list of Known Medical Conditions related to radiation and vibration inter
 
 ### How can directed energy weapons, such as microwaves and lasers, be detected
 [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected)
+
+### Infrasonic Weapons
+[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Infrasonic-Devices)
