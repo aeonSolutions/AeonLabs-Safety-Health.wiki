@@ -109,3 +109,6 @@ View a list of publications related to radiation and vibration interference and 
 
 ### Known Medical Conditions with Root Cause Some Type of Wireless Aggression
 View a list of Known Medical Conditions related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
+
+### How can directed energy weapons, such as microwaves and lasers, be detected
+[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected)
