@@ -115,3 +115,7 @@ View a list of Known Medical Conditions related to radiation and vibration inter
 
 ### Infrasonic Weapons
 [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Infrasonic-Devices)
+
+### binaural audio
+I feel like spinning in the air and I become dizzy and faint
+[Continue reading here...]()
