@@ -30,6 +30,7 @@ Last update:04-08-2024
 
 <br>
 
+## The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
 
 There are 40,000 women who are persecuted and attacked per year with some device or contraption that causes the medical condition known as "cancer". Worse, many medical treatments are the main reason for death.
