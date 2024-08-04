@@ -105,7 +105,12 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 <br>
 
 ## Where to complaint, where to report
-If you are a Portuguese citizen can raise a complaint on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH). 
+If you are a Portuguese citizen, only on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH) is possible to raise a complaint about "Bio-Terrorism". It is an early development platform that lacks many important features. When complaining make sure to specific the following data files in the description box:
+- Sub type of wireless aggression ( electromagnetic , acoustic, photonic, thermal, etc)
+- Full name of the victim and his\her citizen ID
+- Time and date of the event
+- Full location details ( if possible include GPS coordinates) 
+
 
 <br>
 
@@ -116,7 +121,7 @@ If you are a Portuguese citizen can raise a complaint on the [Portuguese army we
 ## Medicine
 
 #### Complementary medicines 
-Complementary medicines known to assist treatment and cure of these kinds of health-related problems
+Complementary medicines are known to assist treatment and cure of these kinds of health-related problems
 
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-medicines-are-known-to-assist-treatment-and-cure-of-these-kinds-of-health‐related-problems)
 
