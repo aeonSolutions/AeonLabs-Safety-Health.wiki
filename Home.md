@@ -147,3 +147,6 @@ View a list of publications related to radiation and vibration interference and 
 
 ### Useful websites
 List of related and useful websites. [Click here to open.](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Useful-Websites)
+
+### Known Devices and gadgets
+List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
