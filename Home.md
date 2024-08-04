@@ -124,3 +124,6 @@ View a list of Known Medical Conditions related to radiation and vibration inter
 I feel like spinning in the air and I become dizzy and faint.
 
 [Continue reading here...]()
+
+### Social Media
+[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Social-Media)
