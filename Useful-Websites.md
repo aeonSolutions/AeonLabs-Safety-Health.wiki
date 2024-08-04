@@ -21,6 +21,6 @@ As our name suggests, science and health are central to our mission. Sciensanoâ€
 You're curious about the world? Then this is the place for you. Here you'll be able to learn all there is to learn about remote sensing - the science (and art!) of observing the Earth.
 
 - [USA's National Library of Medicine](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6496334/)
--[NASA's Introduction to the Electromagnetic Spectrum](https://science.nasa.gov/ems/01_intro/)
+- [NASA's Introduction to the Electromagnetic Spectrum](https://science.nasa.gov/ems/01_intro/)
 
 </div>
