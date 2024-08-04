@@ -77,6 +77,11 @@ set up with minimum access to other profiles and limited to close/trustworthy ne
 
 <br>
 
+### How can directed energy weapons, such as microwaves and lasers, be detected
+[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected)
+
+<br>
+
 ### When someone is involved in some kind of EMF...
 In a simplistic way, whenever someone denies or refuses to talk about any type of distant neurosensory aggression it is because...
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)...
@@ -113,9 +118,6 @@ View a list of publications related to radiation and vibration interference and 
 
 ### Known Medical Conditions with Root Cause Some Type of Wireless Aggression
 View a list of Known Medical Conditions related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
-
-### How can directed energy weapons, such as microwaves and lasers, be detected
-[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected)
 
 ### Infrasonic Weapons
 [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Infrasonic-Devices)
