@@ -39,4 +39,7 @@ Detecting directed energy weapons, such as microwaves and lasers, involves speci
 
 Detecting directed energy weapons requires a combination of specialized sensors, signal processing techniques, and pattern recognition algorithms tailored to the unique characteristics of microwave and laser-based energy emissions. These detection capabilities are essential for defense and security organizations to identify and respond to potential threats posed by directed energy weapons.
 
+#### Source
+https://www.quora.com/How-can-directed-energy-weapons-such-as-microwaves-and-lasers-be-detected
+
 </div>
