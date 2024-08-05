@@ -140,6 +140,8 @@ Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To vi
 ## Important Publications
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
 
+- [Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)
+
 <br>
 
 ### Social Media
