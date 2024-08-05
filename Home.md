@@ -140,15 +140,16 @@ Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To vi
 ## Important Publications
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
 
+Other useful information:
 - [Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)
+
+#### Useful websites
+List of related and useful websites. [Click here to open.](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Useful-Websites)
+
+#### Social Media
+What other people is talking about the subjects discussed here. [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Social-Media)
 
 <br>
 
-### Social Media
-[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Social-Media)
-
-### Useful websites
-List of related and useful websites. [Click here to open.](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Useful-Websites)
-
-### Known Devices and gadgets
+## Known Devices and gadgets
 List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
