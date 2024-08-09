@@ -2,11 +2,11 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 04-08-2024
+Last update: 08-08-2024
 </p>
 
 <div align="justify">
-The devices listed below can be used with ill and devious intent to cause harm and are listed here to educate and facilitate anyone on how to properly identify such devices and components used, in the event of wireless aggression at a distance, the victim is able to properly describe the symptoms and list possible devices when raising a complaint to the authorities and law enforcement. 
+The devices listed below can be used with ill and devious intent to cause harm and are listed here only to educate and facilitate anyone on how to properly identify them and the components used, so in the event of wireless aggression at a distance, the victim is able to properly describe the symptoms, beyond conventional medical terminology, and list possible devices when raising a complaint to the authorities and law enforcement. 
 
 ⚠️ **In any circumstance use the devices and components listed below towards another person, animal, or plant. The devices are dangerous to the point of permanently damaging someone and even killing them. You are warned.** ⚠️
 
