@@ -9,6 +9,16 @@ Last update: 08-08-2024
 
 INFRASONIC GENERATOR A modified version of the standard voice modulator, this model adds infrasonic tones as an underlayer to your normal voice. Infrasound hovers at a frequency just at the edge of human hearing, causing feelings of anxiety and fear. When activated, this modification adds its Rating to Intimidation Tests.
 
-View on Youtube a brief, everyday, explanation of what it feels like "[Fear Frequencies](https://www.youtube.com/watch?v=8Kl2LcO9nBQ)" type of wireless attacks. 
+View on YouTube a brief, everyday, explanation of what it feels like "[Fear Frequencies](https://www.youtube.com/watch?v=8Kl2LcO9nBQ)" type of wireless attacks. 
+
+Certain frequencies of infrasound can produce that effect. These are below our range of hearing but can still be perceived, usually the result is something along the lines of feeling your skin crawl or feeling like you're being watched (increases in anxiety, unease, and fear).
+
+Infrasound due to issues with airflow (from hallways or rooms that result in standing waves, or HVAC equipment) are a common cause of people feeling like some particular place is "haunted". Since people find they have the same response when they are in a particular part of a building but they don't see any obvious reasons to feel that way so they reach for a word like "haunted" (either seriously or playfully).
+
+Several experiments have confirmed this relationship between infrasound and anxiety/fear, but there's still a lot of research that hasn't been done in the area yet.[1]
+
+#### Source
+[1] https://www.reddit.com/r/askscience/comments/5ghy4m/is_it_true_that_there_are_certain_frequencies/
 
 </div>
+
