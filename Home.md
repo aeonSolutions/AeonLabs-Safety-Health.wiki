@@ -108,7 +108,7 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 [Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Knonw-symptoms-of-a-wireless-aggression)...
 
 #### What to do and react in case of a wireless aggression
-[Continue reading here]()
+[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
 <br>
 
 ## Where to complaint, where to report
