@@ -93,6 +93,16 @@ Some people may hear sounds similar to music or singing, and others may hear noi
 
 Tinnitus and insomnias require immediate correction of [circadian rhythms](https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx) in the victim.  Changes in the circadian rhythms due to tinnitus and insomnias cause thermo and hygrometer imbalances and therefore require immediate wear of protective clothes regardless of weather or season. in particular, wearing a winter polar jacket (impermeable) during all times the aggression is happening and until the victim's body starts to be hot and comfortable to the point of showing a pink face and also when all sleep cycles are resynchronized, usually after a good and restful nap. The author recommends one from the "North Face" brand or with equal thermal and hygrometric properties.
 
+### Neuro Sensory interference and aggresuons
+This type of wireless aggression targets the "5 senses" in the body of a person and victim.   Commonly referred to as "sensory overload" the attacker is able to overload, at a distance, one or more sensory systems: 
+- auditory, hearing \ listening
+- visual \ seeing 
+- smell 
+- taste
+- touch   
+
+using some type of device or set of devices set up with the purpose and intent to cause harm. 
+
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
 
