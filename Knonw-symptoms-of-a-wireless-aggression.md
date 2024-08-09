@@ -111,7 +111,7 @@ using some type of device or set of devices set up with the purpose and intent t
 When the attacker is targeting and overloading the primary senses in a person ( auditory, visual, and touch) the victim focuses his\her attention on what is being overloaded and as a direct and immediate consequence shows the following symptoms:
 - distraction (different from abstraction)
 - abstraction
-- reduced listening capability, with limited memorization of what is listening 
+- reduced listening capability, with limited memorization of what is listening. for cases of memory and temporary amnesia, use cards with written text fixed to a wall.
 - when socializing and talking, is possible to identify:
    - brief pauses in the speech
    - reduced reasoning and arguing when talking
