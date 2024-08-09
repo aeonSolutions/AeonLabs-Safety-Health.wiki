@@ -19,6 +19,11 @@ At high intensity, various low-frequency sounds will resonate with your internal
 
 Several experiments have confirmed this relationship between infrasound and anxiety/fear, but there's still a lot of research that hasn't been done in the area yet.[1]
 
+#### Symptoms 
+Symptoms of an ongoing, "wireless", at a distance, infrasonic aggression:
+- reduced 3D perception of sound
+- limited \ absent perception of low frequency sounds , for instance, bass and surround sounds
+
 #### Source
 [1] https://www.reddit.com/r/askscience/comments/5ghy4m/is_it_true_that_there_are_certain_frequencies/
 
