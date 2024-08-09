@@ -2,7 +2,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 2-08-2024
+Last update: 08-08-2024
 </p>
 
 The omnipresence of electrical appliances in our daily life is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Some studies have uncovered statistical correlations, but fail to explain the causal link. When in doubt, the precautionary principle is applied[1]. 
@@ -101,7 +101,7 @@ This type of wireless aggression targets the "5 senses" in the body of a person 
 - taste
 - touch   
 
-using some type of device or set of devices set up with the purpose and intent to cause harm. 
+using some type of device or set of devices set up with the purpose and intent to cause harm.  Click next to See a few examples of devices that can be used with ill and devious intent and capable to cause harm.  
 
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
