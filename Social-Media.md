@@ -18,16 +18,36 @@ Simply, because the victim is not capable of turning off the devices that attack
 
 What happens when the detector is the body of a person or animal?
 
+### ElectroBoom channel on Youtube
+
 <p align="center">
    <a href="https://www.youtube.com/@ElectroBOOM"> 
       <img height="200px" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/Home%20Automation%20Safety%20%26%20Health/media/electroboom.jpg"> 
    </a>
-   <a href="https://www.youtube.com/@PlasmaChannel">
-   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/plasma_channel.jpg">
-   </a> <br>
- View on YouTube the videos by Electroboom (to the left) and on the Plasma Channel (to the right)
+ <br>
+ View on YouTube the videos by Electroboom 
 </p>
 
 <br>
+
+### Plasma channel on Youtube
+
+<p align="center">
+   <a href="https://www.youtube.com/@PlasmaChannel">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/plasma_channel.jpg">
+   </a> <br>
+ View on YouTube the videos by the Plasma Channel 
+</p>
+
+<br>
+
+### Tech Ingredients channel on Youtube
+<p align="center">
+   <a href="https://www.youtube.com/@TechIngredients">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/tech_ingredients_youtube_ch.jpg">
+   </a> <br>
+ View on YouTube the videos by the Plasma Channel 
+</p>
+
 
 </div>
