@@ -107,7 +107,8 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 #### Known Symptoms of Wireless Aggression
 [Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Knonw-symptoms-of-a-wireless-aggression)...
 
-
+#### What to do and react in case of a wireless aggression
+[Continue reading here]()
 <br>
 
 ## Where to complaint, where to report
