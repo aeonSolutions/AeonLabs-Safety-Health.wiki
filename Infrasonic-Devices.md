@@ -15,6 +15,8 @@ Certain frequencies of infrasound can produce that effect. These are below our r
 
 Infrasound due to issues with airflow (from hallways or rooms that result in standing waves, or HVAC equipment) are a common cause of people feeling like some particular place is "haunted". Since people find they have the same response when they are in a particular part of a building but they don't see any obvious reasons to feel that way so they reach for a word like "haunted" (either seriously or playfully).
 
+At high intensity, various low-frequency sounds will resonate with your internal organs. You can be made to lose control of your bowels and bladder.
+
 Several experiments have confirmed this relationship between infrasound and anxiety/fear, but there's still a lot of research that hasn't been done in the area yet.[1]
 
 #### Source
