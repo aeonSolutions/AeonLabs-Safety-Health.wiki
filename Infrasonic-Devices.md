@@ -11,7 +11,7 @@ INFRASONIC GENERATOR A modified version of the standard voice modulator, this mo
 
 View on YouTube a brief, everyday, explanation of what it feels like "[Fear Frequencies](https://www.youtube.com/watch?v=8Kl2LcO9nBQ)" type of wireless attacks. 
 
-Certain frequencies of infrasound can produce that effect. These are below our range of hearing, generally below 20Hz, but can still be perceived, usually the result is something along the lines of feeling your skin crawl or feeling like you're being watched (increases in anxiety, unease, and fear).
+Certain frequencies of infrasound can produce that effect. These are below our range of hearing, generally below 20Hz, but can still be perceived, but it can still be felt as vibrations in the body, usually, the result is something along the lines of feeling your skin crawl or feeling like you're being watched (increases in anxiety, unease, and fear).
 
 Infrasound due to issues with airflow (from hallways or rooms that result in standing waves, or HVAC equipment) are a common cause of people feeling like some particular place is "haunted". Since people find they have the same response when they are in a particular part of a building but they don't see any obvious reasons to feel that way so they reach for a word like "haunted" (either seriously or playfully).
 
