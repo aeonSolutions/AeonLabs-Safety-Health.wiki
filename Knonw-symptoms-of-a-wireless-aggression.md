@@ -123,7 +123,7 @@ when the aggression happens in a continued and over time the victim is subject t
 
 <br>
 
-**How to detect on the spot**
+**How to detect on the spot** <br>
 [Click here to learn how to detect on the spot](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)
 
 <br>
