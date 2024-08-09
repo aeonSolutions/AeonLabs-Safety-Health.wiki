@@ -42,6 +42,7 @@ At low frequencies, electric and magnetic fields generate low-intensity currents
 
 These currents are already naturally present in the body. But beyond a certain intensity, much higher than is common in our daily life, the induced currents can cause the stimulation of excitable tissues (flash of light, contraction of the muscles, etc.). 
 
+This type of wireless aggression is really hard to detect and prevent by moving the body. When the victim detects is being hit, some type of neuromuscular interference and involuntary muscle activity (tension or relaxation) is already happening in his\her body.
 <br>
 
 ### [Radiofrequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#radiofrequencies)<sup>[1]</sup>
