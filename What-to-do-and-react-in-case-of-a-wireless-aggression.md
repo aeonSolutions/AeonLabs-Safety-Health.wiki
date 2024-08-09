@@ -12,6 +12,10 @@ When the wireless aggression is electromagnetic in nature, there's the tendency 
 
 
 In cases where it is not possible, the victim needs to identify properly the type of radiation that is hitting him\her. It can have an "alternating current" type of behavior and radiation or it can have a "direct current" type of radiation. 
+
+(...)
+
+If the wireless aggression is continued over time, it is mandatory never to stop moving the affected parts of the body, always looking and moving in the direction that promotes relief and lower muscle stress and fatigue. 
  
 
 </div>
