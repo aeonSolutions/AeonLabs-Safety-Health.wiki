@@ -34,7 +34,7 @@ Last update: 08-08-2024
 
 <p align="center">
   <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/hole_in_a_sock.jpg">
-    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/hole_in_boxers.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/hole_t_shirt.jpg">
   </a> <br>
    <sup> Click on the photo to zoom</sup>
 </p>
