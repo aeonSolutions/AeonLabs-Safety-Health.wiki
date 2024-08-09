@@ -101,7 +101,7 @@ This type of wireless aggression targets the "5 senses" in the body of a person 
 - taste
 - touch   
 
-using some type of device or set of devices set up with the purpose and intent to cause harm.  Click next to See a few examples of devices that can be used with ill and devious intent and capable to cause harm.  
+using some type of device or set of devices set up with the purpose and intent to cause harm.  Click next to [see a few examples of devices that can be used with ill and devious intent and capable of causing harm](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm).  
 
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
