@@ -103,6 +103,17 @@ This type of wireless aggression targets the "5 senses" in the body of a person 
 
 using some type of device or set of devices set up with the purpose and intent to cause harm.  Click next to [see a few examples of devices that can be used with ill and devious intent and capable of causing harm](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm).  
 
+When the attacker is targeting and overloading the primary senses in a person ( auditory, visual, and touch) the victim focuses his\her attention on what is being overloaded and as a direct and immediate consequence shows the following symptoms:
+- distraction (different from abstraction)
+- abstraction
+- reduced listening capability, with limited memorization of what is listening 
+- when socializing and talking, is possible to identify:
+   - brief pauses in the speech
+   - reduced reasoning and arguing when talking
+   - etc.    
+
+when the aggression happens in a continued and over time the victim is subject to the types of aggression typified in "neurolinguistics interference and programming". These types of aggressions are classified as "slavery" and also "bio terrorism".
+
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
 
