@@ -1,4 +1,4 @@
-[Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)  >> How can directed energy weapons, such as microwaves and lasers, be detected
+[Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)  >> Infrasonic Devices
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
