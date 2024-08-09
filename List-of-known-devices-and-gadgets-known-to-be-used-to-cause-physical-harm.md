@@ -6,6 +6,9 @@ Last update: 04-08-2024
 </p>
 
 <div align="justify">
+The devices listed below can be used with ill and devious intent to cause harm and are listed here to educate and facilitate anyone on how to properly identify such devices and components used, in the event of wireless aggression at a distance, the victim is able to properly describe the symptoms and list possible devices when raising a complaint to the authorities and law enforcement. 
+
+⚠️ **In any circumstance use the devices and components listed below towards another person, animal, or plant. The devices are dangerous to the point of permanently damaging someone and even killing them. You are warned.** ⚠️
 
 **[Ultrasonic Sound Gun (Parametric Speaker)](www.instructables.com/Ultrasonic-Sound-Gun-Parametric-Speaker/)** <br>
 For this project, I built a gun that shoots out a narrow beam of ultrasonic audio. The sound can only be heard by people inside the narrow beam, or through a nearby source when the audio gets demodulated.
