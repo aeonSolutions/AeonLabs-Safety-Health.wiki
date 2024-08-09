@@ -110,9 +110,10 @@ When the attacker is targeting and overloading the primary senses in a person ( 
 - when socializing and talking, is possible to identify:
    - brief pauses in the speech
    - reduced reasoning and arguing when talking
+   - out of context comments
    - etc.    
 
-when the aggression happens in a continued and over time the victim is subject to the types of aggression typified in "neurolinguistics interference and programming". These types of aggressions are classified as "slavery" and also "bio terrorism".
+when the aggression happens in a continued and over time the victim is subject to the types of aggression typified in "neurolinguistics interference and programming". These types of aggressions are classified as "slavery" and also "bioterrorism".
 
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
