@@ -111,7 +111,8 @@ using some type of device or set of devices set up with the purpose and intent t
 When the attacker is targeting and overloading the primary senses in a person ( auditory, visual, and touch) the victim focuses his\her attention on what is being overloaded and as a direct and immediate consequence shows the following symptoms:
 - distraction (different from abstraction)
 - abstraction
-- reduced listening capability, with limited memorization of what is listening. for cases of memory and temporary amnesia, use cards with written text fixed to a wall.
+- reduced listening capability, with limited memorization of what is listening. <br>
+for cases of memory and temporary amnesia, use cards with written text fixed to a wall.
 - when socializing and talking, is possible to identify:
    - brief pauses in the speech
    - reduced reasoning and arguing when talking
@@ -119,6 +120,12 @@ When the attacker is targeting and overloading the primary senses in a person ( 
    - etc.    
 
 when the aggression happens in a continued and over time the victim is subject to the types of aggression typified in "neurolinguistics interference and programming". These types of aggressions are classified as "slavery" and also "biological terrorism" sub-type [radiation](https://en.wikipedia.org/wiki/Radiological_warfare) and [vibration](https://en.wikipedia.org/wiki/Sonic_weapon).
+
+<br>
+
+**How to detect on the spot**
+
+<br>
 
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
