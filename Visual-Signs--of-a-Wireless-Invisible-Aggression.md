@@ -2,12 +2,13 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 08-08-2024
+Last update: 09-08-2024
 </p>
 
 <div align="justify">
 
-### A Hole in a sock
+## Hole in a piece of clothes
+### Sock
 [ToDo]
 
 <p align="center">
@@ -19,7 +20,7 @@ Last update: 08-08-2024
 
 <br>
 
-### A Hole in the boxers
+### Boxers
 [ToDo]
 
 <p align="center">
@@ -29,7 +30,7 @@ Last update: 08-08-2024
    <sup> Click on the photo to zoom</sup>
 </p>
 
-### A Hole in the T-shirt
+### T-shirt
 [ToDo]
 
 <p align="center">
@@ -40,7 +41,7 @@ Last update: 08-08-2024
 </p>
 
 
-### Hair loss
+## Hair loss
 [ToDo]
 
 <p align="center">
@@ -54,7 +55,7 @@ Last update: 08-08-2024
    <sup> Click on the photo to zoom</sup>
 </p>
 
-### Skin rash
+## Skin rash
 [ToDo]
 
 <p align="center">
@@ -70,7 +71,7 @@ Last update: 08-08-2024
    <sup> Click on the photo to zoom</sup>
 </p>
 
-### Cutaneous eruptions
+## Cutaneous eruptions
 [ToDo]
 
 <p align="center">
@@ -83,17 +84,7 @@ Last update: 08-08-2024
    <sup> Click on the photo to zoom</sup>
 </p>
 
-### Blood vessel rupture
-[ToDo]
-
-<p align="center">
-  <a href=" ">
-    <img height="250" src=" ">
-  </a> <br>
-   <sup> Click on the photo to zoom</sup>
-</p>
-
-### Blood vessel rupture
+## Blood vessel rupture
 [ToDo]
 
 <p align="center">
@@ -102,5 +93,45 @@ Last update: 08-08-2024
   </a> <br>
    <sup> Click on the photo to zoom</sup>
 </p>
+
+## Extreme muscle tension
+### Hands
+[ToDo]
+
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/extreme_muscle_tension_hand.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/extreme_muscle_tension_hand.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
+### Vagus Nerve
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/neuromuscular_vagus_nerve.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/neuromuscular_vagus_nerve.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
+## White hair beard
+[ToDo]
+
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/white_hair_beard.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/white_hair_beard.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
+## Skin marks 
+[ToDo]
+
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/skin_melanoma_laser_like.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/skin_melanoma_laser_like.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
 
 </div>
