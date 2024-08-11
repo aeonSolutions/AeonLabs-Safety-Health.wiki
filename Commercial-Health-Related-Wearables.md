@@ -35,4 +35,6 @@ This smartwatch is able to detect some types of wireless aggressions although no
 ### NuroSym Devices
 [NuroSym](HTTP://nurosym.com) devices, after years of R&D with the world's leading clinical research centers we've developed the product we felt was missing- an easy home therapy that doesn’t compromise.
 
+Maintain a calm and stable state through neuromodulation. Nurosym rewires your nervous system by delivering small, targeted electrical impulses to the brain via the Vagus Nerve.
+
 </div>
