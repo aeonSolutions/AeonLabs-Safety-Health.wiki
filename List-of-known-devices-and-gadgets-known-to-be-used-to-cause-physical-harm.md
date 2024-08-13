@@ -10,6 +10,16 @@ The devices listed below can be used with ill and devious intent to cause harm a
 
 ⚠️ **In any circumstance use the devices and components listed below towards another person, animal, or plant. The devices are dangerous to the point of permanently damaging someone and even killing them. You are warned.** ⚠️
 
+### Acoustic Devices
+
+#### Infrasonic Weapons
+[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Infrasonic-Devices)
+
+#### binaural audio
+I feel like spinning in the air and I become dizzy and faint.
+
+[Continue reading here...]()
+
 **[Ultrasonic Sound Gun (Parametric Speaker)](www.instructables.com/Ultrasonic-Sound-Gun-Parametric-Speaker/)** <br>
 For this project, I built a gun that shoots out a narrow beam of ultrasonic audio. The sound can only be heard by people inside the narrow beam, or through a nearby source when the audio gets demodulated.
 
