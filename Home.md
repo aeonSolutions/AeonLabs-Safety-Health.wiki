@@ -100,9 +100,6 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 #### Known Symptoms of Wireless Aggression
 [Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Knonw-symptoms-of-a-wireless-aggression)...
 
-#### What to do and react in case of a wireless aggression
-[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
-
 <br>
 
 ## Where to complaint, where & how to report
@@ -117,6 +114,9 @@ To this date, sending a live data stream to the authorities and law enforcement 
 ⚠️ **I strongly recommend and advise having a Facebook page, to Log any case of aggression or personal damage made to one's body**, set up with minimum access to other profiles and limited to close/trustworthy network connections, for instance, family and friends, to enable automated and real-time analysis for near real-time identification of this type of wireless aggression at a distance, made by authorities and third-party unknown organizations and individuals, so the aggression and the aggressor can be identified in the shortest amount of time possible, preferably in the order of milliseconds.  
 
 Stay safe. 
+
+#### What to do and react in case of a wireless aggression
+[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
 
 <br>
 
