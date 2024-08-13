@@ -39,14 +39,15 @@ Simply, because the victim is not capable of turning off the devices that attack
 
 <br>
 
-## ⚠️ Safety usage of the smart devices provided ⚠️
+## ⚠️ Safety Usage of the Smart Devices Provided ⚠️
 
-The smart safety & health solutions available on this repository, are for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. [Continue reading ...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)
+The smart safety & health devices available on this repository, **are open hardware, meaning anyone can use them royalty-free**, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. [Continue reading ...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)
 
+#### Open Hardware Devices
 To view a list of open hardware electronics related to health, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
 #### Commercial Health-related wearables
-[Continue reading here....](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables)
+On the following link is a list of commercial devices I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables).
 
 
 
@@ -81,7 +82,7 @@ If you are certain some kind of wireless aggression causes your health-related p
 <br>
 
 ## How can directed energy weapons, such as microwaves and lasers, be detected
-[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected)
+This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible, but not all, to continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
 
 <br>
 
@@ -104,14 +105,14 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 
 <br>
 
-## Where to complaint, where to report
-If you are a Portuguese citizen, only on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH) it is possible to raise a complaint about "Bio-Terrorism". It is an early development platform that lacks many important features. When complaining make sure to add the following specific data to the description box:
+## Where to complaint, where & how to report
+If you are a Portuguese citizen, only on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH) is possible to raise a complaint about "Bio-Terrorism". It is an early development platform that lacks many important features. When complaining make sure to add the following specific data to the description box:
 - Sub-type of wireless aggression ( electromagnetic, acoustic, photonic, thermal, etc)
 - Full name of the victim and his\her citizen ID
 - Time and date of the event
 - Full location details ( if possible include GPS coordinates) 
 
-To this date, sending a live stream of data to the authorities and law enforcement is not possible. There's no API made available. As a temporary solution, I advise using a "data repository" and a Facebook page to log, maintain, and track the history of aggressions. 
+To this date, sending a live data stream to the authorities and law enforcement is not possible. There's no API made available. As a temporary solution, I advise using a "data repository" and a Facebook page to log, maintain, and track the history of aggressions. 
 
 ⚠️ **I strongly recommend and advise having a Facebook page, to Log any case of aggression or personal damage made to one's body**, set up with minimum access to other profiles and limited to close/trustworthy network connections, for instance, family and friends, to enable automated and real-time analysis for near real-time identification of this type of wireless aggression at a distance, made by authorities and third-party unknown organizations and individuals, so the aggression and the aggressor can be identified in the shortest amount of time possible, preferably in the order of milliseconds.  
 
@@ -141,7 +142,7 @@ Other useful information:
 List of related and useful websites. [Click here to open.](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Useful-Websites)
 
 #### Social Media
-What other people is talking about the subjects discussed here. [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Social-Media)
+What other people are talking about these subjects discussed here. [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Social-Media)
 
 <br>
 
