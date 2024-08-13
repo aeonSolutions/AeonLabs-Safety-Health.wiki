@@ -49,8 +49,6 @@ To view a list of open hardware electronics related to health, [click here](http
 #### Commercial Health-related wearables
 On the following link is a list of commercial devices I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables).
 
-
-
 <br>
 
 ### Sponsors
@@ -73,19 +71,6 @@ Did you like any of my PCB KiCad Designs? Help and Support my open work by becom
 
 <br>
 
-## How to proceed
-If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository (see Table 1 above). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
-
-⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** <br>
-⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** <br>
-
-<br>
-
-## How can directed energy weapons, such as microwaves and lasers, be detected
-This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible, but not all, to continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
-
-<br>
-
 ## When someone is involved in some kind of aggression at a distance
 Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that makes it is even harder to detect it.  
 
@@ -102,7 +87,15 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 
 <br>
 
-## Where to complaint, where & how to report
+## How to Proceed
+If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository (see Table 1 above). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
+
+⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** <br>
+⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** <br>
+
+<br>
+
+## Where to Complaint, Where & How to Report
 If you are a Portuguese citizen, only on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH) is possible to raise a complaint about "Bio-Terrorism". It is an early development platform that lacks many important features. When complaining make sure to add the following specific data to the description box:
 - Sub-type of wireless aggression ( electromagnetic, acoustic, photonic, thermal, etc)
 - Full name of the victim and his\her citizen ID
@@ -122,7 +115,7 @@ Stay safe.
 
 ## Medicine
 
-#### Complementary medicines 
+#### Complementary Medicines 
 Complementary medicines are known to assist in the treatment and cure of these kinds of health-related problems
 
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-medicines-are-known-to-assist-treatment-and-cure-of-these-kinds-of-health‐related-problems)
@@ -138,7 +131,7 @@ View a list of publications related to radiation and vibration interference and 
 Other useful information:
 - [Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)
 
-#### Useful websites
+#### Useful Websites
 List of related and useful websites. [Click here to open.](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Useful-Websites)
 
 #### Social Media
@@ -146,5 +139,9 @@ What other people are talking about these subjects discussed here. [Continue rea
 
 <br>
 
-## Known Devices and gadgets
+## How Can Directed Energy Devices, Such as Microwaves and Lasers, be Detected
+This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible, but not all, to continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
+
+
+#### Known Devices and Gadgets
 List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
