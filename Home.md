@@ -83,14 +83,6 @@ If you are certain some kind of wireless aggression causes your health-related p
 ## How can directed energy weapons, such as microwaves and lasers, be detected
 [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected)
 
-#### Infrasonic Weapons
-[Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Infrasonic-Devices)
-
-#### binaural audio
-I feel like spinning in the air and I become dizzy and faint.
-
-[Continue reading here...]()
-
 <br>
 
 ## When someone is involved in some kind of aggression at a distance
