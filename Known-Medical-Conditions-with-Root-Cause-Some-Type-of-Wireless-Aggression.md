@@ -1,4 +1,4 @@
-[Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)  >> Important Publications
+[Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)  >> Known Medical Conditions with Root Cause Some Type of Wireless Aggression
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
@@ -29,6 +29,13 @@ Electromagnetic aggressive environments are known to damage hair in a person's b
 [ToDo]
 
 Electromagnetic aggressive environments are known to create the necessary conditions for the medical condition known as "Hair Loss". View the List of Publications [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications) for more information.
+
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/gray_hair.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/gray_hair.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
 
 #
 
