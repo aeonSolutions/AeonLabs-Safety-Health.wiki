@@ -71,7 +71,7 @@ Did you like any of my PCB KiCad Designs? Help and Support my open work by becom
 
 <br>
 
-## When someone is involved in some kind of aggression at a distance
+## When Someone is Involved in Some Kind of Aggression at a Distance
 Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that makes it is even harder to detect it.  
 
 Wireless invisible aggressions' main target is the neurobiology in a person's body. The fast and easier targets are the sensing ability, for instance, listening \ hearing, seeing, feeling touching, and smelling.  The wireless aggressions that mimic natural patterns, frequencies, vibrations, and radiation are the ones used to deceive and steal someone. For instance, natural nature sounds such as water in a river, artificial sun rays from a hot summer day, and many more. 
