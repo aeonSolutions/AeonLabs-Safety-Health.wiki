@@ -13,7 +13,7 @@ Last update: 16-08-2024
 
 [1] is an excellent, in-depth treatment of the phenomenon of corona discharge.
 
-T. Gregory Lewis, George Karady and Murray D. Sirkis, “An Analysis of the Frequency Characteristics of Corona Discharge at Low Pressure “ July 1991, available on [National Technical Reports Library](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA239940.xhtml)
+T. Gregory Lewis, George Karady and Murray D. Sirkis, “An Analysis of the Frequency Characteristics of Corona Discharge at Low Pressure “ July 1991, available on [National Technical Reports Library](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA239940.xhtml), USA
 
 
 </div>
