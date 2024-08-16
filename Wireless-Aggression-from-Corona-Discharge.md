@@ -41,9 +41,17 @@ The behavior of DC and high-frequency AC discharges is rather different, but it'
 
 <br>
 
+### Methods of Partial Discharge Detection <sup>[3]</sup>
+Partial discharges emit UV and visible light, as well as chemicals, a local temperature rise, and current pulses. As a result, partial discharges are frequently detected using electromagnetic techniques, such as X-ray detectors, UHF and VHF antennas, acoustic and ultrasonic sensors, optical and infrared detectors, and radio interference voltage and partial discharge detectors. Only particular detection techniques enable the precise determination of partial discharge sites.
+
+<br>
+
 #### Sources
 [1] is an excellent, in-depth treatment of the phenomenon of corona discharge.
 T. Gregory Lewis, George Karady and Murray D. Sirkis, “An Analysis of the Frequency Characteristics of Corona Discharge at Low Pressure “ July 1991, available on [National Technical Reports Library](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA239940.xhtml), USA
 
 [2] https://forum.arduino.cc/t/can-anyone-explain-how-current-discharging-into-the-air-works/194160/2
+
+[3] https://www.azooptics.com/News.aspx?newsID=27955
+
 </div>
