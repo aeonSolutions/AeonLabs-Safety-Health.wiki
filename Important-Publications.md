@@ -2,10 +2,20 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 08-08-2024
+Last update: 16-08-2024
 </p>
 
 <div align="justify">
+
+### [A device for generation of electromagnetic fields of extremely low frequency](https://doi.org/10.1016/0141-5425(84)90077-3)
+<sup> Published in the Journal of Biomedical Engineering
+, Volume 6, Issue 4
+, October 1984, Pages 293-296</sup> <br>
+
+**Abstract** <br>
+A new device for generation of electromagnetic fields at extra low frequencies, to be used in fracture treatment, is described. The device involves a coil and a battery powered noise-generator. An alternating magnetic field of 4 × 10−4T (4 Gauss) (RMS value) with a frequency range 1–1000 Hz is generated. Results from a controlled randomized study of fresh fractures have shown significant differences (p < 0.01) between the treated group and the control group. The results are encouraging and motivate further investigations with this method.
+
+<br>
 
 ### [Model of theta frequency perturbations and contextual fear memory](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049035/)
 <sup> Published in PubMed Central - National Library of Medicine , USA</sup> <br>
