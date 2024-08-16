@@ -32,9 +32,9 @@ Detecting directed energy weapons, such as microwaves and lasers, involves speci
 - RF sensors can scan the environment to detect unusual RF signals that may indicate the presence of microwave-based weapons, such as high-energy microwave emitters or radar-based weapons.
 
 I have available here on Github smart devices capable of detecting RF activity in a room. <br>
-✓ 🟢 [Smart EMF Shield Curtain for Windows and Balconies](https://github.com/aeonSolutions/Aeonlabs-Home-Automation-Smart-EMF-Shield-Curtain-for-Windows-and-Balconies) <br>
-✓ 🟢 [Bed sheet EMF Protection for Better Health & Sleep](https://github.com/aeonSolutions/AeonLabs-HomeAutomation-Bed-Sheet-EMF-Protection-for-Better-Health-Sleep/tree/main) <br>
-✓ 🟢 [Pillowcase EMF Protection for Better Health & Sleep](https://github.com/aeonSolutions/AeonLabs-Home-Auitomation-Pillowcase-EMF-Protection-for-Better-Health-Sleep) <br>
+✓ 🟢 [Smart EMF Shield Curtain for Windows and Balconies](https://github.com/aeonSolutions/Aeonlabs-Home-Automation-Smart-EMF-Shield-Curtain-for-Windows-and-Balconies)  [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/README.md#contribute-to-open-hardware-) <br>
+✓ 🟢 [Bed sheet EMF Protection for Better Health & Sleep](https://github.com/aeonSolutions/AeonLabs-HomeAutomation-Bed-Sheet-EMF-Protection-for-Better-Health-Sleep/tree/main)  [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/README.md#contribute-to-open-hardware-) <br>
+✓ 🟢 [Pillowcase EMF Protection for Better Health & Sleep](https://github.com/aeonSolutions/AeonLabs-Home-Auitomation-Pillowcase-EMF-Protection-for-Better-Health-Sleep)  [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/README.md#contribute-to-open-hardware-) <br>
 
 **2. Infrared (IR) Sensors**
 - Laser-based directed energy weapons emit intense beams of coherent light, often in the infrared spectrum. IR sensors can detect the thermal signatures and characteristics of these laser beams.
