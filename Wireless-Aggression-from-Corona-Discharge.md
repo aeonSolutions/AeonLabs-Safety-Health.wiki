@@ -27,6 +27,16 @@ Last update: 16-08-2024
 
 <div align="justify">
 
+### Overview of Corona Discharge <sup> [3] </sup>
+Corona discharges are partial discharges that occur in a gaseous medium. They are produced in highly inhomogeneous electric fields and are formed at lower voltages needed for a complete breakdown.
+
+Corona discharges ionize the gaseous insulation surrounding an energized electrode when the electric field intensity surpasses a critical inception value.
+
+Similar to partial discharges, corona discharge also produces other chemical elements such as ozone or NOx compounds, as well as ultraviolet and visible light, electromagnetic radiation, audible noise (AN), and other types of radiation.
+
+Corona discharge is challenging to detect in daylight because of the low level of visible radiation. High-voltage laboratories often use high-performance digital cameras to find corona discharges at night.
+
+
 Air is a conductor if enough energy is available to ionize the air molecules. This creates both negative and positive charges, which drift, creating a current flow.
 
 The breakdown field strength for dry air is, IIRC 3MV/m. In practice sharp points allow even a few hundred volts to create field-strengths exceeding that, and certainly by 1kV you have to avoid sharp points or you just get strong corona discharge around them.
@@ -53,5 +63,7 @@ T. Gregory Lewis, George Karady and Murray D. Sirkis, “An Analysis of the Freq
 [2] https://forum.arduino.cc/t/can-anyone-explain-how-current-discharging-into-the-air-works/194160/2
 
 [3] https://www.azooptics.com/News.aspx?newsID=27955
+
+[4] Riba, J.-R., & Bas-Calopa, P. (2022) Use of DSLR and Sonic Cameras to Detect and Locate High-Voltage Corona Discharges. Sensors, 22(19), 7250. https://www.mdpi.com/1424-8220/22/19/7250/htm
 
 </div>
