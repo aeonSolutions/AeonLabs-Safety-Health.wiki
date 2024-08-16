@@ -27,6 +27,8 @@ Last update: 16-08-2024
 
 <div align="justify">
 
+Air is a conductor if enough energy is available to ionize the air molecules. This creates both negative and positive charges, which drift, creating a current flow.
+
 “.. the audible corona ( the hissing sound) is the result of the movement of electrons in sufficient numbers to momentarily displace the air molecules. This displacement results in a mini-vacuum the collapse of which creates a miniature thunderclap. The movement of the electrons in sufficient numbers constitutes a micro-arc which creates Hertzian waves that can be detected as radio interference [1]”.
 
 [1] is an excellent, in-depth treatment of the phenomenon of corona discharge.
