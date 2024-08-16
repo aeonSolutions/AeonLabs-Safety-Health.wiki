@@ -29,11 +29,21 @@ Last update: 16-08-2024
 
 Air is a conductor if enough energy is available to ionize the air molecules. This creates both negative and positive charges, which drift, creating a current flow.
 
+The breakdown field strength for dry air is, IIRC 3MV/m. In practice sharp points allow even a few hundred volts to create field-strengths exceeding that, and certainly by 1kV you have to avoid sharp points or you just get strong corona discharge around them.
+
+Corona discharge is the principal mechanism for low current flow into the air, the high electric field strength causes a local breakdown in the air and the ions move towards the point or away depending on the sign. It's commonly seen when removing nylon clothing in the dark when static build-up discharges.
+
+Higher powers available lead to sparks with a well-defined channel of ionized air that carries a far higher current density (heating the air enough to make it a blue-white hot plasma (10 to 20kK or thereabouts I think). By comparison corona discharge is a much colder phenomenon, giving off very faint light (recombination of ion pairs?).
+
+The behavior of DC and high-frequency AC discharges is rather different, but it's still ionized air molecules and free electrons as charge carriers.[2]
+
 “.. the audible corona ( the hissing sound) is the result of the movement of electrons in sufficient numbers to momentarily displace the air molecules. This displacement results in a mini-vacuum the collapse of which creates a miniature thunderclap. The movement of the electrons in sufficient numbers constitutes a micro-arc which creates Hertzian waves that can be detected as radio interference [1]”.
 
-[1] is an excellent, in-depth treatment of the phenomenon of corona discharge.
+<br>
 
+#### Sources
+[1] is an excellent, in-depth treatment of the phenomenon of corona discharge.
 T. Gregory Lewis, George Karady and Murray D. Sirkis, “An Analysis of the Frequency Characteristics of Corona Discharge at Low Pressure “ July 1991, available on [National Technical Reports Library](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA239940.xhtml), USA
 
-
+[2] https://forum.arduino.cc/t/can-anyone-explain-how-current-discharging-into-the-air-works/194160/2
 </div>
