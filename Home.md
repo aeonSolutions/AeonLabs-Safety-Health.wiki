@@ -20,7 +20,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update:16-08-2024
+Last update:18-08-2024
 </p>
 
 # Safety &amp; Health
@@ -144,3 +144,6 @@ This is an extensive and time-consuming subject that requires an understanding o
 
 #### Known Devices and Gadgets
 List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
+
+Also, make sure to read the discussions here's the link:
+https://github.com/aeonSolutions/AeonLabs-Safety-Health/discussions
