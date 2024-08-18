@@ -145,5 +145,10 @@ This is an extensive and time-consuming subject that requires an understanding o
 #### Known Devices and Gadgets
 List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
 
-Also, make sure to read the discussions here's the link:
-https://github.com/aeonSolutions/AeonLabs-Safety-Health/discussions
+Also, make sure to read the discussions. Link below.
+
+<div align="center">
+<a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/discussions">
+   <img src="https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-Safety-Health">
+</a>
+</div>
