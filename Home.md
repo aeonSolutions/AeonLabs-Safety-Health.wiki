@@ -28,7 +28,7 @@ Last update:18-08-2024
 
 <br>
 
-## The Problem
+## 🔸 The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
 
 There are 40,000 women who are persecuted and attacked per year with some device or contraption that causes the medical condition known as "cancer". Worse, many medical treatments are the main reason for death.
@@ -69,7 +69,7 @@ Did you like any of my PCB KiCad Designs? Help and Support my open work by becom
 
 <br>
 
-## When Someone is Involved in Some Kind of Aggression at a Distance
+## 🔸 When Someone is Involved in Some Kind of Aggression at a Distance
 Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that makes it is even harder to detect it.  
 
 Wireless invisible aggressions' main target is the neurobiology in a person's body. The fast and easier targets are the sensing ability, for instance, listening \ hearing, seeing, feeling touching, and smelling.  The wireless aggressions that mimic natural patterns, frequencies, vibrations, and radiation are the ones used to deceive and steal someone. For instance, natural nature sounds such as water in a river, artificial sun rays from a hot summer day, and many more. 
@@ -85,7 +85,7 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 
 <br>
 
-## How to Proceed
+## 🔸 How to Proceed
 If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository (see Table 1 above). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
 
 ⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** <br>
@@ -93,7 +93,7 @@ If you are certain some kind of wireless aggression causes your health-related p
 
 <br>
 
-## Where to Complaint, Where & How to Report
+## 🔸 Where to Complaint, Where & How to Report
 If you are a Portuguese citizen, only on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH) is possible to raise a complaint about "Bio-Terrorism". It is an early development platform that lacks many important features. When complaining make sure to add the following specific data to the description box:
 - Sub-type of wireless aggression ( electromagnetic, acoustic, photonic, thermal, etc)
 - Full name of the victim and his\her citizen ID
@@ -111,7 +111,7 @@ Stay safe.
 
 <br>
 
-## Medicine
+## 🔸 Medicine
 
 #### Complementary Medicines 
 Complementary medicines are known to assist in the treatment and cure of these kinds of health-related problems
@@ -123,7 +123,7 @@ Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To vi
 
 <br>
 
-## Important Publications
+## 🔸 Important Publications
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
 
 Other useful information:
@@ -138,7 +138,7 @@ What other people are talking about these subjects discussed here. [Continue rea
 
 <br>
 
-## How Can Directed Energy Devices, Such as Microwaves and Lasers, be Detected
+## 🔸 How Can Directed Energy Devices, Such as Microwaves and Lasers, be Detected
 This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible, but not all, to continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
 
 
