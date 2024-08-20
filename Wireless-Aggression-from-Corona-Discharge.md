@@ -55,6 +55,8 @@ The behavior of DC and high-frequency AC discharges is rather different, but it'
 ### Methods of Partial Discharge Detection <sup>[3]</sup>
 Partial discharges emit UV and visible light, as well as chemicals, a local temperature rise, and current pulses. As a result, partial discharges are frequently detected using electromagnetic techniques, such as X-ray detectors, UHF and VHF antennas, acoustic and ultrasonic sensors, optical and infrared detectors, and radio interference voltage and partial discharge detectors. Only particular detection techniques enable the precise determination of partial discharge sites.
 
+by passing a silent electrical discharge, produces UV, which in turn, O<sub>2</sub> is converted to O<sub>3</sub> in the atmosphere. In the conversation process, photons are absorbed, creating a dark spot effect. 
+
 Open hardware electronics capable of doing corona discharge active monitoring
 - ⌛ [Smart Corona Discharge Detector](https://github.com/aeonSolutions/AeonLabs-Safety-Health-Smart-Corona-Discharge-Detector)  [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/README.md#contribute-to-open-hardware-)
 
