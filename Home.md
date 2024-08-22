@@ -36,6 +36,11 @@ There are 40,000 women who are persecuted and attacked per year with some device
 
 Simply, because the victim is not capable of turning off the devices that attack him/her repetitively and recurrently. All because the victim does not have a device capable of detecting and monitoring this type of invisible and wireless aggression. And as if it weren't enough, it's a mandatory condition, to have some daily record, a #LogBook, a #history of occurrences of this type of aggression, capable of serving as evidence, preferably one that can be used in "real-time" and remotely by authorities and law enforcement. 
 
+<div align="center">
+  <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/qauntum_wireless_aura.png"> <br>
+  <sup> The "new" digital pictures of an Aura show how the new wireless aggressions happen in a person's body </sup>
+</div>
+
 <br>
 
 ## ⚠️ Safety Usage of the Smart Devices Provided ⚠️
