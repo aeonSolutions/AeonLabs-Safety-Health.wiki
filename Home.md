@@ -128,6 +128,7 @@ Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To vi
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
 
 Other useful information:
+- [Modelling of a Human Body's Electromagnetism](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Modelling-of-a-Human-Body's-Electromagnetism)
 - [Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)
 - [Wireless Aggression from Corona Discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge) 
 
