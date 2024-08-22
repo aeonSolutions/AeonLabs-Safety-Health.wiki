@@ -20,7 +20,7 @@
 
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
- <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person">Change Language</a> <br>
+ <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology">Change Language</a> <br>
 Last update: 22-08-2024
 </p>
 
