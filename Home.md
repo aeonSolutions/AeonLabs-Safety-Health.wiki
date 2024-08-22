@@ -120,6 +120,12 @@ Stay safe.
 
 <br>
 
+## 🔸 What are the Sensors of the Human Body?
+Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors.
+[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-are-the-sensors-of-the-human-body%3F)
+
+<br>
+
 ## 🔸 Medicine
 
 #### Complementary Medicines 
