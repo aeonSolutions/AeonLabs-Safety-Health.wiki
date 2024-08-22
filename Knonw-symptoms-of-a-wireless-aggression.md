@@ -33,6 +33,10 @@ A biological effect is often the simple expression of a spontaneous regulation o
 
 Electromagnetic fields encountered daily in the environment or at home are generally extremely low frequencies well below the threshold at which harmful effects occur (100 mA/m²). 
 
+### Static Electricity
+What's The Effect Of Static Electricity On The Human Body？ <br>
+Serious static electricity will cause irritating spots on the human skin and also make people feel irritable, dizzy, and chest tightness, and nasopharynx. Discomfort can even cause bronchitis, asthma, and arrhythmias. [Continue reading here](https://www.linkedin.com/pulse/whats-effect-static-electricity-human/)
+
 <br>
 
 ### [Extremely low frequencies (ELF)](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#extremely-low-frequencies-elf-)<sup>[1]</sup>
