@@ -31,7 +31,8 @@ Last update: 22-08-2024
 The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Some studies have uncovered statistical correlations, but fail to explain the causal link. When in doubt, the precautionary principle is applied[1]. 
 
 <div align="center">
- <img height="" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/Electricity%20in%20the%20atmosphere%20effect%20on%20human%20body.png">
+ <img height="" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/Electricity%20in%20the%20atmosphere%20effect%20on%20human%20body.png"> <br>
+<sup> Source: Stack Exchange - Physics Community</sup>
 </div>
 
 <br>
