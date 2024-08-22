@@ -185,4 +185,4 @@ when the aggression happens in a continued and over time the victim is subject t
 
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
-[2] website: https://eu.azcentral.com/story/entertainment/life/2019/11/13/what-causes-static-electricity-how-do-i-get-rid-of-it/4165052002/
+<br> [2] website: https://eu.azcentral.com/story/entertainment/life/2019/11/13/what-causes-static-electricity-how-do-i-get-rid-of-it/4165052002/
