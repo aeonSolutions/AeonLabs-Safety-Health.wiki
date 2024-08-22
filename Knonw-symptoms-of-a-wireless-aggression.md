@@ -60,6 +60,14 @@ Dryer sheets also can reduce static electricity. Rubbing them on carpeting once 
 You may want to avoid rubber-soled shoes. You’re walking on insulators, allowing static electricity to build with every step, especially on wool carpet. Try leather-soled shoes instead.
 
 And maybe don't wear wool. The fabric is a more efficient conductor than cotton, meaning it can build up quite the static charge. You may even hear the crackle of static electricity as you pull on that flannel shirt or wrap yourself in a wool blanket. It’s almost as if you put on a generator. 
+
+
+
+<div align="center">
+ <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/static_electricity_aura.png"> <br>
+<sup> Source: Google</sup>
+</div>
+
 <br>
 
 ### [Extremely low frequencies (ELF)](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#extremely-low-frequencies-elf-)<sup>[1]</sup>
