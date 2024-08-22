@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 08-08-2024
+Last update: 22-08-2024
 </p>
 
 The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Some studies have uncovered statistical correlations, but fail to explain the causal link. When in doubt, the precautionary principle is applied[1]. 
@@ -34,9 +34,21 @@ A biological effect is often the simple expression of a spontaneous regulation o
 Electromagnetic fields encountered daily in the environment or at home are generally extremely low frequencies well below the threshold at which harmful effects occur (100 mA/m²). 
 
 ### Static Electricity
-What's The Effect Of Static Electricity On The Human Body？ <br>
-Serious static electricity will cause irritating spots on the human skin and also make people feel irritable, dizzy, and chest tightness, and nasopharynx. Discomfort can even cause bronchitis, asthma, and arrhythmias. [Continue reading here](https://www.linkedin.com/pulse/whats-effect-static-electricity-human/)
+*What's The Effect Of Static Electricity On The Human Body？* <br>
+Serious static electricity will cause irritating spots on the human skin and also make people feel irritable, dizzy, and chest tightness, and nasopharynx. Discomfort can even cause bronchitis, asthma, and arrhythmias. 
 
+*How do I get rid of static electricity?* [2] <br>
+You may not eliminate all shocks, what with nature’s abundance of electrons. But you can lessen their frequency and intensity.
+
+Among the easiest and most efficient fixes is to humidify your home, providing the water vapor needed for electrons to roam. Humidifiers cost anywhere from $15 to $250, depending on size and features.
+
+For a more targeted application, try an anti-static spray ($5-$9 a can). A quick spritz on clothes and furniture can take care of electron buildup.
+
+Dryer sheets also can reduce static electricity. Rubbing them on carpeting once a week can lessen the risk of static shocks, but given the time and work involved, you might think a few zaps are worth spending more time watching TV.
+
+You may want to avoid rubber-soled shoes. You’re walking on insulators, allowing static electricity to build with every step, especially on wool carpet. Try leather-soled shoes instead.
+
+And maybe don't wear wool. The fabric is a more efficient conductor than cotton, meaning it can build up quite the static charge. You may even hear the crackle of static electricity as you pull on that flannel shirt or wrap yourself in a wool blanket. It’s almost as if you put on a generator. 
 <br>
 
 ### [Extremely low frequencies (ELF)](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#extremely-low-frequencies-elf-)<sup>[1]</sup>
@@ -154,4 +166,4 @@ when the aggression happens in a continued and over time the victim is subject t
 
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
-
+[2] website: https://eu.azcentral.com/story/entertainment/life/2019/11/13/what-causes-static-electricity-how-do-i-get-rid-of-it/4165052002/
