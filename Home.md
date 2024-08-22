@@ -130,7 +130,7 @@ Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors
 - [What is sensory wireless aggression at a distance ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Wireless-Aggression-at-a-Distance)
 - [what is wireless Electronic Harassment: of a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Electronic-Harassment:-of-a-Person)
 - [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
--[what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
+- [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
 <br>
 
