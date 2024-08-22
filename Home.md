@@ -36,6 +36,9 @@ There are 40,000 women who are persecuted and attacked per year with some device
 
 Simply, because the victim is not capable of turning off the devices that attack him/her repetitively and recurrently. All because the victim does not have a device capable of detecting and monitoring this type of invisible and wireless aggression. And as if it weren't enough, it's a mandatory condition, to have some daily record, a #LogBook, a #history of occurrences of this type of aggression, capable of serving as evidence, preferably one that can be used in "real-time" and remotely by authorities and law enforcement. 
 
+### Quantum Electrodynamics
+Quantum Electrodynamics (QED) is defined as the most successful quantum field theory, particularly applied to simple atoms, enabling highly accurate theoretical predictions and precise experimental measurements in the field of precision physics.<sub> AI-generated definition based on: [Physics Reports, 2005](https://www.sciencedirect.com/science/article/pii/S0370157305003637) </sub>
+
 <div align="center">
   <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/qauntum_wireless_aura.png"> <br>
   <sup> <b>The "new" digital pictures of an Aura show how the new wireless aggressions happen near a person's body<b> </sup>
