@@ -22,4 +22,7 @@ Last update:22-08-2024
 
 <div align="justify">
 
+- [Modelling the interaction of electromagnetic fields (10 MHz-10 GHz) with the human body: methods and applications](https://pubmed.ncbi.nlm.nih.gov/18653928/#:~:text=Numerical%20modelling%20of%20the%20interaction,and%20rate%20of%20energy%20deposition.)
+- [Electromagnetic Modeling of Human Body Using High Performance Computing](https://www.sciencedirect.com/science/article/pii/S187538921730192X)
+
 </div>
