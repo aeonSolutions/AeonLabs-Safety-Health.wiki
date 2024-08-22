@@ -38,7 +38,7 @@ Simply, because the victim is not capable of turning off the devices that attack
 
 <div align="center">
   <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/qauntum_wireless_aura.png"> <br>
-  <sup> The "new" digital pictures of an Aura show how the new wireless aggressions happen in a person's body </sup>
+  <sup> <b>The "new" digital pictures of an Aura show how the new wireless aggressions happen near a person's body<b> </sup>
 </div>
 
 <br>
