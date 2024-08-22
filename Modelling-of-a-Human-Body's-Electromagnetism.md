@@ -22,7 +22,9 @@ Last update:22-08-2024
 
 <div align="justify">
 
-- [Modelling the interaction of electromagnetic fields (10 MHz-10 GHz) with the human body: methods and applications](https://pubmed.ncbi.nlm.nih.gov/18653928/#:~:text=Numerical%20modelling%20of%20the%20interaction,and%20rate%20of%20energy%20deposition.)
-- [Electromagnetic Modeling of Human Body Using High Performance Computing](https://www.sciencedirect.com/science/article/pii/S187538921730192X)
+Numerical modelling of the interaction between electromagnetic fields (EMFs) and the dielectrically inhomogeneous human body provides a unique way of assessing the resulting spatial distributions of internal electric fields, currents, and rate of energy deposition. [1] 
+
+- [1] [Modelling the interaction of electromagnetic fields (10 MHz-10 GHz) with the human body: methods and applications](https://pubmed.ncbi.nlm.nih.gov/18653928/#:~:text=Numerical%20modelling%20of%20the%20interaction,and%20rate%20of%20energy%20deposition.)
+- [2] [Electromagnetic Modeling of Human Body Using High Performance Computing](https://www.sciencedirect.com/science/article/pii/S187538921730192X)
 
 </div>
