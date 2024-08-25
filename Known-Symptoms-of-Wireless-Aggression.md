@@ -60,6 +60,11 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 
 <br>
 
+**How to detect on the spot** <br>
+[Click here to learn how to detect on the spot](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)
+
+<br>
+
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
 <br> [2] website: https://eu.azcentral.com/story/entertainment/life/2019/11/13/what-causes-static-electricity-how-do-i-get-rid-of-it/4165052002/
