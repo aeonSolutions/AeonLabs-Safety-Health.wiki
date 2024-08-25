@@ -35,7 +35,7 @@ Beyond certain thresholds, ionizing radiation can alter the functioning of tissu
 - hair loss
 - radiological burns
 - [acute radiation syndrome](https://en.wikipedia.org/wiki/Acute_radiation_syndrome)
-- high pitch, continuous repeating sound indicates the presence of some type of [coronal electric discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge) nearby
+- continuous repeating sound indicates the presence of some type of [coronal electric discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge) nearby
 
 The threshold for the occurrence of [acute radiation syndrome(link is external)](http://www.greenfacts.org/fr/glossaire/pqrs/syndrome-irradiation-aigue.htm) is around 1 Sv.
 
