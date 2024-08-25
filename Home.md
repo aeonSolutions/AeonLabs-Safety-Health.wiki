@@ -39,7 +39,7 @@ Simply, because the victim is not capable of turning off the devices that attack
 ### Quantum Electrodynamics
 Quantum Electrodynamics (QED) is defined as the most successful quantum field theory, particularly applied to simple atoms, enabling highly accurate theoretical predictions and precise experimental measurements in the field of precision physics.<sub> AI-generated definition based on: [Physics Reports, 2005](https://www.sciencedirect.com/science/article/pii/S0370157305003637) </sub> <br>
 
-In the digital picture below it is depicted how the new wireless aggressions happen near a person's body.
+In the digital picture below depicts how the "new" wireless aggressions happen near a person's body.
 
 <div align="center">
   <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/qauntum_wireless_aura.png"> <br>
