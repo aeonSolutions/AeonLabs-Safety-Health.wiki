@@ -143,12 +143,16 @@ Thermo and hygrometer imbalances require immediate wear of protective clothes re
 <br>
 
 ### Tinnitus and Insomnias
-Tinnitus is the term for hearing sounds that come from inside your body, rather than from an outside source. It’s often described as “ringing in the ears”, although several sounds can be heard, including:
+Tinnitus is the term for hearing sounds that come from inside your body, rather than from an outside source. It’s often described as “ringing in the ears”, although several types of continuous repeating sound can be heard, including:
+
 - buzzing
 - humming
 - grinding
 - hissing
 - whistling
+- high pitch
+ 
+... continuous repeating sound indicates the presence of some type of [coronal electric discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge) nearby.
 
 Some people may hear sounds similar to music or singing, and others may hear noises that beat in time with their pulse (pulsatile tinnitus). You can [read more on Wikipedia](https://en.wikipedia.org/wiki/Tinnitus). In summary, every time one listens to a sound caused by electricity in the air,  if you're inside a building it means someone or some device is throwing electricity at you. An example of it is what is known as [tinnitus](https://simple.wikipedia.org/wiki/Tinnitus). 
 
