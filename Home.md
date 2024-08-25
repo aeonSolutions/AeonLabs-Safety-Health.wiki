@@ -121,6 +121,12 @@ To this date, sending a live data stream to the authorities and law enforcement 
 
 Stay safe. 
 
+### Report Cybercrime
+If you have fallen victim to cybercrime, click on one of the links below to be redirected to the reporting website of your country. Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to lodge a complaint.
+
+To report cybercrime use the link below:
+https://www.europol.europa.eu/report-a-crime/report-cybercrime-online
+
 <br>
 
 ## 🔸 What are the Sensors of the Human Body?
