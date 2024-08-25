@@ -102,6 +102,10 @@ If you are certain some kind of wireless aggression causes your health-related p
 ⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** <br>
 ⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** <br>
 
+### What to do and react in case of a wireless aggression
+[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
+
+
 <br>
 
 ## 🔸 Where to Complaint, Where & How to Report
@@ -116,9 +120,6 @@ To this date, sending a live data stream to the authorities and law enforcement 
 ⚠️ **I strongly recommend and advise having a Facebook page, to Log any case of aggression or personal damage made to one's body**, set up with minimum access to other profiles and limited to close/trustworthy network connections, for instance, family and friends, to enable automated and real-time analysis for near real-time identification of this type of wireless aggression at a distance, made by authorities and third-party unknown organizations and individuals, so the aggression and the aggressor can be identified in the shortest amount of time possible, preferably in the order of milliseconds.  
 
 Stay safe. 
-
-#### What to do and react in case of a wireless aggression
-[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
 
 <br>
 
