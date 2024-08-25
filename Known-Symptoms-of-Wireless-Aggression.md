@@ -52,67 +52,11 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 
 
 ## Known symptoms of wireless aggression
+- [Electromagnetic hypersensitivity](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Electromagnetic-hypersensitivity)
+- [Thermo and Hygrometer Imbalances](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Thermo-and-Hygrometer-Imbalances)
+- [Tinnitus and Insomnias](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Tinnitus-and-Insomnias)
+- [Neuro Sensory interference and Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression)
 
-### [Electromagnetic hypersensitivity](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#electromagnetic-hypersensitivity)<sup>[1]</sup>
-Electrohypersensitive people complain of symptoms that they attribute to the proximity or use of equipment generating electromagnetic fields of different frequencies (low frequency and radio frequency range). The reported symptoms are very diverse, such as headaches, tiredness, sleep, digestion, concentration and memory problems, anxiety and depressive tendencies, cardiac arrhythmia, muscle pain…
-
-To date, there is no specific profile of symptoms that allows a diagnosis. The symptoms can be similar to other disorders or diseases and are frequently encountered in the general population.
-
-The majority of exposure studies conducted to date have not demonstrated a causal link between non-ionizing electromagnetic fields and the symptoms described. But the research continues. Work is underway within Sciensano to create an exposure protocol that will accurately assess the relationship between exposure and symptoms.  If you are interested in this project, do not hesitate to contact us.
-
-<br>
-
-### Thermo and hygrometer imbalances
-- Extreme localized muscle tension
-- Extremely localized muscle relaxation
-  
-Thermo and hygrometer imbalances require immediate wear of protective clothes regardless of weather or season. in particular, wearing a winter polar jacket (impermeable) during all times the aggression is happening and until the victim's body starts to be hot and comfortable to the point of showing a pink face.  The author recommends one from the "North Face" brand or with equal thermal and hygrometic properties. 
-
-<br>
-
-### Tinnitus and Insomnias
-Tinnitus is the term for hearing sounds that come from inside your body, rather than from an outside source. It’s often described as “ringing in the ears”, although several types of continuous repeating sound can be heard, including:
-
-- buzzing
-- humming
-- grinding
-- hissing
-- whistling
-- high pitch
- 
-... continuous repeating sound indicates the presence of some type of [coronal electric discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge) nearby.
-
-Some people may hear sounds similar to music or singing, and others may hear noises that beat in time with their pulse (pulsatile tinnitus). You can [read more on Wikipedia](https://en.wikipedia.org/wiki/Tinnitus). In summary, every time one listens to a sound caused by electricity in the air,  if you're inside a building it means someone or some device is throwing electricity at you. An example of it is what is known as [tinnitus](https://simple.wikipedia.org/wiki/Tinnitus). 
-
-Tinnitus and insomnias require immediate correction of [circadian rhythms](https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx) in the victim.  Changes in the circadian rhythms due to tinnitus and insomnias cause thermo and hygrometer imbalances and therefore require immediate wear of protective clothes regardless of weather or season. in particular, wearing a winter polar jacket (impermeable) during all times the aggression is happening and until the victim's body starts to be hot and comfortable to the point of showing a pink face and also when all sleep cycles are resynchronized, usually after a good and restful nap. The author recommends one from the "North Face" brand or with equal thermal and hygrometric properties.
-
-### Neuro Sensory interference and Aggression
-This type of wireless aggression targets the "5 senses" in the body of a person and victim. Commonly referred to as "sensory overload" the attacker is able to overload, at a distance, one or more sensory systems: 
-- auditory, hearing \ listening
-- visual \ seeing 
-- smell 
-- taste
-- touch   
-
-using some type of device or set of devices set up with the purpose and intent to cause harm.  Click next to [see a few examples of devices that can be used with ill and devious intent and capable of causing harm](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm).  
-
-When the attacker is targeting and overloading the primary senses in a person ( auditory, visual, and touch) the victim focuses his\her attention on what is being overloaded and as a direct and immediate consequence shows the following symptoms:
-- distraction (different from abstraction)
-- abstraction
-- reduced listening capability, with limited memorization of what is listening. <br>
-for cases of memory and temporary amnesia, use cards with written text fixed to a wall.
-- when socializing and talking, is possible to identify:
-   - brief pauses in the speech
-   - reduced reasoning and arguing when talking
-   - out-of-context comments
-   - etc.    
-
-when the aggression happens in a continued and over time the victim is subject to the types of aggression typified in "neurolinguistics interference and programming". These types of aggressions are classified as "slavery" and also "biological terrorism" sub-type [radiation](https://en.wikipedia.org/wiki/Radiological_warfare) and [vibration](https://en.wikipedia.org/wiki/Sonic_weapon).
-
-<br>
-
-**How to detect on the spot** <br>
-[Click here to learn how to detect on the spot](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)
 
 <br>
 
