@@ -88,10 +88,10 @@ Wireless invisible aggressions' main target is the neurobiology in a person's bo
 In a simplistic way, whenever someone denies or refuses to talk about any type of distant neurosensory aggression it is because...
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)...
 
-#### Visual Signs  of a Wireless Invisible Aggression 
+### Visual Signs  of a Wireless Invisible Aggression 
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Visual-Signs--of-a-Wireless-Invisible-Aggression)
 
-#### Known Symptoms of Wireless Aggression
+### Known Symptoms of Wireless Aggression
 [Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-symptoms-of-a-wireless-aggression)...
 
 <br>
