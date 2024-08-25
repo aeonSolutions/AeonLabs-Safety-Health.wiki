@@ -56,7 +56,7 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 - [Thermo and Hygrometer Imbalances](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Thermo-and-Hygrometer-Imbalances)
 - [Tinnitus and Insomnias](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Tinnitus-and-Insomnias)
 - [Neuro Sensory interference and Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression)
-
+- Neuromuscular \ Neuromotor Interference and Aggression
 
 <br>
 
