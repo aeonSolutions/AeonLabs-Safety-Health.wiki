@@ -21,12 +21,12 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 22-08-2024
+Last update: 26-08-2024
 </p>
 
 
 
-### [Electricity in the atmosphere: effect on human body and on electric components](https://physics.stackexchange.com/questions/540012/electricity-in-the-atmosphere-effect-on-human-body-and-on-electric-components)
+### [Electricity in the atmosphere: effect on the human body and on electric components](https://physics.stackexchange.com/questions/540012/electricity-in-the-atmosphere-effect-on-human-body-and-on-electric-components)
 
 The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Some studies have uncovered statistical correlations, but fail to explain the causal link. When in doubt, the precautionary principle is applied[1]. 
 
@@ -59,7 +59,7 @@ Dryer sheets also can reduce static electricity. Rubbing them on carpeting once 
 
 You may want to avoid rubber-soled shoes. You’re walking on insulators, allowing static electricity to build with every step, especially on wool carpet. Try leather-soled shoes instead.
 
-And maybe don't wear wool. The fabric is a more efficient conductor than cotton, meaning it can build up quite the static charge. You may even hear the crackle of static electricity as you pull on that flannel shirt or wrap yourself in a wool blanket. It’s almost as if you put on a generator. 
+And maybe don't wear wool. The fabric is a more efficient conductor than cotton, meaning it can build up quite a static charge. You may even hear the crackle of static electricity as you pull on that flannel shirt or wrap yourself in a wool blanket. It’s almost as if you put on a generator. 
 
 
 
@@ -108,7 +108,7 @@ These thermal effects above 4W/kg can be harmful. The onset of the thermal effec
 
 <br>
 
-### [Ionizing radiation](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#ionizing-radiation)<sup>[1]</sup>
+### [Ionizing Radiation](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#ionizing-radiation)<sup>[1]</sup>
 Ionizing radiation damages tissues and organs depending on the [dose received or absorbed (Gy)](https://www.sciensano.be/fr/sujets-sante/champs-electromagnetiques-incl-ionisants-en-non-ionisants).
 
 Beyond certain thresholds, ionizing radiation can alter the functioning of tissues and organs and produce acute effects:
@@ -116,7 +116,8 @@ Beyond certain thresholds, ionizing radiation can alter the functioning of tissu
 - rash
 - hair loss
 - radiological burns
-- acute radiation syndrome. 
+- [acute radiation syndrome](https://en.wikipedia.org/wiki/Acute_radiation_syndrome)
+- high pitch, continuous repeating sound indicates the presence of some type of coronal electric discharge nearby
 
 The threshold for the occurrence of [acute radiation syndrome(link is external)](http://www.greenfacts.org/fr/glossaire/pqrs/syndrome-irradiation-aigue.htm) is around 1 Sv.
 
