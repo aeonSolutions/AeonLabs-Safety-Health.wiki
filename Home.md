@@ -125,7 +125,7 @@ Stay safe.
 If you have been confronted with a terrorist attack abroad, you will find information on the Belgium [website](http://www.attentatsetranger.be/) and also https://victimes.cfwb.be/vous-etes-victime-de/acte-terroriste/
 
 ### Report Cybercrime
-If you have fallen victim to cybercrime, click on one of the links below to be redirected to the reporting website of your country. Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to lodge a complaint.
+If you have fallen victim to cybercrime, click on the Europol link below to be redirected to the reporting website of your country. Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complaint with the local police, simply because they are not trained and prepared to receive this type of "bio terrorism" complaint. When possible **ALWAYS** use the online complaint forms.  
 
 To report cybercrime use the link below:
 https://www.europol.europa.eu/report-a-crime/report-cybercrime-online
