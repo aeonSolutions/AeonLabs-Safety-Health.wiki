@@ -99,7 +99,7 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 ## 🔸 How to Proceed
 If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository (see Table 1 above). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
 
-⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** <br>
+⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** [Buy a EMF detector](https://s.click.aliexpress.com/e/_DFhcvY7)<br>
 ⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** <br>
 
 ### What to do and react in case of a wireless aggression
