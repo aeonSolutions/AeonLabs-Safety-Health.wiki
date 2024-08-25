@@ -44,86 +44,14 @@ A biological effect is often the simple expression of a spontaneous regulation o
 
 Electromagnetic fields encountered daily in the environment or at home are generally extremely low frequencies well below the threshold at which harmful effects occur (100 mA/m²). 
 
-### Static Electricity
-*What's The Effect Of Static Electricity On The Human Body？* <br>
-Serious static electricity will cause irritating spots on the human skin and also make people feel irritable, dizzy, and chest tightness, and nasopharynx. Discomfort can even cause bronchitis, asthma, and arrhythmias. 
-
-*How do I get rid of static electricity?* [2] <br>
-You may not eliminate all shocks, what with nature’s abundance of electrons. But you can lessen their frequency and intensity.
-
-Among the easiest and most efficient fixes is to humidify your home, providing the water vapor needed for electrons to roam. Humidifiers cost anywhere from $15 to $250, depending on size and features.
-
-For a more targeted application, try an anti-static spray ($5-$9 a can). A quick spritz on clothes and furniture can take care of electron buildup.
-
-Dryer sheets also can reduce static electricity. Rubbing them on carpeting once a week can lessen the risk of static shocks, but given the time and work involved, you might think a few zaps are worth spending more time watching TV.
-
-You may want to avoid rubber-soled shoes. You’re walking on insulators, allowing static electricity to build with every step, especially on wool carpet. Try leather-soled shoes instead.
-
-And maybe don't wear wool. The fabric is a more efficient conductor than cotton, meaning it can build up quite a static charge. You may even hear the crackle of static electricity as you pull on that flannel shirt or wrap yourself in a wool blanket. It’s almost as if you put on a generator. 
+- [Static Electricity](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Static-Electricity)
+- [Extremely low frequencies (ELF)](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Extremely-low-frequencies-(ELF))
+- [Low Frequencies](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Low-Frequencies)
+- [Radio Frequencies](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Radio-Frequencies)
+- [Ionizing Radiation](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Ionizing-Radiation)
 
 
-
-<div align="center">
- <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/static_electricity_aura.png"> <br>
-<sup> Source: Google</sup>
-</div>
-
-<br>
-
-### [Extremely low frequencies (ELF)](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#extremely-low-frequencies-elf-)<sup>[1]</sup>
-The [U.S. DEPARTMENT OF LABOR](https://www.osha.gov/elf-radiation#:~:text=Extremely%20low%20frequency%20(ELF)%20fields,electrical%20wiring%2C%20and%20electrical%20equipment.) defines Extremely low frequency (ELF) fields include alternating current (AC) fields and other electromagnetic, non-ionizing radiation from 1 Hz to 300 Hz. ELF fields at 60 Hz are produced by power lines, electrical wiring, and electrical equipment. Some epidemiological studies have suggested increased cancer risk associated with magnetic field exposures near electric power lines. On their website, it is possible to find:
-- Standards: There are currently no specific OSHA standards that address extremely low frequency (ELF) fields.
-- Health Effects: Provides general health effects reviews and static fields information. 
-- Hazard Locations and Solutions: Describes where significant exposures may occur and what may be useful in identifying significant exposures and possible solutions.
-- Evaluating Exposure: Provides references that may aid in evaluating ELF exposures.
-- ELF Safety Programs: Extremely low frequency (ELF) radiation safety programs are often a part of a larger radiation or non-ionizing radiation safety program.
-
-More characteristics of this type of wireless aggression at a distance:
-- The lower the frequencies, the greater the differences between the electric field and the magnetic field. 
-- The electric field does not pass through the body (or to only a slight degree) and can easily be blocked by a wall, vegetation, etc.
-- Near a high-voltage power line, we can observe some sensations that are related to the electric field:
-  - superficial tickling of the skin
-  - tingling
-  - slight electric shocks (when touching a metal object near a high-voltage power line)
-  - crackling noise (when it is raining near a high-voltage power line).
-
-The effects of the magnetic field on high-voltage power lines are more controversial. A low but prolonged exposure may increase the risk of childhood leukemia without any biological mechanism having been demonstrated to date. In fact, there is currently no scientific consensus on the causal links between ELF electromagnetic fields and childhood leukemia.
-
-<br>
-
-### [Low Frequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#low-frequencies)<sup>[1]</sup>
-At low frequencies, electric and magnetic fields generate low-intensity currents that flow around the body, called “induced currents”. 
-
-These currents are already naturally present in the body. But beyond a certain intensity, much higher than is common in our daily life, the induced currents can cause the stimulation of excitable tissues (flash of light, contraction of the muscles, etc.). 
-
-This type of wireless aggression is really hard to detect and prevent by moving the body. When the victim detects is being hit, some type of neuromuscular interference and involuntary muscle activity (tension or relaxation) is already happening in his\her body.
-<br>
-
-### [Radiofrequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#radiofrequencies)<sup>[1]</sup>
-The electromagnetic fields of radio frequencies can have a thermal effect: the body absorbs radio waves that it converts into heat. 
-
-The magnitude used to represent energy to heat conversion is the Specific Absorption Rate (SAR) which is expressed in Watt/kg.
-
-These thermal effects above 4W/kg can be harmful. The onset of the thermal effects of radiofrequency determines the exposure limits (SAR: 0,08 W/kg, or 42 V/m at 900 MHz).  
-
-<br>
-
-### [Ionizing Radiation](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#ionizing-radiation)<sup>[1]</sup>
-Ionizing radiation damages tissues and organs depending on the [dose received or absorbed (Gy)](https://www.sciensano.be/fr/sujets-sante/champs-electromagnetiques-incl-ionisants-en-non-ionisants).
-
-Beyond certain thresholds, ionizing radiation can alter the functioning of tissues and organs and produce acute effects:
-
-- rash
-- hair loss
-- radiological burns
-- [acute radiation syndrome](https://en.wikipedia.org/wiki/Acute_radiation_syndrome)
-- high pitch, continuous repeating sound indicates the presence of some type of [coronal electric discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge) nearby
-
-The threshold for the occurrence of [acute radiation syndrome(link is external)](http://www.greenfacts.org/fr/glossaire/pqrs/syndrome-irradiation-aigue.htm) is around 1 Sv.
-
-The damage depends on the type of radiation and the sensitivity of the different tissues and organs. As ionizing radiation increases, the dangers also increase.
-
-<br>
+## Known symptoms of wireless aggression
 
 ### [Electromagnetic hypersensitivity](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#electromagnetic-hypersensitivity)<sup>[1]</sup>
 Electrohypersensitive people complain of symptoms that they attribute to the proximity or use of equipment generating electromagnetic fields of different frequencies (low frequency and radio frequency range). The reported symptoms are very diverse, such as headaches, tiredness, sleep, digestion, concentration and memory problems, anxiety and depressive tendencies, cardiac arrhythmia, muscle pain…
