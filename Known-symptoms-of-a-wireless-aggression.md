@@ -91,7 +91,7 @@ The effects of the magnetic field on high-voltage power lines are more controver
 
 <br>
 
-### [Low frequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#low-frequencies)<sup>[1]</sup>
+### [Low Frequencies](https://www.sciensano.be/en/health-topics/electromagnetic-fields-incl-ionising-and-non-ionising/symptoms#low-frequencies)<sup>[1]</sup>
 At low frequencies, electric and magnetic fields generate low-intensity currents that flow around the body, called “induced currents”. 
 
 These currents are already naturally present in the body. But beyond a certain intensity, much higher than is common in our daily life, the induced currents can cause the stimulation of excitable tissues (flash of light, contraction of the muscles, etc.). 
@@ -117,7 +117,7 @@ Beyond certain thresholds, ionizing radiation can alter the functioning of tissu
 - hair loss
 - radiological burns
 - [acute radiation syndrome](https://en.wikipedia.org/wiki/Acute_radiation_syndrome)
-- high pitch, continuous repeating sound indicates the presence of some type of coronal electric discharge nearby
+- high pitch, continuous repeating sound indicates the presence of some type of [coronal electric discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge) nearby
 
 The threshold for the occurrence of [acute radiation syndrome(link is external)](http://www.greenfacts.org/fr/glossaire/pqrs/syndrome-irradiation-aigue.htm) is around 1 Sv.
 
