@@ -48,7 +48,7 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 - [Extremely low frequencies (ELF)](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Extremely-low-frequencies-(ELF))
 - [Low Frequencies](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Low-Frequencies)
 - [Radio Frequencies](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Radio-Frequencies)
-- [Ionizing Radiation](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Ionizing-Radiation)
+- [Ionizing Radiation](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Ionizing-Radiation) including corona discharges
 
 
 ## Known symptoms of wireless aggression
