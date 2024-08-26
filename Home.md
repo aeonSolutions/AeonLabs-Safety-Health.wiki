@@ -69,6 +69,14 @@ Any questions on how to do it, send me a message on the Discord Server:
 
 </div>
 
+#### useful links
+Legality and Regulations in Portugal <br>
+https://www.anacom.pt/render.jsp?categoryId=347117 <br>
+Sociedade Portuguesa de Proteção Contra Radiações (SPPCR) <br>
+https://www.sppcr.pt <br>
+
+
+
 #### Commercial Health-related wearables
 On the following link is a list of commercial devices I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables).
 
