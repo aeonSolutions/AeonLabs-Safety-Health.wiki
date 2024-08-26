@@ -39,7 +39,7 @@ Simply, because the victim is not capable of turning off the devices that attack
 ### Quantum Electrodynamics
 Quantum Electrodynamics (QED) is defined as the most successful quantum field theory, particularly applied to simple atoms, enabling highly accurate theoretical predictions and precise experimental measurements in the field of precision physics.<sub> AI-generated definition based on: [Physics Reports, 2005](https://www.sciencedirect.com/science/article/pii/S0370157305003637) </sub> <br>
 
-In the digital picture below depicts how the "new" wireless aggressions happen near a person's body.
+The digital picture below depicts how the "new" wireless aggressions happen near a person's body.
 
 <div align="center">
   <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/qauntum_wireless_aura.png"> <br>
@@ -56,7 +56,10 @@ The smart safety & health devices available on this repository, **are open hardw
 To view a list of open hardware electronics related to health, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
 #### Send the collected sensor data to this repository
-On this repository, there's a special folder, named [datasets](https://github.com/aeonSolutions/AeonLabs-Safety-Health/tree/main/Measurements/datasets), where anyone is able to upload dataset files directly from their open smart devices. To assist you with the firmware programming, there's a C++ test code compatible with all Arduino devices that anyone can use to speed up the programming of the open smart device. 
+On this repository, there's a special folder, named [datasets](https://github.com/aeonSolutions/AeonLabs-Safety-Health/tree/main/Measurements/datasets), where anyone is able to upload dataset files directly from their open smart devices. This folder is intended to facilitate sharing of "electromagnetic" measurements among anyone with interest and capable of studying and analyzing it in search of EM anomalies to improve detection of the open hardware electronics made available here.  Anyone is invited to participate, cost-free. <br>
+&nbsp;&nbsp; To assist you with the firmware programming, there's a C++ test code compatible with all Arduino devices that anyone can use to speed up the programming of the open smart device. Here's the link: <br>
+https://github.com/aeonSolutions/Aeonlabs-Arduino_Hardware_Test_Code/tree/main/github_api_test_upload
+
 
 #### Commercial Health-related wearables
 On the following link is a list of commercial devices I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables).
@@ -84,7 +87,7 @@ Did you like any of my PCB KiCad Designs? Help and Support my open work by becom
 <br>
 
 ## 🔸 When Someone is Involved in Some Kind of Aggression at a Distance
-Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that makes it is even harder to detect it.  
+Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that it is even harder to detect it.  
 
 Wireless invisible aggressions' main target is the neurobiology in a person's body. The fast and easier targets are the sensing ability, for instance, listening \ hearing, seeing, feeling touching, and smelling.  The wireless aggressions that mimic natural patterns, frequencies, vibrations, and radiation are the ones used to deceive and steal someone. For instance, natural nature sounds such as water in a river, artificial sun rays from a hot summer day, and many more. 
 
