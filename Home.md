@@ -55,6 +55,9 @@ The smart safety & health devices available on this repository, **are open hardw
 #### Open Hardware Devices
 To view a list of open hardware electronics related to health, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
+#### Send the collected sensor data to this repository
+On this repository, there's a special folder, named [datasets](https://github.com/aeonSolutions/AeonLabs-Safety-Health/tree/main/Measurements/datasets), where anyone is able to upload dataset files directly from their open smart devices. To assist you with the firmware programming, there's a C++ test code compatible with all Arduino devices that anyone can use to speed up the programming of the open smart device. 
+
 #### Commercial Health-related wearables
 On the following link is a list of commercial devices I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables).
 
