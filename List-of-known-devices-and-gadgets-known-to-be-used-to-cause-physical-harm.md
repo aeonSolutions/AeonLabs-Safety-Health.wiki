@@ -27,6 +27,9 @@ Last update: 13-08-2024
 <div align="justify">
 The devices listed below can be used with ill and devious intent to cause harm and are listed here only to educate and facilitate anyone on how to properly identify them and the components used, so in the event of wireless aggression at a distance, the victim is able to properly describe the symptoms, beyond conventional medical terminology, and list possible devices when raising a complaint to the authorities and law enforcement. 
 
+### ⚠️ Ethical Implications of Human Experimentation
+The ethical implications of human experimentation are multifaceted and demand careful consideration and rigorous oversight. Protecting human subjects' rights, dignity, and welfare while advancing scientific knowledge is a delicate balance that requires ongoing ethical vigilance and adaptation to new challenges. By adhering to established ethical principles and frameworks, researchers can ensure that human experimentation is conducted responsibly and ethically, contributing to societal good without compromising individual rights.
+
 ⚠️ **In any circumstance use the devices and components listed below towards another person, animal, or plant. The devices are dangerous to the point of permanently damaging someone and even killing them. You are warned.** ⚠️
 
 ### Acoustic Devices
