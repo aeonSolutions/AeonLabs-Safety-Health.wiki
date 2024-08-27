@@ -24,6 +24,18 @@
 Last update:27-08-2024
 </p>
 
+## Digital Twin of the Human Body
+A digital twin (DT) of the human body is a virtual representation of an individual's physiological state, created using real-time data from sensors and medical devices, with the purpose of simulating, predicting, and optimizing health outcomes through advanced analysis and modeling.
+
+<div align="center">
+
+"Is Human Digital Twin Possible?" by Wei Shengli <br>
+published in the Journal [Computer Methods and Programs in Biomedicine Update](https://www.sciencedirect.com/journal/computer-methods-and-programs-in-biomedicine-update)
+
+</div>
+
+## Software to model EM Radiation
+
 3DS SIMULA <br>
 https://www.3ds.com/products/simulia/electromagnetic-simulation
 
