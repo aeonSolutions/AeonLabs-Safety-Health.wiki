@@ -201,6 +201,8 @@ What other people are talking about these subjects discussed here. [Continue rea
 ## 🔸 How Can Directed Energy Devices, Such as Microwaves and Lasers, be Detected
 This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible, but not all, to continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
 
+#### Software to Model EM Radiation
+[Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
 
 #### Known Devices and Gadgets
 List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
@@ -211,4 +213,5 @@ Also, make sure to read the discussions. Link below.
 <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/discussions">
    <img src="https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-Safety-Health">
 </a>
+
 </div>
