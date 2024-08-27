@@ -201,7 +201,8 @@ What other people are talking about these subjects discussed here. [Continue rea
 ## 🔸 How Can Directed Energy Devices, Such as Microwaves and Lasers, be Detected
 This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible, but not all, to continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
 
-#### Software to Model EM Radiation
+#### Digital Twins & Software to Model EM Radiation
+Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
 [Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
 
 #### Known Devices and Gadgets
