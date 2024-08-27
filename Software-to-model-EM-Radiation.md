@@ -44,16 +44,10 @@ Using digital twins for modeling the effects of EM radiation blurs the lines bet
 
 
 ## Software to model EM Radiation
-Modeling electromagnetic (EM) radiation in the human body involves simulating how EM fields interact with biological tissues. This type of modeling is crucial for various applications, such as understanding the potential health effects of EM exposure from devices like mobile phones and MRI machines, designing medical devices, and setting safety standards. However, there are several dangers and challenges associated with modeling EM radiation in a human body.
+Modeling electromagnetic (EM) radiation in the human body involves simulating how EM fields interact with biological tissues. This type of modeling is crucial for various applications, such as understanding the potential health effects of EM exposure from devices like mobile phones and MRI machines, designing medical devices, and setting safety standards. However, there are several dangers and challenges associated with modeling EM radiation in the human body.
 
-3DS SIMULA <br>
-https://www.3ds.com/products/simulia/electromagnetic-simulation
-
-COMSOL
-https://www.comsol.com/rf-module
-
-REMCOM
-https://www.remcom.com
-
-EM Works
-https://emworks.com
+List of software able to model EM radiation:
+- 3DS SIMULA: https://www.3ds.com/products/simulia/electromagnetic-simulation
+- COMSOL: https://www.comsol.com/rf-module
+- REMCOM: https://www.remcom.com
+- EM Works: https://emworks.com
