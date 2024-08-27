@@ -29,8 +29,8 @@ A digital twin (DT) of the human body is a virtual representation of an individu
 
 <div align="center">
 
-"Is Human Digital Twin Possible?" by Wei Shengli <br>
-published in the Journal [Computer Methods and Programs in Biomedicine Update](https://www.sciencedirect.com/journal/computer-methods-and-programs-in-biomedicine-update)
+*"Is Human Digital Twin Possible?" by Wei Shengli <br>
+published in the Journal [Computer Methods and Programs in Biomedicine Update](https://www.sciencedirect.com/journal/computer-methods-and-programs-in-biomedicine-update)*
 
 </div>
 
