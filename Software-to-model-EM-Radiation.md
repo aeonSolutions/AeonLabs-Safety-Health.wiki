@@ -39,7 +39,7 @@ Modeling a digital twin of a human body involves creating a highly detailed virt
 ### Potential Health Risks from Inaccurate Simulations
 If the digital twin model inaccurately simulates the absorption of EM radiation or the body's response to it, it could lead to health risks. For instance, if a model underestimates the absorption rate of EM radiation in specific tissues, it could lead to unsafe exposure levels being deemed acceptable. This could potentially cause cellular damage, increase the risk of cancer, or lead to other health issues. Conversely, if a model overestimates the risk, it could lead to unnecessary anxiety and avoidance behaviors in the population, such as reluctance to use certain medical devices or communication technologies.
 
-### Ethical Implications of Human Experimentation
+### ⚠️ Ethical Implications of Human Experimentation
 Using digital twins for modeling the effects of EM radiation blurs the lines between virtual simulations and human experimentation. While digital twins can help reduce the need for human subjects in some studies, there are ethical concerns regarding the extent to which these models are used to make real-world decisions. For example, if policymakers or healthcare providers rely solely on digital twin simulations to set safety standards for EM radiation without corroborating them with real-world studies, there could be unintended consequences for public health.
 
 
