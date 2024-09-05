@@ -28,6 +28,12 @@ Last update: 05-09-2024
 
 <div align="justify">
 
+Depending on which country you live in, perception and understanding of this type of wireless aggression varies in tandem with local Mysticism, Spirituality, and Religions.  This means many will react violently and in denial when presented and talked about and without any factual proof or demonstration of it.  
+
+**In Portugal**, it is used as a way to promote [racism](https://en.wikipedia.org/wiki/Racism) and even [xenophobia social behaviors](https://en.wikipedia.org/wiki/Xenophobia) towards a particular person and citizen, the most common reaction being one of social appearance and perception with indirect references to moral and even ethical misbehavior to the extreme of using local legality, laws and regulations. In 2020 it became known as "[social distancing](https://en.wikipedia.org/wiki/Social_distancing)", an ambiguity and terminology being used in Western medicine that also defines [social distance](https://en.wikipedia.org/wiki/Social_distance) and [social isolation](https://en.wikipedia.org/wiki/Social_isolation).
+
+In short, the above is sufficient and why it is mandatory when alerting the authorities or law enforcement, to use the official online platforms for complaints and "whistleblowing", but that's not enough alone, it is also a mandatory safety requirement to file a complaint using any open environment available on all this internet, in particular platforms that have available a timeline history or records. Well-known examples are Facebook, Twitter & Linkedin, and also usage of "data repositories" such as [Github](https://github.com), [Dataverse](https://dataverse.org), [Zenodo](https://zenodo.org), and many others. To do so, first, I strongly advise learning about "data logging" \ "how to have a log book" and how to maintain a database with historical data records and events of personal life while at the same time avoiding any type of "viral content" or "mass diffusion" of its contents. 
+
 Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complain to the local police, simply because they are not trained and prepared to receive this type of "bio-terrorism" complaint. When possible **ALWAYS** use the online complaint forms.  
 
 When complaining make sure to add the following specific data to the description box:
