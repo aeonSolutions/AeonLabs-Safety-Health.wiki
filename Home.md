@@ -91,7 +91,7 @@ On the following link is a list of commercial devices I personally tested and us
 
 <br>
 
-### Sponsors
+### Contribute to this project
 Most recent sponsorships made for this project were made by:
 - [Maria Jesus Amorim](https://www.facebook.com/mariajesus.amorim) with a sponsorship of 1300€.
 - [Bernardino Pereira da Silva](https://www.facebook.com/bernardino.silva.9883) e [Maria Cecilia Fonseca Pinto](https://www.facebook.com/profile.php?id=100054375758029) with a sponsorship of 550€.
