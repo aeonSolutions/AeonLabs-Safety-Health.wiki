@@ -172,9 +172,9 @@ To continue reading, [click here](https://github.com/aeonSolutions/AeonLabs-Safe
 ## 🔸 Medicine
 
 #### Complementary Medicines 
-Complementary medicines are known to assist in the treatment and cure of these kinds of health-related problems
+Complementary medicines are known to assist in the treatment and cure of these kinds of health-related problems...
 
-[continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-medicines-are-known-to-assist-treatment-and-cure-of-these-kinds-of-health‐related-problems)
+[continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-Medicines-Known-to-Assist-Treatment-and-Cure-of-These-Kinds-of-Health‐Related-Problems)
 
 #### Conventional Western Medicine
 Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To view a list of known medical conditions related to radiation and vibration interference and their interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
