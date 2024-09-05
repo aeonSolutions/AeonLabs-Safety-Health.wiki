@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 26-08-2024
+Last update: 05-09-2024
 </p>
 
 
@@ -56,7 +56,7 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 - [Thermo and Hygrometer Imbalances](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Thermo-and-Hygrometer-Imbalances)
 - [Tinnitus and Insomnias](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Tinnitus-and-Insomnias)
 - [Neuro Sensory interference and Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression)
-- Neuromuscular \ Neuromotor Interference and Aggression
+- [Neuromuscular \ Neuromotor Interference and Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression)
 
 <br>
 
