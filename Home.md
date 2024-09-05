@@ -114,7 +114,7 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Visual-Signs--of-a-Wireless-Invisible-Aggression)
 
 ### Known Symptoms of Wireless Aggression
-[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-symptoms-of-a-wireless-aggression)...
+[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression)...
 
 <br>
 
