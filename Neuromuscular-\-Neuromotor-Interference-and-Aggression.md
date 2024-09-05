@@ -68,6 +68,8 @@ This type of wireless aggression has been the subject of discussion **in the Uni
 
 
 ### Mysticism, Spirituality, and Religion 
+This type of wireless aggression has been the subject of discussion in Portugal for more than a century now as Mysticism, Spirituality, and Religion 
+
 When a person is unaware and even ignorant about the subjects of the atomic and "quantum" worlds, this type of wireless aggression, invisible to the human eye, is directly associated with reactions of fear, reactions of ecstasy, and happiness. Those who suffer from it, usually seek some type of spiritual comfort and advice in a search for healing, someone able to turn OFF the source of aggression; gadget, or device. Click [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm) to see a list of devices that can be misused and cause harm at a distance.  
 
 Depending on which country you live in, perception and understanding of this type of wireless aggression varies in tandem with local Mysticism, Spirituality, and Religions.  This means many will react violently and in denial when presented and talked about and without any factual proof or demonstration of it.  
