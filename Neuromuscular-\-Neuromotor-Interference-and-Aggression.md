@@ -74,4 +74,6 @@ Depending on which country you live in, perception and understanding of this typ
 
 In Portugal, it is used as a way to promote [racism](https://en.wikipedia.org/wiki/Racism) and even [xenophobia social behaviors](https://en.wikipedia.org/wiki/Xenophobia) towards a particular person and citizen. In 2020 it became known as "[social distancing](https://en.wikipedia.org/wiki/Social_distancing)", an ambiguity and terminology used in Western medicine that also defines [social distance](https://en.wikipedia.org/wiki/Social_distance) and [social isolation](https://en.wikipedia.org/wiki/Social_isolation).
 
+In short, the above is sufficient and why it is mandatory when alerting the authorities or law enforcement,  to use the official online platforms for complaints and "whistleblowing".  
+
 </div>
