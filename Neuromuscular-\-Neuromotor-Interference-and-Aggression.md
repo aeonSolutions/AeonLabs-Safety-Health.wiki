@@ -44,4 +44,12 @@ This type of aggression and wireless interference is capable and promotes:
   - ...
 - this type of aggression has the capability to send someone to the hospital and even kill. 
 
+#### Medical Exams
+This type of aggression is known to alter medical exam results towards a particular known "medical condition & diagnostic". <br>
+For instance:
+- diabetes
+- ..
+
+This means any examination requires previous verification and identification of any ongoing wireless aggression and interference to the patient body.
+
 </div>
