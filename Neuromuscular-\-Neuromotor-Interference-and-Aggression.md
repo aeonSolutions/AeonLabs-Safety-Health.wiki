@@ -26,6 +26,21 @@ Last update: 05-09-2024
 
 
 <div align="justify">
+Localized muscle interference, at a distance and wirelessly. This aggression has the capability to interact with a particular muscle in the victim's body causing some type of muscle reaction (contraction/relaxation).   
 
+#### Symptoms
+- abnormal Extreme muscle tension
+- abnormal Extreme muscle relaxation 
+- abnormal muscle/tissue fatigue 
+
+#### Severity
+This type of aggression and wireless interference is capable and promotes:
+- localized asphyxiation 
+- involuntary interaction, depending on the muscles and areas affected can cause poor functioning in the victim's body. For instance:
+  - sexual dysfunction
+  - sexual arousement
+  - stomach pains and bad breath in the mouth
+  - ...
+- this type of aggression has the capability to send someone to the hospital and even kill. 
 
 </div>
