@@ -72,6 +72,6 @@ When a person is unaware and even ignorant about the subjects of the atomic and 
 
 Depending on which country you live in, perception and understanding of this type of wireless aggression varies in tandem with local Mysticism, Spirituality, and Religions.  This means many will react violently and in denial when presented and talked about and without any factual proof or demonstration of it.  
 
-In Portugal, it is used as a way to promote [racism](https://en.wikipedia.org/wiki/Racism) and even [xenophobia social behaviors](https://en.wikipedia.org/wiki/Xenophobia) towards a particular person and citizen. In 2020 it became known as "[social distancing](https://en.wikipedia.org/wiki/Social_distancing)". 
+In Portugal, it is used as a way to promote [racism](https://en.wikipedia.org/wiki/Racism) and even [xenophobia social behaviors](https://en.wikipedia.org/wiki/Xenophobia) towards a particular person and citizen. In 2020 it became known as "[social distancing](https://en.wikipedia.org/wiki/Social_distancing)", an ambiguity and terminology used in Western medicine that also defines [social distance](https://en.wikipedia.org/wiki/Social_distance) and [social isolation](https://en.wikipedia.org/wiki/Social_isolation).
 
 </div>
