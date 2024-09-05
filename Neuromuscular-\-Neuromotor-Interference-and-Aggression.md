@@ -27,7 +27,7 @@ Last update: 05-09-2024
 
 <div align="justify">
 
-Localized muscle interference, at a distance and wirelessly. This aggression has the capability to interact with a particular muscle in the victim's body causing some type of muscle reaction (contraction/relaxation). 
+Localized muscle interference, at a distance and wirelessly. This aggression has the capability to interact with a particular muscle in the victim's body causing some type of muscle reaction (contraction/relaxation). go to the section "[Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)" to learn more about "Neuromuscular \ Neuromotor Interference and Aggressions".
 
 <p align="center">
   <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/extreme_muscle_tension_hand.jpg">
