@@ -70,6 +70,6 @@ This type of wireless aggression has been the subject of discussion in mass medi
 ### Mysticism, Spirituality, and Religion 
 When a person is unaware and even ignorant about the subjects of the atomic and "quantum" worlds, this type of wireless aggression, invisible to the human eye, is directly associated with reactions of fear, reactions of ecstasy, and happiness. Those who suffer from it, usually seek some type of spiritual comfort and advice in a search for healing. 
 
-Depending on which country you live in, perception and understanding of this type of wireless aggression varies in tandem with local Mysticism, Spirituality, and Religions.  This means many will react violently and in denial when presented and talked about without any factual proof of it. 
+Depending on which country you live in, perception and understanding of this type of wireless aggression varies in tandem with local Mysticism, Spirituality, and Religions.  This means many will react violently and in denial when presented and talked about and without any factual proof or demonstration of it.  In Portugal, it is used as a way to promote racism and even xenophobic social behaviors towards a particular person and citizen. 
 
 </div>
