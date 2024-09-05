@@ -81,7 +81,7 @@ Depending on which country you live in, perception and understanding of this typ
 
 In short, the above is sufficient and why it is mandatory when alerting the authorities or law enforcement, to use the official online platforms for complaints and "whistleblowing", but that's not enough alone, it is also a mandatory safety requirement to file a complaint using any open environment available on all this internet, in particular platforms that have available a timeline history or records. Well-known examples are Facebook, Twitter & Linkedin, and also usage of "data repositories" such as [Github](https://github.com), [Dataverse](https://dataverse.org), [Zenodo](https://zenodo.org), and many others. To do so, first, I strongly advise learning about "data logging" \ "how to have a log book" and how to maintain a database with historical data records and events of personal life while at the same time avoiding any type of "viral content" or "mass diffusion" of its contents. 
 
-To learn more about "how to alert the authorities" go to the [main page](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki).
+To learn more about "how to alert the authorities" go to the section "[Where to Complaint, Where & How to Report](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Where-to-Complaint,-Where-&-How-to-Report)".
 
 **#staysafe**.
 
