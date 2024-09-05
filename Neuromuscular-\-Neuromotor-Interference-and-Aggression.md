@@ -68,6 +68,6 @@ This type of wireless aggression has been the subject of discussion in mass medi
 
 
 ### Mysticism, Spirituality, and Religion 
-When a person is unaware and even ignorant about this subjects of the atomic and "quantum" worlds, this type of wireless aggression, invisible to the human eye, is directly associated with reactions of fear, reactions of ecstasy, and happiness 
+When a person is unaware and even ignorant about the subjects of the atomic and "quantum" worlds, this type of wireless aggression, invisible to the human eye, is directly associated with reactions of fear, reactions of ecstasy, and happiness. Those who suffer from it, usually seek some type of spiritual comfort and advice in a search for healing. 
 
 </div>
