@@ -24,7 +24,7 @@
 Last update: 05-09-2024
 </p>
 
-<div align="center">
+<div align="justify">
 
 ## Introduction
 ### [Electricity in the atmosphere: effect on the human body and on electric components](https://physics.stackexchange.com/questions/540012/electricity-in-the-atmosphere-effect-on-human-body-and-on-electric-components)
