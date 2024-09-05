@@ -63,8 +63,8 @@ For instance:
 
 This means any examination requires previous verification and identification of any ongoing wireless aggression and interference to the patient body, regardless of the nature of the aggression. Click next to read about the [types of wireless aggresions](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression#biological-effects-and-harmful-effects-1). 
 
-### Related literature
-This type of wireless aggression has been the subject of discussion in mass media news, movies, and TV series for decades now. The most well-known TV series are: "[The X-Files](https://en.wikipedia.org/wiki/The_X-Files#:~:text=The%20X-Files%20is%20an,nine%20seasons%2C%20with%20202%20episodes.)" a TV series for the '90s and "[Ancient Aliens](https://en.wikipedia.org/wiki/Ancient_Aliens)" on the [History channel](https://www.history.com), presented as "[shapeshift creatures](https://en.wikipedia.org/wiki/List_of_shapeshifters)" well within the "conspiracy theories" mass media theme.
+### Folk Theories
+This type of wireless aggression has been the subject of discussion **in the United States** mass media news, movies, and TV series for decades now. The most well-known TV series are: "[The X-Files](https://en.wikipedia.org/wiki/The_X-Files#:~:text=The%20X-Files%20is%20an,nine%20seasons%2C%20with%20202%20episodes.)" a TV series for the '90s and "[Ancient Aliens](https://en.wikipedia.org/wiki/Ancient_Aliens)" on the [History channel](https://www.history.com), presented as "[shapeshift creatures](https://en.wikipedia.org/wiki/List_of_shapeshifters)" well within the "conspiracy theories" mass media theme.
 
 
 ### Mysticism, Spirituality, and Religion 
@@ -72,7 +72,7 @@ When a person is unaware and even ignorant about the subjects of the atomic and 
 
 Depending on which country you live in, perception and understanding of this type of wireless aggression varies in tandem with local Mysticism, Spirituality, and Religions.  This means many will react violently and in denial when presented and talked about and without any factual proof or demonstration of it.  
 
-In Portugal, it is used as a way to promote [racism](https://en.wikipedia.org/wiki/Racism) and even [xenophobia social behaviors](https://en.wikipedia.org/wiki/Xenophobia) towards a particular person and citizen. In 2020 it became known as "[social distancing](https://en.wikipedia.org/wiki/Social_distancing)", an ambiguity and terminology used in Western medicine that also defines [social distance](https://en.wikipedia.org/wiki/Social_distance) and [social isolation](https://en.wikipedia.org/wiki/Social_isolation).
+**In Portugal**, it is used as a way to promote [racism](https://en.wikipedia.org/wiki/Racism) and even [xenophobia social behaviors](https://en.wikipedia.org/wiki/Xenophobia) towards a particular person and citizen. In 2020 it became known as "[social distancing](https://en.wikipedia.org/wiki/Social_distancing)", an ambiguity and terminology used in Western medicine that also defines [social distance](https://en.wikipedia.org/wiki/Social_distance) and [social isolation](https://en.wikipedia.org/wiki/Social_isolation).
 
 In short, the above is sufficient and why it is mandatory when alerting the authorities or law enforcement,  to use the official online platforms for complaints and "whistleblowing".  
 
