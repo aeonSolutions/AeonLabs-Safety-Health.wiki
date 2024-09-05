@@ -41,6 +41,7 @@ This type of aggression and wireless interference is capable and promotes:
   - sexual arousement
   - abnormal breathing 
   - stomach pains and bad breath in the mouth
+  - abnormal hunger and eating disorders, extreme cases can promote and cause bulimia
   - reduced 360 degrees of mobility of hands, wrists, and feet, severe cases require Chirurgie intervention (western medicine), muscle therapy and treatment (Complementary medicines \ oriental medicine)
   - ...
 - this type of aggression has the capability to send someone to the hospital and even kill. 
