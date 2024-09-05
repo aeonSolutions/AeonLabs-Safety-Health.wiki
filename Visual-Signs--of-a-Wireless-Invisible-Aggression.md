@@ -114,6 +114,8 @@ Last update: 09-08-2024
 </p>
 
 ## Extreme muscle tension
+Localized muscle interference, at a distance and wirelessly. This aggression has the capability to interact with a particular muscle in the victim's body causing some type of muscle reaction (contraction/relaxation). Click next to [read more](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression).
+
 ### Hands
 [ToDo]
 
