@@ -34,7 +34,7 @@ Localized muscle interference, at a distance and wirelessly. This aggression has
 - abnormal muscle/tissue fatigue 
 
 #### Severity
-This type of aggression and wireless interference is capable and promotes:
+Depending on the duration and repetition of the aggression, this type of wireless interference is capable and promotes:
 - localized asphyxiation 
 - involuntary interaction, depending on the muscles and areas affected can cause poor functioning in the victim's body. For instance:
   - sexual dysfunction
