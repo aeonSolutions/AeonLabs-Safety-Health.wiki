@@ -35,14 +35,14 @@ Localized muscle interference, at a distance and wirelessly. This aggression has
    <sup> Click on the photo to zoom</sup>
 </p>
 
-#### Symptoms
+### Symptoms
 - abnormal Extreme muscle tension
 - abnormal Extreme muscle relaxation 
 - abnormal muscle/tissue fatigue 
 
 The symptoms "disappear" as soon as the source of the wireless aggressions is turned OFF.  In special conditions, provokes sudden visual changes in the victim's body, and causes admiration and fear to those watching and seeing it.   
 
-#### Severity
+### Severity
 Depending on the duration and repetition of the aggression, this type of wireless interference is capable and promotes:
 - localized asphyxiation 
 - involuntary interaction, depending on the muscles and areas affected can cause poor functioning in the victim's body. For instance:
@@ -55,7 +55,7 @@ Depending on the duration and repetition of the aggression, this type of wireles
   - ...
 - this type of aggression has the capability to send someone to the hospital and even kill. 
 
-#### Medical Exams
+### Medical Exams
 This type of aggression is known to alter medical exam results (western medicine) towards a particular known "medical condition & diagnostic". <br>
 For instance:
 - diabetes
@@ -63,7 +63,7 @@ For instance:
 
 This means any examination requires previous verification and identification of any ongoing wireless aggression and interference to the patient body, regardless of the nature of the aggression. Click next to read about the [types of wireless aggresions](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression#biological-effects-and-harmful-effects-1). 
 
-# Related literature
+#### Related literature
 This type of wireless aggression has been the subject of discussion in mass media news, movies, and TV series for decades now. The most well-known are "[The X-Files](https://en.wikipedia.org/wiki/The_X-Files#:~:text=The%20X-Files%20is%20an,nine%20seasons%2C%20with%20202%20episodes.)" a TV series for the '90s and "[Ancient Aliens](https://en.wikipedia.org/wiki/Ancient_Aliens)" on the [History channel](https://www.history.com).   
 
 </div>
