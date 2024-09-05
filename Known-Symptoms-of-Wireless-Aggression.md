@@ -64,7 +64,7 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 [Click here to learn how to detect on the spot](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)
 
 ## Folk Theories
-This type of wireless aggression has been the subject of discussion **in the United States** mass media news, movies, and TV series for decades now. The most well-known TV series are: "[The X-Files](https://en.wikipedia.org/wiki/The_X-Files#:~:text=The%20X-Files%20is%20an,nine%20seasons%2C%20with%20202%20episodes.)" a TV series for the '90s and "[Ancient Aliens](https://en.wikipedia.org/wiki/Ancient_Aliens)" on the [History channel](https://www.history.com), presented as "[shapeshift creatures](https://en.wikipedia.org/wiki/List_of_shapeshifters)" well within the "conspiracy theories" mass media theme.
+This type of wireless aggression has been the subject of discussion **in the United States** mass media news, movies, and TV series for decades now. The most well-known TV series are: "[The X-Files](https://en.wikipedia.org/wiki/The_X-Files#:~:text=The%20X-Files%20is%20an,nine%20seasons%2C%20with%20202%20episodes.)" a TV series for the '90s and "[Ancient Aliens](https://en.wikipedia.org/wiki/Ancient_Aliens)" on the [History channel](https://www.history.com).
 
 
 ## Mysticism, Spirituality, and Religion 
