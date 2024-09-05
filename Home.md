@@ -109,6 +109,26 @@ Did you like any of my PCB KiCad Designs? Help and Support my open work by becom
 
 <br>
 
+## 🔸 How Can Directed Energy Devices, Such as Microwaves and Lasers, be Detected
+This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
+[continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
+
+#### Digital Twins & Software to Model EM Radiation
+Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
+[Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
+
+#### Known Devices and Gadgets
+List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
+
+Also, make sure to read the discussions. Link below.
+
+<div align="center">
+<a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/discussions">
+   <img src="https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-Safety-Health">
+</a>
+
+</div>
+
 ## 🔸 When Someone is Involved in Some Kind of Aggression at a Distance
 Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that it is even harder to detect it.  
 
@@ -173,23 +193,5 @@ List of related and useful websites. [Click here to open.](https://github.com/ae
 What other people are talking about these subjects discussed here. [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Social-Media)
 
 <br>
-
-## 🔸 How Can Directed Energy Devices, Such as Microwaves and Lasers, be Detected
-This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
-[continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
-
-#### Digital Twins & Software to Model EM Radiation
-Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
-[Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
-
-#### Known Devices and Gadgets
-List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
-
-Also, make sure to read the discussions. Link below.
-
-<div align="center">
-<a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/discussions">
-   <img src="https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-Safety-Health">
-</a>
 
 </div>
