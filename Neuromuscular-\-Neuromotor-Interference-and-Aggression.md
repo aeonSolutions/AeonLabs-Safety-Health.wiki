@@ -37,8 +37,8 @@ Localized muscle interference, at a distance and wirelessly. This aggression has
 Depending on the duration and repetition of the aggression, this type of wireless interference is capable and promotes:
 - localized asphyxiation 
 - involuntary interaction, depending on the muscles and areas affected can cause poor functioning in the victim's body. For instance:
-  - sexual dysfunction
-  - sexual arousement
+  - sexual dysfunction (no sexual appetite; .. )
+  - sexual arousement (compulsive sexual behavior, ..)
   - abnormal breathing 
   - stomach pains and bad breath in the mouth
   - abnormal hunger and eating disorders, extreme cases can promote and cause bulimia
