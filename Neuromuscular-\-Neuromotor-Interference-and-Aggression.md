@@ -28,6 +28,13 @@ Last update: 05-09-2024
 <div align="justify">
 Localized muscle interference, at a distance and wirelessly. This aggression has the capability to interact with a particular muscle in the victim's body causing some type of muscle reaction (contraction/relaxation).   
 
+<p align="center">
+  <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/extreme_muscle_tension_hand.jpg">
+    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/extreme_muscle_tension_hand.jpg">
+  </a> <br>
+   <sup> Click on the photo to zoom</sup>
+</p>
+
 #### Symptoms
 - abnormal Extreme muscle tension
 - abnormal Extreme muscle relaxation 
