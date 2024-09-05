@@ -24,6 +24,7 @@
 Last update: 05-09-2024
 </p>
 
+<div align="center">
 
 ## Introduction
 ### [Electricity in the atmosphere: effect on the human body and on electric components](https://physics.stackexchange.com/questions/540012/electricity-in-the-atmosphere-effect-on-human-body-and-on-electric-components)
@@ -89,3 +90,5 @@ To learn more about "how to alert the authorities" go to the [main page](https:/
 ### Sources
 [1] Sciensano website: https://www.sciensano.be/en
 <br> [2] website: https://eu.azcentral.com/story/entertainment/life/2019/11/13/what-causes-static-electricity-how-do-i-get-rid-of-it/4165052002/
+
+</div>
