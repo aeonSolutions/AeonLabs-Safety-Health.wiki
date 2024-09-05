@@ -62,7 +62,8 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 <br>
 
 **How to detect on the spot** <br>
-[Click here to learn how to detect on the spot](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)
+Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that makes it even harder to detect it....
+[continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...).
 
 ## Folk Theories
 This type of wireless aggression has been the subject of discussion **in the United States** mass media news, movies, and TV series for decades now. The most well-known TV series are: "[The X-Files](https://en.wikipedia.org/wiki/The_X-Files#:~:text=The%20X-Files%20is%20an,nine%20seasons%2C%20with%20202%20episodes.)" a TV series for the '90s and "[Ancient Aliens](https://en.wikipedia.org/wiki/Ancient_Aliens)" on the [History channel](https://www.history.com).
