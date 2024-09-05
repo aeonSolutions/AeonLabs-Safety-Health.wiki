@@ -39,6 +39,7 @@ This type of aggression and wireless interference is capable and promotes:
 - involuntary interaction, depending on the muscles and areas affected can cause poor functioning in the victim's body. For instance:
   - sexual dysfunction
   - sexual arousement
+  - abnormal breathing 
   - stomach pains and bad breath in the mouth
   - reduced 360 degrees of mobility of hands, wrists, and feet, severe cases require Chirurgie intervention (western medicine), muscle therapy and treatment (Complementary medicines \ oriental medicine)
   - ...
