@@ -50,6 +50,6 @@ For instance:
 - diabetes
 - ..
 
-This means any examination requires previous verification and identification of any ongoing wireless aggression and interference to the patient body.
+This means any examination requires previous verification and identification of any ongoing wireless aggression and interference to the patient body, regardless of the nature of the aggression. Click next to read about the [types of wireless aggresions](). 
 
 </div>
