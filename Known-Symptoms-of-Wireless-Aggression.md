@@ -63,6 +63,22 @@ Electromagnetic fields encountered daily in the environment or at home are gener
 **How to detect on the spot** <br>
 [Click here to learn how to detect on the spot](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)
 
+### Folk Theories
+This type of wireless aggression has been the subject of discussion **in the United States** mass media news, movies, and TV series for decades now. The most well-known TV series are: "[The X-Files](https://en.wikipedia.org/wiki/The_X-Files#:~:text=The%20X-Files%20is%20an,nine%20seasons%2C%20with%20202%20episodes.)" a TV series for the '90s and "[Ancient Aliens](https://en.wikipedia.org/wiki/Ancient_Aliens)" on the [History channel](https://www.history.com), presented as "[shapeshift creatures](https://en.wikipedia.org/wiki/List_of_shapeshifters)" well within the "conspiracy theories" mass media theme.
+
+
+### Mysticism, Spirituality, and Religion 
+**In Portugal** and for more than a century, This type of wireless aggression has been the subject of discussion as Mysticism, Spirituality, and Religion. The most well-known case, from 1917, more than 100 years ago, "The [Fatima apparitions](https://en.wikipedia.org/wiki/Our_Lady_of_Fátima)" and many others reported in the country and classified as spiritual events supported by local religions and fuelled by an authoritarian social environment and amidst two "world" wars n Europe. I'm not going to continue as this repository's main objective is other than "social sciences", politics, and religion, I do however, strongly advise and invite the reader to read more about the context of these events during the last century, while learning about these subjects of the atomics and "quantum worlds".    
+
+When a person is unaware and even ignorant about the subjects of the atomic and "quantum" worlds, this type of wireless aggression, invisible to the human eye, is directly associated with reactions of fear, reactions of ecstasy, and happiness. Those who suffer from it, usually seek some type of spiritual comfort and advice in a search for healing, someone able to turn OFF the source of aggression; gadget, or device. Click [here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm) to see a list of devices that can be misused and cause harm at a distance.  
+
+Depending on which country you live in, perception and understanding of this type of wireless aggression varies in tandem with local Mysticism, Spirituality, and Religions.  This means many will react violently and in denial when presented and talked about and without any factual proof or demonstration of it.  
+
+**In Portugal**, it is used as a way to promote [racism](https://en.wikipedia.org/wiki/Racism) and even [xenophobia social behaviors](https://en.wikipedia.org/wiki/Xenophobia) towards a particular person and citizen, the most common reaction being one of social appearance and perception with indirect references to moral and even ethical misbehavior to the extreme of using local legality, laws and regulations. In 2020 it became known as "[social distancing](https://en.wikipedia.org/wiki/Social_distancing)", an ambiguity and terminology usbeing ed in Western medicine that also defines [social distance](https://en.wikipedia.org/wiki/Social_distance) and [social isolation](https://en.wikipedia.org/wiki/Social_isolation).
+
+### Alerting the Authorities
+In short, the above is sufficient and why it is mandatory when alerting the authorities or law enforcement, to use the official online platforms for complaints and "whistleblowing", but that's not enough alone, it is also a mandatory safety requirement to file a complaint using any open environment available on all this internet, in particular platforms that have available a timeline history or records. Well-known examples are Facebook, Twitter & Linkedin, and also usage of "data repositories" such as [Github](https://github.com), [Dataverse](https://dataverse.org), [Zenodo](https://zenodo.org), and many others. To do so, first, I strongly advise learning about "data logging" \ "how to have a log book" and how to maintain a database with historical data records and events of personal life while at the same time avoiding any type of "viral content" or "mass diffusion" of its contents.
+
 <br>
 
 ### Sources
