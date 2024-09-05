@@ -1,6 +1,10 @@
+# Safety &amp; Health
+
 <p align="center">
    <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/mental_health.jpg" width="100%">
 </p>
+
+[where to buy](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Where-to-Buy) already assembled and ready to use.
 
 [![](https://dcbadge.vercel.app/api/server/hw3j3RwfJf) ](https://discord.gg/hw3j3RwfJf)
  [![Donate](https://img.shields.io/badge/donate-$-brown.svg?style=for-the-badge)](http://paypal.me/mtpsilva)
@@ -25,9 +29,6 @@ Last update:05-09-2024
 </p>
 
 <div align="justify">
-
-# Safety &amp; Health
-[where to buy](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Where-to-Buy) already assembled and ready to use.
 
 ## 🔸 The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
