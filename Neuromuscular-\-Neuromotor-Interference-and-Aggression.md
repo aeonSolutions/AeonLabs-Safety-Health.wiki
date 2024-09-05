@@ -40,6 +40,7 @@ This type of aggression and wireless interference is capable and promotes:
   - sexual dysfunction
   - sexual arousement
   - stomach pains and bad breath in the mouth
+  - reduced 360 degrees of mobility of hands, wrists, and feet, severe cases require Chirurgie intervention (western medicine), muscle therapy and treatment (Complementary medicines \ oriental medicine)
   - ...
 - this type of aggression has the capability to send someone to the hospital and even kill. 
 
