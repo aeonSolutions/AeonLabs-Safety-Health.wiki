@@ -24,6 +24,8 @@
 Last update:05-09-2024
 </p>
 
+<div align="justify">
+
 # Safety &amp; Health
 [where to buy](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Where-to-Buy) already assembled and ready to use.
 
