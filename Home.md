@@ -27,8 +27,6 @@ Last update:05-09-2024
 # Safety &amp; Health
 [where to buy](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Where-to-Buy) already assembled and ready to use.
 
-<br>
-
 ## 🔸 The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
 
@@ -46,7 +44,16 @@ The digital picture below depicts how the "new" wireless aggressions happen near
   <sup> <b>The "new" digital pictures of an Aura show how the new wireless aggressions happen near a person's body<b> </sup>
 </div>
 
-<br>
+## 🔸 What are the Sensors of the Human Body?
+Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors.
+[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-are-the-sensors-of-the-human-body%3F)
+
+- [What is a Sensory Overload in a Person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person)
+- [What is sensory wireless aggression at a distance ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Wireless-Aggression-at-a-Distance)
+- [what is wireless Electronic Harassment: of a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Electronic-Harassment:-of-a-Person)
+- [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
+- [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
+
 
 ## ⚠️ Safety Usage of the Smart Devices Provided ⚠️
 
@@ -125,6 +132,8 @@ If you are certain some kind of wireless aggression causes your health-related p
 ⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** <br>
 
 ### What to do and react in case of a wireless aggression
+When the wireless aggression is electromagnetic in nature, there's the tendency to be still and not move. This reaction is one of fear and ignorance and it will cause more harm than good. It is important to react immediately and move to a different location, preferably one where the power and intensity of the radiation are much lower or absent...
+
 [Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
 
 
@@ -134,18 +143,6 @@ If you are certain some kind of wireless aggression causes your health-related p
 Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complain to the local police, simply because they are not trained and prepared to receive this type of "bio-terrorism" complaint. When possible **ALWAYS** use the online complaint forms.  
 
 To continue reading, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Where-to-Complaint,-Where-&-How-to-Report).
-
-<br>
-
-## 🔸 What are the Sensors of the Human Body?
-Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors.
-[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-are-the-sensors-of-the-human-body%3F)
-
-- [What is a Sensory Overload in a Person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person)
-- [What is sensory wireless aggression at a distance ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Wireless-Aggression-at-a-Distance)
-- [what is wireless Electronic Harassment: of a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Electronic-Harassment:-of-a-Person)
-- [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
-- [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
 <br>
 
