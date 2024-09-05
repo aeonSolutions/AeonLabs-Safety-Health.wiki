@@ -50,6 +50,6 @@ For instance:
 - diabetes
 - ..
 
-This means any examination requires previous verification and identification of any ongoing wireless aggression and interference to the patient body, regardless of the nature of the aggression. Click next to read about the [types of wireless aggresions](). 
+This means any examination requires previous verification and identification of any ongoing wireless aggression and interference to the patient body, regardless of the nature of the aggression. Click next to read about the [types of wireless aggresions](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression#biological-effects-and-harmful-effects-1). 
 
 </div>
