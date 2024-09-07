@@ -29,7 +29,7 @@ Last update: 07-09-2024
 ## Introduction
 ### [Electricity in the atmosphere: effect on the human body and on electric components](https://physics.stackexchange.com/questions/540012/electricity-in-the-atmosphere-effect-on-human-body-and-on-electric-components)
 
-The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields[1]. Because of the nature of all these wireless* aggressions happening in milliseconds and most are invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied[1]. 
+The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields[1]. Because of the nature of all these wireless* aggressions happening in milliseconds, most invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied[1]. 
 
 <div align="center">
  <img height="" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/Electricity%20in%20the%20atmosphere%20effect%20on%20human%20body.png"> <br>
