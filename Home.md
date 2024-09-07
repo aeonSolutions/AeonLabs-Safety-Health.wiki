@@ -151,7 +151,8 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Visual-Signs--of-a-Wireless-Invisible-Aggression)
 
 ### Known Symptoms of Wireless Aggression
-[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression)...
+The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Because of the nature of all these wireless* aggressions happening in milliseconds and most are invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied.... <br>
+[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression)...
 
 <br>
 
