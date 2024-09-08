@@ -207,7 +207,7 @@ What other people are talking about these subjects discussed here. [Continue rea
 #### [Gamma spectroscopy](https://github.com/mkgeiger/gamma-spectroscopy) by [Markus Geiger](https://github.com/mkgeiger)
 Sooner or later your fingers will get itchy: once you deal with Geiger counters and with radioactivity, then you just want to try out at some time also gamma spectroscopy. But as a normal electronics hobbyist, you usually have a lot of respect for that pure physics stuff with photomultipliers, scintillators, and so forth. But once you have dared to cross this barrier, then you ask yourself why not start earlier....
 
-#### [Open Gamma Detector]() by [OpenGammaProject](https://github.com/OpenGammaProject)
+#### [Open Gamma Detector]() by [Kaspar Emanuel](https://github.com/kasbah) *et al*
 Open hardware for a hackable gamma spectrometer all-in-one device using a popular NaI(Tl) scintillation crystal and a silicon photomultiplier (SiPM). Extremely affordable design for a powerful DIY gamma spectroscopy setup with a total parts cost of under around 200 USD.
 
 <br>
