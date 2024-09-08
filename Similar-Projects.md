@@ -1,5 +1,3 @@
-# Safety &amp; Health
-
 <p align="center">
    <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/mental_health.jpg" width="100%">
 </p>
