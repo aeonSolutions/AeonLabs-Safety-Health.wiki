@@ -203,6 +203,10 @@ List of related and useful websites. [Click here to open.](https://github.com/ae
 #### Social Media
 What other people are talking about these subjects discussed here. [Continue reading here...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Social-Media)
 
+### Similar Projects
+#### [Gamma spectroscopy](https://github.com/mkgeiger/gamma-spectroscopy) by [Markus Geiger](https://github.com/mkgeiger)
+Sooner or later your fingers will get itchy: once you deal with Geiger counters and with radioactivity, then you just want to try out at some time also gamma spectroscopy. But as a normal electronics hobbyist, you usually have a lot of respect for that pure physics stuff with photomultipliers, scintillators, and so forth. But once you have dared to cross this barrier, then you ask yourself why not start earlier....
+
 <br>
 
 </div>
