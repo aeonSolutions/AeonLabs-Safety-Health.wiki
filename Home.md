@@ -210,6 +210,13 @@ Sooner or later your fingers will get itchy: once you deal with Geiger counters 
 #### [Open Gamma Detector]() by [Kaspar Emanuel](https://github.com/kasbah) *et al*
 Open hardware for a hackable gamma spectrometer all-in-one device using a popular NaI(Tl) scintillation crystal and a silicon photomultiplier (SiPM). Extremely affordable design for a powerful DIY gamma spectroscopy setup with a total parts cost of under around 200 USD.
 
+#### [IoT Geiger Counter with ESP32, OLED Display, Thingspeak Channel and MQTT](https://github.com/grillbaer/esp32-geiger-counter) by [Holger Fleischmann](https://github.com/grillbaer)
+Measures radioactive gamma and beta radiation with quite good resolution at typically low levels of the natural radiation (due to the big STS-6 tube)
+Displays the current counts per minute (CPM), estimated dose equivalent rate in micro-Sievert per hour (µS/h), and 10 minutes history with 5-second resolution as a bar graph.
+
+#### [OpenRad](https://github.com/omarkhorshid/OpenRad) by [Omar Khorshid](https://github.com/omarkhorshid)
+Introducing OpenRad, a simple radiation monitoring solution powered by the SBM-20 GM tube and TTGO ESP32 microcontroller. this project offers a user-friendly approach to tracking and measuring radiation levels.
+
 <br>
 
 </div>
