@@ -220,6 +220,12 @@ Introducing OpenRad, a simple radiation monitoring solution powered by the SBM-2
 #### [Yet another amateur Geiger Counter](https://github.com/danjulio/Geiger-Counter) by [Dan Julio](https://github.com/danjulio)
 I finally indulged a small desire I've had ever since I was a kid and my neighbor, a physics professor, loaned me a Geiger counter to play with for a little while. There's something quite exciting about hearing a rising number of clicks signifying that you've come upon a source of invisible radioactive energy.
 
+#### [W-GM Counter by AdNovea (c)2018](https://github.com/adnovea/W-GM) by [AdNovea](https://github.com/adnovea)
+The overall A-GM project is aimed at providing a long-term continuous measurement of the radioactivity level. It is made of an open-source Web application running on a SOHO server (e.g. QNAP sells Small Office Home Office servers) connected to a W-GM Counter device, C-GM Counter device or a compatible GMC-320 Geiger-Muller Counters from GQ Electronics LLC. Other compatible or DIY Geiger-Muller counters could also be used. This project has been developed and is provided AS IS by AdNovea®.
+
+#### [Smart Geiger](https://github.com/ahnaf-tahmid-chowdhury/SmartGeiger) by [Ahnaf Tahmid Chowdhury](https://github.com/ahnaf-tahmid-chowdhury)
+Development of background radiation monitoring with IoT-based device.
+
 <br>
 
 </div>
