@@ -187,8 +187,12 @@ Complementary medicines are known to assist in the treatment and cure of these k
 #### Conventional Western Medicine
 Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To view a list of known medical conditions related to radiation and vibration interference and their interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
 
+<br>
+
 ## 🔸 Similar Projects
 View a list of similar projects related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Similar-Projects).
+
+<br>
 
 ## 🔸 Important Publications
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
@@ -209,4 +213,3 @@ What other people are talking about these subjects discussed here. [Continue rea
 <br>
 
 </div>
-
