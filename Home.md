@@ -226,6 +226,9 @@ The overall A-GM project is aimed at providing a long-term continuous measuremen
 #### [Smart Geiger](https://github.com/ahnaf-tahmid-chowdhury/SmartGeiger) by [Ahnaf Tahmid Chowdhury](https://github.com/ahnaf-tahmid-chowdhury)
 Development of background radiation monitoring with IoT-based device.
 
+#### [Geiger Mueller counter for IoT](https://github.com/mkgeiger/geiger-counter-iot) by  [Markus Geiger](https://github.com/mkgeiger)
+This project describes how I built a Geiger Mueller (GM)-counter as an IoT device. I found in an old russian GM-counter (from the days after the Chernobyl disaster) the 2 builtin GM-tubes of type SBM-20u (СБМ-20). The LCD display of this GM-counter was broken and so I decided to build a state of the art GM-counter which is integrated into my home-network. 
+
 <br>
 
 </div>
