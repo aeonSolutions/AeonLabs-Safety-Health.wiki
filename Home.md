@@ -227,7 +227,14 @@ The overall A-GM project is aimed at providing a long-term continuous measuremen
 Development of background radiation monitoring with IoT-based device.
 
 #### [Geiger Mueller counter for IoT](https://github.com/mkgeiger/geiger-counter-iot) by  [Markus Geiger](https://github.com/mkgeiger)
-This project describes how I built a Geiger Mueller (GM)-counter as an IoT device. I found in an old russian GM-counter (from the days after the Chernobyl disaster) the 2 builtin GM-tubes of type SBM-20u (СБМ-20). The LCD display of this GM-counter was broken and so I decided to build a state of the art GM-counter which is integrated into my home-network. 
+This project describes how I built a Geiger Mueller (GM)-counter as an IoT device. I found in an old Russian GM-counter (from the days after the Chornobyl disaster) the 2 built-in GM-tubes of type SBM-20u (СБМ-20). The LCD display of this GM counter was broken so I decided to build a state-of-the-art GM counter which is integrated into my home network. 
+
+#### [DIY Particle Detector](https://github.com/ozel/DIY_particle_detector) by [Oliver Keller](https://github.com/ozel)
+A mobile low-cost spectrometer for measuring ionizing radiation like alpha particles and electrons (energy range: 33 keV to 8 MeV).
+It's an experimental educational tool and citizen science device made for exploring natural and synthetic sources of radioactivity such as stones, airborne radon, potassium-rich salt food, and everyday objects (Uranium glass, ceramics, old Radium watches etc.).
+
+#### [openUC2 Spectrometer](https://github.com/openUC2/UC2-Spectrometer) by [openUC2](https://github.com/openUC2)
+This guide will assist you in constructing and setting up a simple spectrometer, a fundamental tool in the field of spectroscopy.
 
 <br>
 
