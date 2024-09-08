@@ -217,6 +217,9 @@ Displays the current counts per minute (CPM), estimated dose equivalent rate in 
 #### [OpenRad](https://github.com/omarkhorshid/OpenRad) by [Omar Khorshid](https://github.com/omarkhorshid)
 Introducing OpenRad, a simple radiation monitoring solution powered by the SBM-20 GM tube and TTGO ESP32 microcontroller. this project offers a user-friendly approach to tracking and measuring radiation levels.
 
+#### [Yet another amateur Geiger Counter](https://github.com/danjulio/Geiger-Counter) by [Dan Julio](https://github.com/danjulio)
+I finally indulged a small desire I've had ever since I was a kid and my neighbor, a physics professor, loaned me a Geiger counter to play with for a little while. There's something quite exciting about hearing a rising number of clicks signifying that you've come upon a source of invisible radioactive energy.
+
 <br>
 
 </div>
