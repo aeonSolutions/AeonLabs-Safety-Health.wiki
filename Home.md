@@ -187,16 +187,15 @@ Complementary medicines are known to assist in the treatment and cure of these k
 #### Conventional Western Medicine
 Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To view a list of known medical conditions related to radiation and vibration interference and their interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
 
-🔸 Important Publications
+## 🔸 Similar Projects
+View a list of similar projects related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Similar-Projects).
+
+## 🔸 Important Publications
 View a list of publications related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Important-Publications).
 
 <br>
 
-🔸 Similar Projects
-View a list of similar projects related to radiation and vibration interference and interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Similar-Projects).
-
-
-Other useful information:
+#### Other useful information:
 - [Modelling of a Human Body's Electromagnetism](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Modelling-of-a-Human-Body's-Electromagnetism)
 - [Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)
 - [Wireless Aggression from Corona Discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge) 
