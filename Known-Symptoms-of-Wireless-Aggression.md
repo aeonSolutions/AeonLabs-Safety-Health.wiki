@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 07-09-2024
+Last update: 08-09-2024
 </p>
 
 <div align="justify">
@@ -31,10 +31,16 @@ Last update: 07-09-2024
 
 The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields[1]. Because of the nature of all these wireless* aggressions happening in milliseconds, most invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied[1]. 
 
-<div align="center">
- <img height="" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/Electricity%20in%20the%20atmosphere%20effect%20on%20human%20body.png"> <br>
-<sup> Source: Stack Exchange - Physics Community</sup>
-</div>
+<p align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=2rVdEhyMR6A" target="_blank">
+    <img height="250" src="http://img.youtube.com/vi/2rVdEhyMR6A/mqdefault.jpg" alt="Watch the video"  border="10" /> 
+  </a>  &nbsp;&nbsp;&nbsp;
+ <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/Electricity%20in%20the%20atmosphere%20effect%20on%20human%20body.png"> 
+ <br>
+Video 1 - How Powering with Atmospheric Electricity Works
+</p>
+
+
 
 <br>
 
