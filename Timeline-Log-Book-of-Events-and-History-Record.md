@@ -27,7 +27,10 @@ Last update:09-09-2024
 </p>
 
 <div align="justify">
-For more than one decade I've been using Facebook, not as a "social showcase" platform but instead as a "log book", a digital database where I record in a timeline format fragments of data from my daily life,  without any access restriction, due to its public nature or instead due to its severity or harmful nature. 
+For more than one decade I've been using Facebook, not as a "social showcase" platform but instead as a "log book", a digital database where I record in a timeline format fragments of data from my daily life, without any access restriction, for being public in its nature, without privacy, and more importantly due to its severity or harmful nature, harmful events that otherwise go noticed due to its instantaneous and short duration in time. 
+
+I have to make a pause here, to include a paragraph about misconceptions of privacy. <br>
+Keep in mind the fact a regulation or legality states and argues some type of privacy for an event and a location\place, it does not mean it is actually possible to have it as a private event. Amid all 19 billion connected devices IoT sold and functioning globally, one has to realize and understand new meanings of what privacy really is. As a good rule of thumb, if one is in a publicly accessible location, for instance, a restaurant, privacy does not mean someone can't make a recording of you, in fact, it means the opposite, to be on the safe side, assume all times it is possible for that to happen and it is, in fact, a good thing to have and that you can use when necessary. The same applies inside this global network of communications we got used to calling "The Internet". Everything that is uploaded and deposited here, has no privacy, at best it is possible to guarantee levels of access and restriction. (...)  
 
 This type of usage of the internet enables a citizen to build and to have his\her own personal repository of intraday events of his or her life to serve as many purposes as needed throughout life. 
 
