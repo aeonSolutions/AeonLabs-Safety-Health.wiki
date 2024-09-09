@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 11-08-2024
+Last update: 09-09-2024
 </p>
 
 <div align="justify">
@@ -58,5 +58,9 @@ Maintain a calm and stable state through neuromodulation. Nurosym rewires your n
 
 ### Protection Clothing
 Any polar winter, impermeable jacket is capable of providing good protection against microwave and nanowave radiation and vibration aggressions at a distance. The clothing brand [The North Face](https://www.thenorthface.com/en-us) sells their Outerboroughs Parkas can be worn not only in winter but on any day of the year and every time a person or a victim is being bullied and harassed with these types of wireless aggressions. As an example, here's the [Women’s Arctic Parka](https://www.thenorthface.com/en-us/womens/womens-jackets-and-vests/womens-parkas-c327273/womens-arctic-parka-pNF0A84J2?color=1NI). 
+
+<div align="center">
+   <img height="350" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/woman_artic_parka.jpg">
+</div>
 
 </div>
