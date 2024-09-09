@@ -27,6 +27,7 @@ Last update:09-09-2024
 </p>
 
 <div align="justify">
+
 For more than one decade I've been using Facebook, not as a "social showcase" platform but instead as a "log book", a digital database where I record in a timeline format fragments of data from my daily life, without any access restriction, for being public in its nature, without privacy, and more importantly due to its severity or harmful nature, harmful events that otherwise go noticed due to its instantaneous and short duration in time. 
 
 I have to make a pause here, to include a paragraph about misconceptions of privacy. <br>
