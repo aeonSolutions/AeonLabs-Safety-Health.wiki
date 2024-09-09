@@ -56,4 +56,7 @@ This smartwatch is able to detect some types of wireless aggressions although no
 
 Maintain a calm and stable state through neuromodulation. Nurosym rewires your nervous system by delivering small, targeted electrical impulses to the brain via the Vagus Nerve.
 
+### Protection Clothing
+Any polar winter, impermeable jacket is capable of providing good protection against microwave and nanowave radiation and vibration aggressions at a distance. The clothing brand [The North Face](https://www.thenorthface.com/en-us) sells their Outerboroughs Parkas can be worn not only in winter but on any day of the year and every time a person or a victim is being bullied and harassed with these types of wireless aggressions. As an example, here's the [Women’s Arctic Parka](https://www.thenorthface.com/en-us/womens/womens-jackets-and-vests/womens-parkas-c327273/womens-arctic-parka-pNF0A84J2?color=1NI). 
+
 </div>
