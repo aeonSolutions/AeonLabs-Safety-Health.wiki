@@ -88,7 +88,7 @@ https://www.sppcr.pt <br>
 
 
 
-#### Commercial Health-related wearables
+#### Commercial Health-related wearables, Gear and Clothing 
 On the following link is a list of commercial devices I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables).
 
 <br>
