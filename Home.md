@@ -67,6 +67,10 @@ To facilitate the deployment of open smart devices capable of measuring "electro
 
 To view a list of open hardware electronics, cost-free, and available for anyone to download and use on their projects, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
+#### The minimum requirement of having a data repository
+For more than one decade I've been using Facebook, not as a "social showcase" platform but instead as a "log book", a digital database where I record in a timeline format fragments of data from my daily life, without any access restriction, for being public in its nature and without privacy and more importantly due to its severity or harmful nature. This type of usage of the internet enables a citizen to build and to have his\her own personal repository of intraday events of his or her life to serve as many purposes as needed throughout life....
+[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Timeline-Log-Book-of-Events-and-History-Record)
+
 #### Send the collected sensor data to this repository
 On this repository, there's a special folder, named [datasets](https://github.com/aeonSolutions/AeonLabs-Safety-Health/tree/main/Measurements/datasets), where anyone is able to upload dataset files directly from their open smart devices. This folder is intended to facilitate sharing of "electromagnetic" measurements among anyone with interest and capable of studying and analyzing it in search of EM anomalies to improve detection of the open hardware electronics made available here. **Anyone is invited to participate, cost-free**. 
 
@@ -99,7 +103,7 @@ The total cost of this project to date is listed below:
   This includes research and study about Bio EM RF, building this repository, and other useless miscellaneous online tasks. <br>
   hardware electronics assembly and testing, several times.
 - Electronic components  >500 eur
-- Other materials ~140 eur
+- Other materials ~440 eur
 
 <p align="center">
     <a href="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/become_a_sponsor/aeonlabs-github-sponsorship-agreement.docx">
