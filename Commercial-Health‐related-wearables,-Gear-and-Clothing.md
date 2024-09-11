@@ -16,7 +16,7 @@
    <img height="40" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/become_a_github_sponsor.png">
 </a>
 
-[Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)  >> Commercial Health-related wearables, Gear and Clothing
+[Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki)  >> [Safety usage of Smart Devices](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)  >>  Commercial Health-related wearables, Gear and Clothing
 
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
