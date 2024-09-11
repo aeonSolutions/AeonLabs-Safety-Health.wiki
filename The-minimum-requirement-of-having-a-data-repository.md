@@ -53,13 +53,14 @@ Known open data repositories partially compatible with these smart devices:
  
 Cloud Host | API | Open Source
 -- | -- | --
-Zonodo | ReST | Yes
+Zenodo | ReST | Yes
 OSF | Yes | Yes
 Harvard's Dataverse | Yes | Yes
 DRYAD | No | No
 Mendeley | Yes | No
 Data in Brief: | No | No
 Scientific Data | No | No
+GitHub | Yes | Yes* 
 
 </div>
 
