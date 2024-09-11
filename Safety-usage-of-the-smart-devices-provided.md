@@ -26,7 +26,7 @@ Last update: 04-08-2024
 
 <div align="justify">
 
-The smart safety & health solutions available below, are for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks.  
+The smart safety & health solutions available on this repository, are for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks.  
 
 Two concepts are very important to know and learn about: 
 - the **superposition of different electromagnetic waves**, its meanings, and what resulting wave and EM energy produces (for instance an energy spike that produces an instantaneous flash of light).
@@ -35,11 +35,11 @@ Two concepts are very important to know and learn about:
 These concepts and subjects can be found easily on Google and in scientific publications.   
 
 
-**The devices listed below are not able to detect wireless aggressions targeted to a person's body and individual. For instance, using some kind of beam-forming device or technologies**. For example, laser and laser-like devices and technologies. 
+**The devices listed are not able to detect wireless aggressions targeted to a person's body and individual. For instance, using some kind of beam-forming device or technologies**. For example, laser and laser-like devices and technologies. 
 
-**When installing any of the solutions provided below, take action and be conscious that the aggression/aggressor may change to other types and kinds of "wireless devices" the smart devices below are unable to detect**.  
+**When installing any of the solutions provided, take action and be conscious that the aggression/aggressor may change to other types and kinds of "wireless devices" the smart devices are unable to detect**.  
 
-**Always use the smart devices below to connect to a public data repository with LIVE data streams. At the same time, notify the authorities immediately and provide the web address link where the public data repository can be found**. To my knowledge, data repositories based on Harvard's www.dataverse.org are currently the most suited (not ideal) for the smart solutions provided below. 
+**Always use the smart devices to connect to a public data repository with LIVE data streams. At the same time, notify the authorities immediately and provide the web address link where the public data repository can be found**. To my knowledge, data repositories based on Harvard's www.dataverse.org are currently the most suited (not ideal) for the smart solutions provided. 
 
  :warning: **Be advised**
 
