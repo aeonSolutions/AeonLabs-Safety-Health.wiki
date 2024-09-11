@@ -28,7 +28,7 @@ Last update: 11-09-2024
 
 <div align="justify">
 
-### Real-time Data versus past historical data
+### Real-time Data versus Past Historical Data
 
 <br>
 
