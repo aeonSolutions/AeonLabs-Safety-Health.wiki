@@ -61,6 +61,7 @@ Any polar winter, impermeable jacket is capable of providing good protection aga
 <br>
 
 ### Electromagnetic Field Detector
+<sup> [Buy one here](https://s.click.aliexpress.com/e/_DC66von) </sup> <br>
 An Electromagnetic Field (EMF) Detector is useful to measure electric fields and magnetic fields near a person's body. For the past year, I've been using the  K7 EMF Meter sold on AliExpress (see Photo below).
 
 <div align="center">
