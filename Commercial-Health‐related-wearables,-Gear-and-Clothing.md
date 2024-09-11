@@ -70,7 +70,14 @@ An Electromagnetic Field (EMF) Detector is useful to measure electric fields and
   </a>
 </div>
 
-For the past year, I've been using the  K7 EMF Meter sold on AliExpress (see Photo above). To take measurements build a table like the one below to note measurements in a particular area of a person's body. Making static measurements, with the EMF detector is well documented on the internet, however, some types of wireless aggressions change in both location and time, in milliseconds and even less, this means to be detected one needs to move the EMF detector from one place to another, short distance of 50mm or less, in a repetitive movement. The values logged can then be used and included with other quantitative and qualitative data to identify patterns of aggression an more...
+For the past year, I've been using the  K7 EMF Meter sold on AliExpress (see Photo above). To take measurements build a table like the one below to note measurements in a particular area of a person's body. Making static measurements, with the EMF detector is well documented on the internet, however, some types of wireless aggressions change in both location and time, in milliseconds and even less, this means to be detected one needs to move the EMF detector from one place to another, short distance of 50mm or less, in a repetitive movement. The digital picture below depicts how the "new" wireless aggressions happen near a person's body.
+
+<div align="center">
+  <img height="250" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/qauntum_wireless_aura.png"> <br>
+  <sup> <b>The "new" digital pictures of an Aura show how the new wireless aggressions happen near a person's body<b> </sup>
+</div>
+
+The values logged can then be used and included with other quantitative and qualitative data to identify patterns of aggression an more...
 
 head, right side          :  0.0  v/m    0.0 mG <br>
 head:, left side          :  0.0  v/m    0.0 mG <br>
