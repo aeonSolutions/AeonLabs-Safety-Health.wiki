@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables?_x_tr_sl=auto&_x_tr_tl=sv&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 09-09-2024
+Last update: 11-09-2024
 </p>
 
 <div align="justify">
@@ -38,7 +38,7 @@ For the remainder of 2023 and the first half of 2024 the OEM smartwatch I recomm
 The accuracy of the smartwatch is not the most important requirement. What is important is for you to know the brand and model of all sensors built into the smartwatch.
 - Smartwatches are mainly electronic devices and are prone to electromagnetic and even photonic interference., causing temporary malfunction and incorrect sensor measurements. This is expected for this kind of device. Therefore, it is important for the user to be willing to learn and document all errors a smartwatch may produce when collecting sensor measurements and append it to any kind of abnormal event it may be happening, simply because it is, most likely, a result of some kind of wireless aggression.
 
-### 2023 Medical Grade Smart Watch 
+### 2023 Medical Grade SmartWatch 
 <sup> [Buy one here](https://s.click.aliexpress.com/e/_DdOPKhh) </sup> <br>
 This smartwatch is able to detect some types of wireless aggressions although not part of the functionalities its functionalities and therefore it does not synchronize such information to the mobile App. Still, it will raise a warning with a beep every time an aggression is made in the vicinity where the smartwatch is. 
 
@@ -62,5 +62,27 @@ Any polar winter, impermeable jacket is capable of providing good protection aga
 <div align="center">
    <img height="350" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/woman_artic_parka.jpg">
 </div>
+
+### Electromagnetic Field Detector
+Electromagnetic Field (EMF) Detector is useful to measure electric fields and magnetic fields near a person's body.   
+
+head, right side          :  0.0  v/m    0.0 mG <br>
+head:, left side          :  0.0  v/m    0.0 mG <br>
+head, chin / jaw          :  0.0  v/m    0.0 mG <br>
+head, top                 :  0.0  v/m    0.0mG <br>
+head, forehead            :  0.0  v/m    0.0mG <br>
+neck                      :  0.0  v/m    0.0 mG <br>
+shoulders, left side      :  0.0  v/m    0.0 mG <br>
+shoulders, right side     :  0.0  v/m    0.0 mG <br>
+armpit, left side         :  0.0  v/m    0.0 mG <br>
+armpit, right side        :  0.0  v/m    0.0 mG <br>
+lef side hand & wrist     :  0.0  v/m    0.0 mG <br>
+right side hand  & wrist: :  0.0  v/m    0.0 mG <br>
+hip (gut, pelvis)         :  0.0  v/m    0.0 mG <br>
+knee, right side          :  0.0  v/m    0.0 mG <br>
+knee, left side           :  0.0  v/m    0.0 mG <br>
+foot, right side          :  0.0  v/m    0.0 mG <br>
+foot, left side           :  0.0  v/m    0.0 mG <br>
+
 
 </div>
