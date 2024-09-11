@@ -73,9 +73,10 @@ Scientific Data | No | No
 
 </div>
 
-### Commercial Health-related wearables
-[Continue reading here....](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables)
+#### Commercial Health-related wearables, Gear and Clothing 
+On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing).
 
+#### Open Hardware Devices
 To view a list of open hardware electronics related to health, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
 <br>
