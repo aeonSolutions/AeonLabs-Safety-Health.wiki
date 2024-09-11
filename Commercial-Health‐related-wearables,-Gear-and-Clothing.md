@@ -62,7 +62,7 @@ Any polar winter, impermeable jacket is capable of providing good protection aga
 
 ### Electromagnetic Field Detector
 <sup> [Buy one here](https://s.click.aliexpress.com/e/_DC66von) </sup> <br>
-An Electromagnetic Field (EMF) Detector is useful to measure electric fields and magnetic fields near a person's body. For the past year, I've been using the  K7 EMF Meter sold on AliExpress (see Photo below).
+An Electromagnetic Field (EMF) Detector is useful to measure electric fields and magnetic fields near a person's body. 
 
 <div align="center">
   <a href="https://s.click.aliexpress.com/e/_DC66von" target="_blank">
@@ -70,7 +70,7 @@ An Electromagnetic Field (EMF) Detector is useful to measure electric fields and
   </a>
 </div>
 
-To take measurements build a table like the one below to note measurements in a particular area of a person's body. Making static measurements, with the EMF detector is well documented on the internet, however, some types of wireless aggressions change in both location and time, in milliseconds and even less, this means to be detected one needs to move the EMF detector from one place to another, short distance of 50mm or less, in a repetitive movement. The values logged can then be used and included with other quantitative and qualitative data to identify patterns of aggression an more...
+For the past year, I've been using the  K7 EMF Meter sold on AliExpress (see Photo above). To take measurements build a table like the one below to note measurements in a particular area of a person's body. Making static measurements, with the EMF detector is well documented on the internet, however, some types of wireless aggressions change in both location and time, in milliseconds and even less, this means to be detected one needs to move the EMF detector from one place to another, short distance of 50mm or less, in a repetitive movement. The values logged can then be used and included with other quantitative and qualitative data to identify patterns of aggression an more...
 
 head, right side          :  0.0  v/m    0.0 mG <br>
 head:, left side          :  0.0  v/m    0.0 mG <br>
