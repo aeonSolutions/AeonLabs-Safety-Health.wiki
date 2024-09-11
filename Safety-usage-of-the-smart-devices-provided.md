@@ -39,7 +39,8 @@ These concepts and subjects can be found easily on Google and in scientific publ
 
 **When installing any of the solutions provided, take action and be conscious that the aggression/aggressor may change to other types and kinds of "wireless devices" the smart devices are unable to detect**.  
 
-**Always use the smart devices to connect to a public data repository with LIVE data streams. At the same time, notify the authorities immediately and provide the web address link where the public data repository can be found**. To my knowledge, data repositories based on Harvard's www.dataverse.org are currently the most suited (not ideal) for the smart solutions provided. 
+**Always use the smart devices to connect to a public data repository with LIVE data streams. At the same time, notify the authorities immediately and provide the web address link where the public data repository can be found**. To my knowledge, data repositories based on Harvard's www.dataverse.org are currently the most suited (not ideal) for the smart solutions provided. GitHub, here, also has available an API that can be used to upload sensor data to a repository, to read more about this [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/The-minimum-requirement-of-having-a-data-repository).
+
 
  :warning: **Be advised**
 
@@ -51,8 +52,6 @@ To view a list of open hardware electronics related to health, [click here](http
 
 #### Commercial Health-related wearables, Gear and Clothing 
 On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing).
-
-
 
 <br>
 
