@@ -64,7 +64,15 @@ Any polar winter, impermeable jacket is capable of providing good protection aga
 </div>
 
 ### Electromagnetic Field Detector
-Electromagnetic Field (EMF) Detector is useful to measure electric fields and magnetic fields near a person's body.   
+An Electromagnetic Field (EMF) Detector is useful to measure electric fields and magnetic fields near a person's body. For the past year, I've been using the  K7 EMF Meter sold on AliExpress (see Photo below).
+
+<div align="center">
+  <a href="https://s.click.aliexpress.com/e/_DC66von" target="_blank">
+     <img height="150" src=http://ae01.alicdn.com/kf/Sdb6433842fc848b89c37392c95f5764ay.jpg_80x80.jpg" />
+  </a>
+</div>
+
+To take measurements build a table like the one below where I note measurements in particular areas of a person's body. Making static measurements, with the EMF detector is well documented on the internet, however, some types of wireless aggressions change in both location and time (milliseconds or less) and to be detected one needs to move the EMF detector from one place to another, short distance, in a repetitive movement.   
 
 head, right side          :  0.0  v/m    0.0 mG <br>
 head:, left side          :  0.0  v/m    0.0 mG <br>
