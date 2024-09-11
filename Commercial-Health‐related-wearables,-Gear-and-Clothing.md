@@ -72,7 +72,7 @@ An Electromagnetic Field (EMF) Detector is useful to measure electric fields and
   </a>
 </div>
 
-To take measurements build a table like the one below where I note measurements in particular areas of a person's body. Making static measurements, with the EMF detector is well documented on the internet, however, some types of wireless aggressions change in both location and time (milliseconds or less) and to be detected one needs to move the EMF detector from one place to another, short distance, in a repetitive movement.   
+To take measurements build a table like the one below to note measurements in a particular area of a person's body. Making static measurements, with the EMF detector is well documented on the internet, however, some types of wireless aggressions change in both location and time, in milliseconds and even less, this means to be detected one needs to move the EMF detector from one place to another, short distance of 50mm or less, in a repetitive movement. The values logged can then be used and included with other quantitative and qualitative data to identify patterns of aggression an more...
 
 head, right side          :  0.0  v/m    0.0 mG <br>
 head:, left side          :  0.0  v/m    0.0 mG <br>
