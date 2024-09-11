@@ -25,7 +25,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update:09-09-2024
+Last update:11-09-2024
 </p>
 
 <div align="justify">
@@ -60,36 +60,12 @@ Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors
 
 ## ⚠️ Safety Usage of the Smart Devices Provided ⚠️
 
-The smart safety & health devices available on this repository, **are open hardware, meaning anyone can use them royalty-free**, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. [Continue reading ...](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)
+The smart safety & health devices available on this repository, **are open hardware, meaning anyone can use them royalty-free**, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. 
 
 #### Open Hardware Devices
-To facilitate the deployment of open smart devices capable of measuring "electromagnetic activity" in the surrounding environment, indoors or outdoors, this repository includes the KiCad project files to expedite prototyping by DIY hobbyists and Makers. There's also the option to buy at a reduced, fair price on my [tindie.com store](tindie.com/stores/aeonlabs/) price starts at around 50 eur.
+To facilitate the deployment of open smart devices capable of measuring "electromagnetic activity" in the surrounding environment, indoors or outdoors, this repository includes the KiCad project files to expedite prototyping by DIY hobbyists and Makers. There's also the option to buy at a reduced, fair price on my [tindie.com store](tindie.com/stores/aeonlabs/) price starts at around 50 eur. To view a list of open hardware electronics, cost-free, and available for anyone to download and use on their projects, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
-To view a list of open hardware electronics, cost-free, and available for anyone to download and use on their projects, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
-
-#### The minimum requirement of having a data repository
-For more than one decade I've been using Facebook, not as a "social showcase" platform but instead as a "log book", a digital database where I record in a timeline format fragments of data from my daily life, without any access restriction, for being public in its nature, without privacy, and more importantly due to its severity or harmful nature, harmful events that otherwise go noticed due to its instantaneous and short duration in time. This type of usage of the internet enables a citizen to build and to have his\her own personal repository of intraday events of his or her life to serve as many purposes as needed throughout life.... <br>
-[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Timeline-Log-Book-of-Events-and-History-Record)
-
-#### Send the collected sensor data to this repository
-On this repository, there's a special folder, named [datasets](https://github.com/aeonSolutions/AeonLabs-Safety-Health/tree/main/Measurements/datasets), where anyone is able to upload dataset files directly from their open smart devices. This folder is intended to facilitate sharing of "electromagnetic" measurements among anyone with interest and capable of studying and analyzing it in search of EM anomalies to improve detection of the open hardware electronics made available here. **Anyone is invited to participate, cost-free**. 
-
-&nbsp;&nbsp; To assist you with the firmware programming, there's a C++ test code compatible with all Arduino devices that anyone can use to speed up the programming of the open smart device. Here's the link: <br>
-https://github.com/aeonSolutions/Aeonlabs-Arduino_Hardware_Test_Code/tree/main/github_api_test_upload <br>
-Any questions on how to do it, send me a message on the Discord Server:
-
-<div align="center">
-
-[![](https://dcbadge.vercel.app/api/server/hw3j3RwfJf) ](https://discord.gg/hw3j3RwfJf)
-
-</div>
-
-#### useful links
-Legality and Regulations in Portugal <br>
-https://www.anacom.pt/render.jsp?categoryId=347117 <br>
-Sociedade Portuguesa de Proteção Contra Radiações (SPPCR) <br>
-https://www.sppcr.pt <br>
-
+To read more about the Safety Usage of the Smart Devices Provided on this repository [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)
 
 
 #### Commercial Health-related wearables, Gear and Clothing 
@@ -178,6 +154,12 @@ When the wireless aggression is electromagnetic in nature, there's the tendency 
 Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complain to the local police, simply because they are not trained and prepared to receive this type of "bio-terrorism" complaint. When possible **ALWAYS** use the online complaint forms.  
 
 To continue reading, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Where-to-Complaint,-Where-&-How-to-Report).
+
+#### useful links
+Legality and Regulations in Portugal <br>
+https://www.anacom.pt/render.jsp?categoryId=347117 <br>
+Sociedade Portuguesa de Proteção Contra Radiações (SPPCR) <br>
+https://www.sppcr.pt <br>
 
 <br>
 
