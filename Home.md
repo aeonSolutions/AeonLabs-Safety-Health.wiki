@@ -58,7 +58,29 @@ Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors
 - [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
 
-## ⚠️ Safety Usage of the Smart Devices Provided ⚠️
+## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
+This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
+[continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
+
+#### Known Devices and Gadgets
+List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
+
+Also, make sure to read the discussions. Link below.
+
+<div align="center">
+<a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/discussions">
+   <img src="https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-Safety-Health">
+</a>
+
+</div>
+
+#### Digital Twins & Software to Model EM Radiation
+Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
+[Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
+
+
+
+### ⚠️ Safety Usage of the Smart Devices Provided ⚠️
 
 The smart safety & health devices available on this repository, **are open hardware, meaning anyone can use them royalty-free**, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. 
 
@@ -98,26 +120,6 @@ Most recent sponsorships to this project were made by:
 in return were given support and assistance on all things wireless related to abusive usages and even criminous and terrorist types of activities, in particular electromagnetic (radio frequency, etc, ..) and photonic (lasers, LED, etc..). 
 
 <br>
-
-## 🔸 How Can Directed Energy Devices, Such as Microwaves and Lasers, be Detected
-This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
-[continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
-
-#### Digital Twins & Software to Model EM Radiation
-Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
-[Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
-
-#### Known Devices and Gadgets
-List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
-
-Also, make sure to read the discussions. Link below.
-
-<div align="center">
-<a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/discussions">
-   <img src="https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-Safety-Health">
-</a>
-
-</div>
 
 ## 🔸 When Someone is Involved in Some Kind of Aggression at a Distance
 Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that it is even harder to detect it.  
