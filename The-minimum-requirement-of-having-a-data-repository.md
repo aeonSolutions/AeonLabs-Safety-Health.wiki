@@ -28,6 +28,9 @@ Last update: 11-09-2024
 
 <div align="justify">
 
+### Real-time Data versus past historical data
+
+### Data Repositories
 Known open data repositories partially compatible with these smart devices:
 - www.dataverse.org [partial compatible] (open firmware provided here uses a dataverse repository API)
 - www.figshare.com [partial compatible]
