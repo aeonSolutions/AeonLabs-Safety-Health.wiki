@@ -34,6 +34,9 @@ Real-time data refers to information that is collected and processed immediately
 In contrast, past historical data represents information that was collected and recorded at earlier points in time. This data does not change once captured and is typically used for analysis, trend recognition, or predictive modeling. Historical data helps in understanding patterns and making informed decisions based on what has happened over time. It’s valuable for long-term planning and learning from past events but lacks the immediacy of real-time information. <sub>*Source: chatGPT.com* </sub>
 
 
+### The minimum requirement of having a data repository
+For more than one decade I've been using Facebook, not as a "social showcase" platform but instead as a "log book", a digital database where I record in a timeline format fragments of data from my daily life, without any access restriction, for being public in its nature, without privacy, and more importantly due to its severity or harmful nature, harmful events that otherwise go noticed due to its instantaneous and short duration in time. This type of usage of the internet enables a citizen to build and to have his\her own personal repository of intraday events of his or her life to serve as many purposes as needed throughout life.... <br>
+[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Timeline-Log-Book-of-Events-and-History-Record)
 
 <br>
 
@@ -60,17 +63,6 @@ Scientific Data | No | No
 
 </div>
 
-<p align="center">
-   <a href="https://io.adafruit.com/aeonlabs/dashboards/em-sensor-data?kiosk=true">
-      <img height="200" src="https://github.com/aeonSolutions/Aeonlabs-Home-Automation-Smart-EMF-Shield-Curtain-for-Windows-and-Balconies/blob/main/media/emf_data_plot.png">
-   </a> <br>
-<sup><a href="https://io.adafruit.com/aeonlabs/dashboards/em-sensor-data?kiosk=true" target="_blank">See on Adafruit.IO</a> the EMF & EMP measurements being made with a test device </sup>
-</p>
-
-#### The minimum requirement of having a data repository
-For more than one decade I've been using Facebook, not as a "social showcase" platform but instead as a "log book", a digital database where I record in a timeline format fragments of data from my daily life, without any access restriction, for being public in its nature, without privacy, and more importantly due to its severity or harmful nature, harmful events that otherwise go noticed due to its instantaneous and short duration in time. This type of usage of the internet enables a citizen to build and to have his\her own personal repository of intraday events of his or her life to serve as many purposes as needed throughout life.... <br>
-[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Timeline-Log-Book-of-Events-and-History-Record)
-
 #### Send the collected sensor data to this repository
 On this repository, there's a special folder, named [datasets](https://github.com/aeonSolutions/AeonLabs-Safety-Health/tree/main/Measurements/datasets), where anyone is able to upload dataset files directly from their open smart devices. This folder is intended to facilitate sharing of "electromagnetic" measurements among anyone with interest and capable of studying and analyzing it in search of EM anomalies to improve detection of the open hardware electronics made available here. **Anyone is invited to participate, cost-free**. 
 
@@ -84,5 +76,10 @@ Any questions on how to do it, send me a message on the Discord Server:
 
 </div>
 
-
+<p align="center">
+   <a href="https://io.adafruit.com/aeonlabs/dashboards/em-sensor-data?kiosk=true">
+      <img height="200" src="https://github.com/aeonSolutions/Aeonlabs-Home-Automation-Smart-EMF-Shield-Curtain-for-Windows-and-Balconies/blob/main/media/emf_data_plot.png">
+   </a> <br>
+<sup><a href="https://io.adafruit.com/aeonlabs/dashboards/em-sensor-data?kiosk=true" target="_blank">See on Adafruit.IO</a> the EMF & EMP measurements being made with a test device </sup>
+</p>
 </div>
