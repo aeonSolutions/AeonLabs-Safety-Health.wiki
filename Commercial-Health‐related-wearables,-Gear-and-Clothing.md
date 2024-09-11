@@ -51,17 +51,14 @@ This smartwatch is able to detect some types of wireless aggressions although no
 
 <br>
 
-### NuroSym Devices
-[NuroSym](HTTP://nurosym.com) devices, after years of R&D with the world's leading clinical research centers we've developed the product we felt was missing- an easy home therapy that doesn’t compromise.
-
-Maintain a calm and stable state through neuromodulation. Nurosym rewires your nervous system by delivering small, targeted electrical impulses to the brain via the Vagus Nerve.
-
 ### Protection Clothing
 Any polar winter, impermeable jacket is capable of providing good protection against microwave and nanowave radiation and vibration aggressions at a distance. The clothing brand [The North Face](https://www.thenorthface.com/en-us) sells their Outerboroughs Parkas that can be worn, not only in winter but on any day of the year, and every time a person and a victim is being bullied and harassed with these types of bio-compatible wireless aggressions. As an example, here's the [Women’s Arctic Parka](https://www.thenorthface.com/en-us/womens/womens-jackets-and-vests/womens-parkas-c327273/womens-arctic-parka-pNF0A84J2?color=1NI). 
 
 <div align="center">
    <img height="350" src="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/woman_artic_parka.jpg">
 </div>
+
+<br>
 
 ### Electromagnetic Field Detector
 An Electromagnetic Field (EMF) Detector is useful to measure electric fields and magnetic fields near a person's body. For the past year, I've been using the  K7 EMF Meter sold on AliExpress (see Photo below).
@@ -92,5 +89,12 @@ knee, left side           :  0.0  v/m    0.0 mG <br>
 foot, right side          :  0.0  v/m    0.0 mG <br>
 foot, left side           :  0.0  v/m    0.0 mG <br>
 
+<br> 
+
+### Other Commercial solutions 
+#### NuroSym Devices
+[NuroSym](HTTP://nurosym.com) devices, after years of R&D with the world's leading clinical research centers we've developed the product we felt was missing- an easy home therapy that doesn’t compromise.
+
+Maintain a calm and stable state through neuromodulation. Nurosym rewires your nervous system by delivering small, targeted electrical impulses to the brain via the Vagus Nerve.
 
 </div>
