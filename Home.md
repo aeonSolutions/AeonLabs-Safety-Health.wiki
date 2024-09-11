@@ -91,7 +91,7 @@ To read more about the Safety Usage of the Smart Devices Provided on this reposi
 
 
 #### Commercial Health-related wearables, Gear and Clothing 
-On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used. To view the list [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing).
+On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it.
 
 <br>
 
@@ -141,7 +141,7 @@ The omnipresence of electrical appliances in our daily lives is a cause for conc
 ## 🔸 How to Proceed
 If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository (see Table 1 above). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
 
-⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** [Buy a EMF detector](https://s.click.aliexpress.com/e/_DFhcvY7)<br>
+⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it. <br>
 ⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** <br>
 
 ### What to do and react in case of a wireless aggression
