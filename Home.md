@@ -25,7 +25,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update:11-09-2024
+Last update:15-09-2024
 </p>
 
 <div align="justify">
@@ -59,6 +59,8 @@ Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors
 
 
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
+The definition of *wireless* in this repository goes beyond WIFI and communications using the internet. Instead, it defines all electromagnetic and photonic activity, wireless in nature, that exists naturally in the surrounding environment plus the one that humans produce. Wireless aggression defines damage to one's health as the root cause of any *wireless activity* (electromagnetic or photonic), capable of producing radiation or vibration in such a way that it damages human health.  
+
 This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
 [continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
 
