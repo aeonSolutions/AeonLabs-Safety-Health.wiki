@@ -40,7 +40,7 @@ Last update:18-09-2024
 &nbsp;&nbsp; This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
 - Skin-related illnesses* such as psoriasis, chilblains, herpes
 - Hair and beard "illnesses" such as "gray hair", and hair loss
-- all illnesses related to the neurobiology of a person where it is including fields of psychology and psychiatry such as "Depression", Schizophrenia, Psychosis, Parkinson's, Alzheimer
+- all illnesses related to the neurobiology of a person where it is included the fields of psychology and psychiatry such as "Depression", Schizophrenia, Psychosis, Parkinson's, Alzheimer
 - All types of cancer diagnosis
 - All types of [neuromuscular illnesses](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression) such as sclerosis
 - All medical diagnoses related to the "5 senses" such as vision, hearing, touch, and taste
