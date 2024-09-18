@@ -173,16 +173,16 @@ https://www.sppcr.pt <br>
 <br>
 
 ## 🔸 Medicine
-These types of wireless aggressions are the root cause of many illnesses treated with conventional medicines some with success with complete healing others with total failure and death. The reason for that is in fact the root cause of the illness, regardless of being a gadget, device, or any other, continues to target and hit the victim, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians and Nurses. The same applies to complementary medicines. 
+These types of wireless aggressions are the root cause of many illnesses treated with conventional medicines some with success with complete healing others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, continues to target and hit the victim, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to complementary medicines. 
 
 ***For a victim to be sure medical treatment is going to be effective and with total healing, he\she needs to be aware and knowledgeable of such invisible aggressions, their symptoms, and how to correctly proceed in the event of an attack and poor health***.     
 
-Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA).To continue [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
+Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist. To continue [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
 
 This is the main purpose of this repository, here on GitHub, is to provide useful easy to understand information, "*for dummies*", related to gadgets, devices, electronics in general, and their abusive usages to the point of causing harm to a person or living being.  
  
 #### Complementary Medicines 
-Complementary medicines are known to assist in the treatment and cure of these kinds of health-related problems...
+Complementary medicines are known to assist in treating and curing these kinds of health-related problems...
 
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-Medicines-Known-to-Assist-Treatment-and-Cure-of-These-Kinds-of-Health‐Related-Problems)
 
