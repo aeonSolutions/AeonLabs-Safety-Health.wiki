@@ -200,7 +200,8 @@ Another very important key characteristic of these types of wireless aggression 
 
 Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist. To continue [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
 
- 
+- [Conventional Medicine Diagnosis Associated with Some Type of Wireless Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Conventional-Medicine-Diagnosis-Associated-with-Some-Type-of-Wireless-Aggression) 
+
 #### Complementary Medicines 
 Complementary medicines are known to assist in treating and curing these kinds of health-related problems...
 
