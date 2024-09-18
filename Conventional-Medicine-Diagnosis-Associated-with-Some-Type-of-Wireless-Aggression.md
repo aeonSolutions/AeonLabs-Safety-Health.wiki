@@ -20,7 +20,7 @@
 
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
- <a href="">Change Language</a> <br>
+ <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki/Conventional-Medicine-Diagnosis-Associated-with-Some-Type-of-Wireless-Aggression?_x_tr_sl=fr&_x_tr_tl=sv&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
 Last update: 18-09-2024
 </p>
 
