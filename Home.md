@@ -116,7 +116,7 @@ To read more about the Safety Usage of the Smart Devices Provided on this reposi
 
 
 ## 🔸Total Cost of this Project
-The total cost of this project to date is listed below:
+The current total cost of this project, to date, is listed below:
 - Work hours dedicated to this project: >480 w.h <br>
   This includes research and study about Bio EM RF, building this repository, and other useless miscellaneous online tasks. <br>
   hardware electronics assembly and testing, several times.
