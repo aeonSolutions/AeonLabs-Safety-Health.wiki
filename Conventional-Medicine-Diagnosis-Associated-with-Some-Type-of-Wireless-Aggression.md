@@ -1,5 +1,5 @@
 
-  >> Conventional Medicine Diagnosis Associated with Some Type of a Wireless Aggression 
+  >> Conventional Medicine Diagnosis Associated with Some Type of wireless Aggression 
 
 <div align="justify">
 
