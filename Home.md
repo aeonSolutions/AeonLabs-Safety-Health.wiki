@@ -66,8 +66,14 @@ The digital picture below depicts how the "new" wireless aggressions happen near
   <sup> <b>The "new" digital pictures of an Aura show how the new wireless aggressions happen near a person's body<b> </sup>
 </div>
 
+## 🔸Energy, Frequency & Vibration
+
+- [Electricity & Magnetism](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Electricity-&-Magnetism)
+- [Phonotics]()
+
+
 ## 🔸 What are the Sensors of the Human Body?
-&nbsp;&nbsp;Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors.
+&nbsp;&nbsp; Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors.
 [Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-are-the-sensors-of-the-human-body%3F)
 
 - [What is a Sensory Overload in a Person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person)
