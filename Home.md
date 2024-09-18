@@ -25,12 +25,15 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update:15-09-2024
+Last update:18-09-2024
 </p>
 
 <div align="justify">
 
-## 🔸 The Problem
+## 🔸Purpose of this Open Project
+The main purpose of this repository, here on GitHub, is to provide useful easy to understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usages to the point of causing harm to a person or living being.
+
+## 🔸The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
 
 There are 40,000 women who are persecuted and attacked per year with some device or contraption that causes the medical condition known as "cancer". Worse, many medical treatments are the main reason for death.
