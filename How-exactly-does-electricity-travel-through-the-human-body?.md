@@ -48,6 +48,7 @@ Electricity travels through the human body by following the path of least resist
 ### 4. **Different Effects Based on Voltage**
    - **Low voltage (≤1000 volts)**: Electricity may cause muscle contraction or interfere with nerve signals. If the current passes through the heart or brain, it can cause cardiac arrhythmias or seizures.
    - **High voltage (>1000 volts)**: The current can cause severe burns, tissue damage, and even death due to massive disruption of bodily functions, especially the heart or nervous system.
+   - **Thresholds**: Generally, currents above 1 mA can be felt, and currents above 10 mA can cause involuntary muscle contractions. Currents above 100 mA can be lethal.
 
 ### 5. **Path through the Body**
    The severity of the electrical shock depends on the path the current takes. If the current travels through vital organs, like the heart or brain, it can be fatal. For example:
