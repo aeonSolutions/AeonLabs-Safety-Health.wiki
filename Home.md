@@ -203,9 +203,7 @@ Read the "How to Proceed" section above to learn how to proceed before calling t
 - [Conventional Medicine Diagnosis Associated with Some Type of Wireless Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Conventional-Medicine-Diagnosis-Associated-with-Some-Type-of-Wireless-Aggression) 
 
 #### Complementary Medicines 
-Complementary medicines are known to assist in treating and curing these kinds of health-related problems...
-
-[continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-Medicines-Known-to-Assist-Treatment-and-Cure-of-These-Kinds-of-Health‐Related-Problems)
+Complementary medicines are known to assist in treating and curing these kinds of health-related problems...[continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-Medicines-Known-to-Assist-Treatment-and-Cure-of-These-Kinds-of-Health‐Related-Problems)
 
 - [Complementary Medicine Diagnosis Associated with Some Type of Wireless Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-Medicine-Diagnosis-Associated-with-Some-Type-of-Wireless-Aggression) 
 
