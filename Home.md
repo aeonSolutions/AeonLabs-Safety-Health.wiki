@@ -187,7 +187,7 @@ https://www.sppcr.pt <br>
 <br>
 
 ## 🔸 Medicine
-These types of wireless aggressions are the root cause of many illnesses treated with conventional medicines some with success with complete healing others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, continues to target and hit the victim, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to complementary medicines. 
+These types of wireless aggressions are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, continues to target and hit the victim, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
 
 ***For a victim to be sure medical treatment is going to be effective and with total healing, he\she needs to be aware and knowledgeable of such invisible aggressions, their symptoms, and how to correctly proceed in the event of an attack and poor health***.     
 
