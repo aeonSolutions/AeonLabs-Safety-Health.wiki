@@ -31,16 +31,16 @@ Last update:18-09-2024
 <div align="justify">
 
 ## 🔸Purpose of this Open Project
-&nbsp;&nbsp;The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
+&nbsp;&nbsp; The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
 
-&nbsp;&nbsp;Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
+&nbsp;&nbsp; Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
 
-***Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist***. To continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
+***Read the "How to Proceed" section below to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist***. To continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
 
 &nbsp;&nbsp; This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
 - Skin-related illnesses* such as psoriasis, chilblains, herpes
-- Hair and beard "illnesses" such as "gray hair" , hair loos
-- all illnesses related to the neurobiology of a person where it is included fields of psychology and psychiatry such as "Depression", Schizophrenia, Psychosis, Parkinson, Alzheimer
+- Hair and beard "illnesses" such as "gray hair", and hair loss
+- all illnesses related to the neurobiology of a person where it is including fields of psychology and psychiatry such as "Depression", Schizophrenia, Psychosis, Parkinson's, Alzheimer
 - All types of cancer diagnosis
 - All types of [neuromuscular illnesses](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression) such as sclerosis
 - All medical diagnoses related to the "5 senses" such as vision, hearing, touch, and taste
@@ -54,7 +54,7 @@ Last update:18-09-2024
 
 &nbsp;&nbsp;There are 40,000 women who are persecuted and attacked per year with some device or contraption that causes the medical condition known as "cancer". Worse, many medical treatments are the main reason for death.
 
-&nbsp;&nbsp;Simply, because the victim is not capable of turning off the devices that attack him/her repetitively and recurrently. All because the victim does not have a device capable of detecting and monitoring this type of invisible and wireless aggression. And as if it weren't enough, it's a mandatory condition, to have some daily record, a #LogBook, a #history of occurrences of this type of aggression, capable of serving as evidence, preferably one that can be used in "real-time" and remotely by authorities and law enforcement. 
+&nbsp;&nbsp; Simply, because the victim is not capable of turning off the devices that attack him/her repetitively and recurrently. All because the victim does not have a device capable of detecting and monitoring this type of invisible and wireless aggression. And as if it weren't enough, it's a mandatory condition, to have some daily record, a #LogBook, a #history of occurrences of this type of aggression, capable of serving as evidence, preferably one that can be used in "real-time" and remotely by authorities and law enforcement. 
 
 #### Quantum Electrodynamics
 &nbsp;&nbsp;Quantum Electrodynamics (QED) is defined as the most successful quantum field theory, particularly applied to simple atoms, enabling highly accurate theoretical predictions and precise experimental measurements in the field of precision physics.<sub> AI-generated definition based on: [Physics Reports, 2005](https://www.sciencedirect.com/science/article/pii/S0370157305003637) </sub> <br>
