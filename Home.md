@@ -52,7 +52,7 @@ Last update:18-09-2024
 - All medical diagnoses related to the "5 senses" such as vision, hearing, touch, and taste
 - All types of [sensory overload, interference, and manipulation](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression) 
   - A.D.H.D. a sensory overload type of wireless aggression in a continued manner
-  - [Sleep unbalanced and disorders](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Tinnitus-and-Insomnias)
+  - [Sleep unbalances and disorders](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Tinnitus-and-Insomnias)
   - Circadian Rhtyms unbalances and disorders
 
 ## 🔸The Problem
