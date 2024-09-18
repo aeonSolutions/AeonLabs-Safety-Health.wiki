@@ -37,9 +37,9 @@ Last update:18-09-2024
 
 ***Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist***. To continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
 
-&nbsp;&nbsp;This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
-- Skin-related illnesses*
-- Hair and beard "illnesses"
+&nbsp;&nbsp; This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
+- Skin-related illnesses* such as psoriasis, chilblains, herpes
+- Hair and beard "illnesses" such as "gray hair" , hair loos
 - all illnesses related to the neurobiology of a person where it is included fields of psychology and psychiatry such as ...
   - "Depression";
   - Schizophrenia
