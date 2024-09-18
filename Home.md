@@ -31,14 +31,13 @@ Last update:18-09-2024
 <div align="justify">
 
 ## 🔸Purpose of this Open Project
-The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
+&nbsp;&nbsp;The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
 
-Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
+&nbsp;&nbsp;Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
 
-Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist. To continue [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
+***Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist***. To continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
 
-
-This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
+&nbsp;&nbsp;This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
 - Skin-related illnesses*
 - Hair and beard "illnesses"
 - all illnesses related to the neurobiology of a person where it is included fields of psychology and psychiatry such as ...
@@ -57,12 +56,12 @@ This repository is intended and provides useful easy-to-understand information, 
 ## 🔸The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
 
-There are 40,000 women who are persecuted and attacked per year with some device or contraption that causes the medical condition known as "cancer". Worse, many medical treatments are the main reason for death.
+&nbsp;&nbsp;There are 40,000 women who are persecuted and attacked per year with some device or contraption that causes the medical condition known as "cancer". Worse, many medical treatments are the main reason for death.
 
-Simply, because the victim is not capable of turning off the devices that attack him/her repetitively and recurrently. All because the victim does not have a device capable of detecting and monitoring this type of invisible and wireless aggression. And as if it weren't enough, it's a mandatory condition, to have some daily record, a #LogBook, a #history of occurrences of this type of aggression, capable of serving as evidence, preferably one that can be used in "real-time" and remotely by authorities and law enforcement. 
+&nbsp;&nbsp;Simply, because the victim is not capable of turning off the devices that attack him/her repetitively and recurrently. All because the victim does not have a device capable of detecting and monitoring this type of invisible and wireless aggression. And as if it weren't enough, it's a mandatory condition, to have some daily record, a #LogBook, a #history of occurrences of this type of aggression, capable of serving as evidence, preferably one that can be used in "real-time" and remotely by authorities and law enforcement. 
 
 #### Quantum Electrodynamics
-Quantum Electrodynamics (QED) is defined as the most successful quantum field theory, particularly applied to simple atoms, enabling highly accurate theoretical predictions and precise experimental measurements in the field of precision physics.<sub> AI-generated definition based on: [Physics Reports, 2005](https://www.sciencedirect.com/science/article/pii/S0370157305003637) </sub> <br>
+&nbsp;&nbsp;Quantum Electrodynamics (QED) is defined as the most successful quantum field theory, particularly applied to simple atoms, enabling highly accurate theoretical predictions and precise experimental measurements in the field of precision physics.<sub> AI-generated definition based on: [Physics Reports, 2005](https://www.sciencedirect.com/science/article/pii/S0370157305003637) </sub> <br>
 
 The digital picture below depicts how the "new" wireless aggressions happen near a person's body.
 
@@ -72,7 +71,7 @@ The digital picture below depicts how the "new" wireless aggressions happen near
 </div>
 
 ## 🔸 What are the Sensors of the Human Body?
-Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors.
+&nbsp;&nbsp;Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors.
 [Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-are-the-sensors-of-the-human-body%3F)
 
 - [What is a Sensory Overload in a Person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person)
@@ -83,15 +82,15 @@ Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors
 
 
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
-The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity, capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
+&nbsp;&nbsp;The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity, capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
 
 *Wireless aggression* defines an act of aggression at a distance, most of the time invisible to the human eye,  that is able to cause some kind and type of biological damage to one's health.  These aggressions can occur naturally, without human action, the result of Nature's natural activity, this means there's no human intent to cause harm or crime, or it can be planned and executed with criminous intent and to cause harm and even death.    
 
-This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
+&nbsp;&nbsp;This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
 [continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
 
 #### Known Devices and Gadgets
-List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
+&nbsp;&nbsp;List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
 
 Also, make sure to read the discussions. Link below.
 
@@ -103,23 +102,22 @@ Also, make sure to read the discussions. Link below.
 </div>
 
 #### Digital Twins & Software to Model EM Radiation
-Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
+&nbsp;&nbsp;Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
 [Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
 
 
 
 ### ⚠️ Safety Usage of the Smart Devices Provided ⚠️
-
-The smart safety & health devices available on this repository, **are open hardware, meaning anyone can use them royalty-free**, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. 
+&nbsp;&nbsp;The smart safety & health devices available on this repository, **are open hardware, meaning anyone can use them royalty-free**, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. 
 
 #### Open Hardware Devices
-To facilitate the deployment of open smart devices capable of measuring "electromagnetic activity" in the surrounding environment, indoors or outdoors, this repository includes the KiCad project files to expedite prototyping by DIY hobbyists and Makers. There's also the option to buy at a reduced, fair price on my [tindie.com store](tindie.com/stores/aeonlabs/) price starts at around 50 eur. To view a list of open hardware electronics, cost-free, and available for anyone to download and use on their projects, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
+&nbsp;&nbsp;To facilitate the deployment of open smart devices capable of measuring "electromagnetic activity" in the surrounding environment, indoors or outdoors, this repository includes the KiCad project files to expedite prototyping by DIY hobbyists and Makers. There's also the option to buy at a reduced, fair price on my [tindie.com store](tindie.com/stores/aeonlabs/) price starts at around 50 eur. To view a list of open hardware electronics, cost-free, and available for anyone to download and use on their projects, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
 To read more about the Safety Usage of the Smart Devices Provided on this repository [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)
 
 
 #### Commercial Health-related wearables, Gear and Clothing 
-On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it.
+&nbsp;&nbsp;On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it.
 
 <br>
 
@@ -150,7 +148,7 @@ in return were given support and assistance on all things wireless related to ab
 <br>
 
 ## 🔸 When Someone is Involved in Some Kind of Aggression at a Distance
-Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that it is even harder to detect it.  
+&nbsp;&nbsp;Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that it is even harder to detect it.  
 
 Wireless invisible aggressions' main target is the neurobiology in a person's body. The fast and easier targets are the sensing ability, for instance, listening \ hearing, seeing, feeling touching, and smelling.  The wireless aggressions that mimic natural patterns, frequencies, vibrations, and radiation are the ones used to deceive and steal someone. For instance, natural nature sounds such as water in a river, artificial sun rays from a hot summer day, and many more. 
 
@@ -161,19 +159,19 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Visual-Signs--of-a-Wireless-Invisible-Aggression)
 
 ### Known Symptoms of Wireless Aggression
-The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Because of the nature of all these wireless* aggressions happening in milliseconds, most invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied.... <br>
+&nbsp;&nbsp;The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Because of the nature of all these wireless* aggressions happening in milliseconds, most invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied.... <br>
 [Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression)...
 
 <br>
 
 ## 🔸 How to Proceed
-If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository (see Table 1 above). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
+&nbsp;&nbsp;If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository (see Table 1 above). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
 
 ⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it. <br>
 ⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** <br>
 
 ### What to do and react in case of a wireless aggression
-When the wireless aggression is electromagnetic in nature, there's the tendency to be still and not move. This reaction is one of fear and ignorance and it will cause more harm than good. It is important to react immediately and move to a different location, preferably one where the power and intensity of the radiation are much lower or absent...
+&nbsp;&nbsp;When the wireless aggression is electromagnetic in nature, there's the tendency to be still and not move. This reaction is one of fear and ignorance and it will cause more harm than good. It is important to react immediately and move to a different location, preferably one where the power and intensity of the radiation are much lower or absent...
 
 [Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
 
@@ -181,7 +179,7 @@ When the wireless aggression is electromagnetic in nature, there's the tendency 
 <br>
 
 ## 🔸 Where to Complaint, Where & How to Report
-Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complain to the local police, simply because they are not trained and prepared to receive this type of "bio-terrorism" complaint. When possible **ALWAYS** use the online complaint forms.  
+&nbsp;&nbsp;Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complain to the local police, simply because they are not trained and prepared to receive this type of "bio-terrorism" complaint. When possible **ALWAYS** use the online complaint forms.  
 
 To continue reading, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Where-to-Complaint,-Where-&-How-to-Report).
 
@@ -194,7 +192,7 @@ https://www.sppcr.pt <br>
 <br>
 
 ## 🔸 Medicine
-These types of wireless aggressions are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
+&nbsp;&nbsp;These types of wireless aggressions are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
 
 ***For a victim to be sure medical treatment is going to be effective and with total healing, he\she needs to be aware and knowledgeable of such invisible aggressions, their symptoms, and how to correctly proceed in the event of an attack and poor health***.     
 
