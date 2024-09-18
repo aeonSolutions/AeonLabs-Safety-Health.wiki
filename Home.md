@@ -31,7 +31,14 @@ Last update:18-09-2024
 <div align="justify">
 
 ## 🔸Purpose of this Open Project
-The main purpose of this repository, here on GitHub, is to provide useful easy to understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usages to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
+The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
+
+Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
+
+Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist. To continue [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
+
+
+This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
 - Skin-related illnesses*
 - Hair and beard "illnesses"
 - all illnesses related to the neurobiology of a person where it is included fields of psychology and psychiatry such as ...
@@ -187,7 +194,7 @@ https://www.sppcr.pt <br>
 <br>
 
 ## 🔸 Medicine
-These types of wireless aggressions are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, continues to target and hit the victim, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
+These types of wireless aggressions are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
 
 ***For a victim to be sure medical treatment is going to be effective and with total healing, he\she needs to be aware and knowledgeable of such invisible aggressions, their symptoms, and how to correctly proceed in the event of an attack and poor health***.     
 
