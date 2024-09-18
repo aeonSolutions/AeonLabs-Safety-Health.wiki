@@ -28,6 +28,16 @@ Last update: 18-09-2024
 
 <div align="justify">
 
+#### "Depression"
+
+#### Schizophrenia
+
+#### Psychosis
+
+#### Parkinson's
+
+#### Alzheimer
+
 #### psoriasis
 
 #### chilblains
