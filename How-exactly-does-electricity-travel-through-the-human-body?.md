@@ -27,10 +27,43 @@ Last update: 18-09-2024
 
 <div align="justify">
 
+
+Electricity travels through the human body by following the path of least resistance, primarily through fluids and tissues that contain electrolytes (ions), which conduct electrical charge. Here's how the process works in more detail:
+
 <div align="center">
 
 *Given that we are bags of salty liquid, basically humans are conductive once you get past the skin barrier it only takes a few milliamps going through our heart to be fatal. So we treat electricity with proper caution*
 
 </div>
+
+### 1. **Human Body as a Conductor**
+   The human body is made of tissues that contain water and ions (such as sodium, potassium, chloride), making it a good conductor of electricity. Some parts of the body, like nerves and muscles, have better conductivity because of the presence of these ions.
+
+### 2. **Path of Least Resistance**
+   When an external electrical current enters the body, it tends to follow paths where the electrical resistance is lower. Blood, muscle, and nervous tissues provide less resistance compared to fat, skin, or bone. This is why electrical currents often travel through the nervous system and muscles, which can cause spasms or other reactions.
+
+### 3. **Electrical Effect on Cells**
+   Nerve and muscle cells use electrical signals to function. They maintain a voltage difference across their cell membranes (resting potential) using ion pumps. When exposed to an external current, this electrical balance can be disrupted, causing abnormal contractions, muscle spasms, or nerve signal interference.
+
+### 4. **Different Effects Based on Voltage**
+   - **Low voltage (≤1000 volts)**: Electricity may cause muscle contraction or interfere with nerve signals. If the current passes through the heart or brain, it can cause cardiac arrhythmias or seizures.
+   - **High voltage (>1000 volts)**: The current can cause severe burns, tissue damage, and even death due to massive disruption of bodily functions, especially the heart or nervous system.
+
+### 5. **Path through the Body**
+   The severity of the electrical shock depends on the path the current takes. If the current travels through vital organs, like the heart or brain, it can be fatal. For example:
+   - **Hand to foot**: The current travels through the body, possibly passing through the heart, increasing the risk of cardiac arrest.
+   - **Arm to arm**: This path could lead the current across the chest and heart.
+   
+### 6. **Resistance of the Skin**
+   Skin provides the first barrier to electrical current. Dry, intact skin has high resistance, but wet or damaged skin has lower resistance, allowing more current to pass into the body. Once the current breaches the skin, the internal resistance of tissues is much lower, facilitating easier flow.
+
+### 7. **Effects of AC vs. DC**
+   - **AC (Alternating Current)**: Causes muscles to contract and release repeatedly, which can lead to difficulty in letting go of a live electrical source.
+   - **DC (Direct Current)**: Can cause a single, strong muscle contraction, potentially throwing the person away from the source.
+
+
+
+
+
 
 </div>
