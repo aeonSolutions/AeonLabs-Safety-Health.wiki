@@ -35,7 +35,7 @@ Last update:18-09-2024
 
 &nbsp;&nbsp; Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
 
-***Read the "How to Proceed" section below to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist***. To continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
+***Read the "How to Proceed" section below to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist***. To continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Home/_edit#how-to-proceed-in-the-case-of-an-aggression).  
 
 &nbsp;&nbsp; This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
 - Skin-related illnesses* such as psoriasis, chilblains, herpes
@@ -155,12 +155,12 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Visual-Signs--of-a-Wireless-Invisible-Aggression)
 
 ### Known Symptoms of Wireless Aggression
-&nbsp;&nbsp;The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Because of the nature of all these wireless* aggressions happening in milliseconds, most invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied.... <br>
+&nbsp;&nbsp; The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Because of the nature of all these wireless* aggressions happening in milliseconds, most invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied.... <br>
 [Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression)...
 
 <br>
 
-## 🔸 How to Proceed
+## 🔸How to Proceed in the Case of an Aggression 
 &nbsp;&nbsp; If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository ([read more here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/The-minimum-requirement-of-having-a-data-repository) ). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
 
 ⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it. <br>
