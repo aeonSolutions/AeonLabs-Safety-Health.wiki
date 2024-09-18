@@ -200,7 +200,6 @@ Another very important key characteristic of these types of wireless aggression 
 
 Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist. To continue [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
 
-- [Conventional Medicine Diagnosis Associated with Some Type of Wireless Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Conventional-Medicine-Diagnosis-Associated-with-Some-Type-of-Wireless-Aggression) 
 
 #### Complementary Medicines 
 Complementary medicines are known to assist in treating and curing these kinds of health-related problems...[continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Complementary-Medicines-Known-to-Assist-Treatment-and-Cure-of-These-Kinds-of-Health‐Related-Problems)
@@ -209,6 +208,8 @@ Complementary medicines are known to assist in treating and curing these kinds o
 
 #### Conventional Western Medicine
 Known Medical Conditions with Root Cause Some Type of Wireless Aggression. To view a list of known medical conditions related to radiation and vibration interference and their interaction with the biology of the human body. [Cilck here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Medical-Conditions-with-Root-Cause-Some-Type-of-Wireless-Aggression).
+
+- [Conventional Medicine Diagnosis Associated with Some Type of Wireless Aggression](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Conventional-Medicine-Diagnosis-Associated-with-Some-Type-of-Wireless-Aggression) 
 
 <br>
 
