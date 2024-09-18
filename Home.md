@@ -174,6 +174,8 @@ These types of wireless aggressions are the root cause of many illnesses treated
 
 ***For a victim to be sure medical treatment is going to be effective and with total healing, he\she needs to be aware and knowledgeable of such invisible aggressions, their symptoms, and how to correctly proceed in the event of an attack and poor health***.     
 
+Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA).To continue [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
+
 This is the main purpose of this repository, here on GitHub, is to provide useful easy to understand information, "*for dummies*", related to gadgets, devices, electronics in general, and their abusive usages to the point of causing harm to a person or living being.  
  
 #### Complementary Medicines 
