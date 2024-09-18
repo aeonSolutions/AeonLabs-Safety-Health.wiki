@@ -191,6 +191,8 @@ These types of wireless aggressions are the root cause of many illnesses treated
 
 ***For a victim to be sure medical treatment is going to be effective and with total healing, he\she needs to be aware and knowledgeable of such invisible aggressions, their symptoms, and how to correctly proceed in the event of an attack and poor health***.     
 
+Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
+
 Read the "How to Proceed" section above to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist. To continue [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki#-how-to-proceed).  
 
 This is the main purpose of this repository, here on GitHub, is to provide useful easy to understand information, "*for dummies*", related to gadgets, devices, electronics in general, and their abusive usages to the point of causing harm to a person or living being.  
