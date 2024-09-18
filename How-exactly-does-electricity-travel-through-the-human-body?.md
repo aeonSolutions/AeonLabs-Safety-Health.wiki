@@ -32,12 +32,13 @@ Electricity travels through the human body by following the path of least resist
 
 <div align="center">
 
-*Given that we are bags of salty liquid, basically humans are conductive once you get past the skin barrier it only takes a few milliamps going through our heart to be fatal. So we treat electricity with proper caution*
+*Given that we are bags of salty liquid, basically humans are conductive once you get past the skin barrier it only takes a few milliamps going through our heart to be fatal. So we treat electricity with proper caution* <br>
+<sup> *Source: [All about Circuits](https://forum.allaboutcircuits.com/threads/how-exactly-does-electricity-travel-through-the-human-body.189275/)*</sup>
 
 </div>
 
 ### 1. **Human Body as a Conductor**
-   The human body is made of tissues that contain water and ions (such as sodium, potassium, chloride), making it a good conductor of electricity. Some parts of the body, like nerves and muscles, have better conductivity because of the presence of these ions.
+   The human body is made of tissues that contain water and ions (such as sodium, potassium, and chloride), making it a good conductor of electricity. Some parts of the body, like nerves and muscles, have better conductivity because of the presence of these ions.
 
 ### 2. **Path of Least Resistance**
    When an external electrical current enters the body, it tends to follow paths where the electrical resistance is lower. Blood, muscle, and nervous tissues provide less resistance compared to fat, skin, or bone. This is why electrical currents often travel through the nervous system and muscles, which can cause spasms or other reactions.
