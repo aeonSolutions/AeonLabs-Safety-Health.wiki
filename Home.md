@@ -44,14 +44,16 @@ Last update:18-09-2024
   - "Depression";
   - Schizophrenia
   - Psychosis
-  - A.D.H.D. a sensory overload type of wireless aggression in a continued manner
   - Parkinson
   - Alzheimer
   - ...
 - All types of cancer diagnosis
-- All types of neuromuscular illnesses such as sclerosis
+- All types of [neuromuscular illnesses](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression) such as sclerosis
 - All medical diagnoses related to the "5 senses" such as vision, hearing, touch, and taste
-- All types of sensory overload, interference, and manipulation 
+- All types of [sensory overload, interference, and manipulation](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression) 
+  - A.D.H.D. a sensory overload type of wireless aggression in a continued manner
+  - [Sleep unbalanced and disorders](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Tinnitus-and-Insomnias)
+  - Circadian Rhtyms unbalances and disorders
 
 ## 🔸The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
