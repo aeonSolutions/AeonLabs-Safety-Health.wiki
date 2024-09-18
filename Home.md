@@ -101,23 +101,21 @@ Also, make sure to read the discussions. Link below.
 &nbsp;&nbsp;Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
 [Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
 
-
+## 🔸 Preventive Mindset
 
 ### ⚠️ Safety Usage of the Smart Devices Provided ⚠️
-&nbsp;&nbsp;The smart safety & health devices available on this repository, **are open hardware, meaning anyone can use them royalty-free**, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. 
+&nbsp;&nbsp; The smart safety & health devices available on this repository, **are open hardware, meaning anyone can use them royalty-free**, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks. 
 
 #### Open Hardware Devices
-&nbsp;&nbsp;To facilitate the deployment of open smart devices capable of measuring "electromagnetic activity" in the surrounding environment, indoors or outdoors, this repository includes the KiCad project files to expedite prototyping by DIY hobbyists and Makers. There's also the option to buy at a reduced, fair price on my [tindie.com store](tindie.com/stores/aeonlabs/) price starts at around 50 eur. To view a list of open hardware electronics, cost-free, and available for anyone to download and use on their projects, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
+&nbsp;&nbsp; To facilitate the deployment of open smart devices capable of measuring "electromagnetic activity" in the surrounding environment, indoors or outdoors, this repository includes the KiCad project files to expedite prototyping by DIY hobbyists and Makers. There's also the option to buy at a reduced, fair price on my [tindie.com store](tindie.com/stores/aeonlabs/) price starts at around 50 eur. To view a list of open hardware electronics, cost-free, and available for anyone to download and use on their projects, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
 
 To read more about the Safety Usage of the Smart Devices Provided on this repository [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)
 
-
 #### Commercial Health-related wearables, Gear and Clothing 
-&nbsp;&nbsp;On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it.
+&nbsp;&nbsp; On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it.
 
-<br>
 
-## Total Cost of this Project
+## 🔸Total Cost of this Project
 The total cost of this project to date is listed below:
 - Work hours dedicated to this project: >480 w.h <br>
   This includes research and study about Bio EM RF, building this repository, and other useless miscellaneous online tasks. <br>
