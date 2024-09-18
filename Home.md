@@ -45,6 +45,7 @@ The main purpose of this repository, here on GitHub, is to provide useful easy t
 - All types of cancer diagnosis
 - All types of neuromuscular illnesses such as sclerosis
 - all medical diagnoses related to the "5 senses" such as vision, hearing, touch, and taste
+- all types of sensory overload, interference and manipulation 
 
 ## 🔸The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
