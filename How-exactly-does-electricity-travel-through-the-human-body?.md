@@ -62,9 +62,16 @@ Electricity travels through the human body by following the path of least resist
    - **AC (Alternating Current)**: Causes muscles to contract and release repeatedly, which can lead to difficulty in letting go of a live electrical source.
    - **DC (Direct Current)**: Can cause a single, strong muscle contraction, potentially throwing the person away from the source.
 
+### 8. **Electro-Magentic Coronas** <sup> [1] </sup>
+**Exposure to Arc-Flash**: When the electric current flows through an air gap between two live conductors, there can be an unexpected sudden release of heat and light energy. This is known as arc-flash. Anyone who is directly exposed to arc-flash is at risk of getting skin burns. He or she may even lose eyesight.
 
+**Exposure to Arc-Blast**: The explosive burst of energy during an arc-flash is known as an arc-blast. During the blast, the current flows through the air rather than flowing through a conductor, further releasing thermal energy into the environment. Arc-blasts are so violent they can cause severe damage to the property and can severely injure those in proximity.
 
+**Exposure to excessive light and sound energies**: The enormous amount of light generated during an arc-flash releases dangerous ultraviolet frequencies that can cause temporary or permanent blindness if proper protection is not provided. The sound energy produced during the blast can reach 160 dB, which means it can exceed the sound of a plane taking off (150 dB). This can easily rupture one’s eardrums, resulting in permanent hearing loss.
 
+<br>
 
+### Sources
+[1] https://rrglobal.com/ae/media-centre/blogs/how-does-electric-current-travel-through-the-body#
 
 </div>
