@@ -32,7 +32,8 @@ Last update:18-09-2024
 
 ## 🔸Purpose of this Open Project
 The main purpose of this repository, here on GitHub, is to provide useful easy to understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usages to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
-- Skin-related illnesses
+- Skin-related illnesses*
+- Hair and beard "illnesses"
 - all illnesses related to the neurobiology of a person where it is included fields of psychology and psychiatry such as ...
   - "depression";
   - schizophrenia
@@ -43,7 +44,7 @@ The main purpose of this repository, here on GitHub, is to provide useful easy t
   - ...
 - All types of cancer diagnosis
 - All types of neuromuscular illnesses such as sclerosis
-- all related to the "5 senses" such as vision, hearing, touch, and taste
+- all medical diagnoses related to the "5 senses" such as vision, hearing, touch, and taste
 
 ## 🔸The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
