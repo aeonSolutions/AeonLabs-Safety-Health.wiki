@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 27-08-2024
+Last update: 22-09-2024
 </p>
 
 <div align="justify">
@@ -49,6 +49,10 @@ For this project, I built a gun that shoots out a narrow beam of ultrasonic audi
 
 **[Turning Sound Into a Laser](https://www.youtube.com/watch?v=aBdVfUnS-pM)**
 Using non-linear acoustics, I'm able to focus audible sound like a laser.  I go over some basic principles of operation, how I designed the circuit, and how you can build your own.
+
+**[wireless audio transfer using laser light](https://circuitdigest.com/electronic-circuits/wireless-audio-transfer-using-laser-light#:~:text=Transmitting%20Audio%20via%20Laser%20light,connected%20to%20a%20LASER%20diode.)** <br>
+
+In this article, we are going to discuss how to transfer audio through laser light. This is a fun little project and the concept is similar to what we see in fiber optics cable, we will use a laser light to send data from one point to another. To be particular, in this project here we are going to transfer our voice from one point to another by shining a laser light on a solar panel. This is made possible by Light Fidelity or ([Li-Fi](https://circuitdigest.com/tags/lifi)) in short, for those who are new Li-Fi is a technology in which data can be transferred using light, in our case we send our voice as data and using Laser as a light source.
 
 
 </div>
