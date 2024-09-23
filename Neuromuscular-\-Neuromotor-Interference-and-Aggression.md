@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 05-09-2024
+Last update: 23-09-2024
 </p>
 
 
