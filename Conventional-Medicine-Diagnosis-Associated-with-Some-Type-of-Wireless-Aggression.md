@@ -35,6 +35,7 @@ Last update: 23-09-2024
 #### Psychosis
 
 #### Alzheimer
+see Parkinson's  below.
 
 #### psoriasis
 
