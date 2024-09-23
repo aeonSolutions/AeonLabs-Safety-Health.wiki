@@ -34,14 +34,14 @@ Last update: 23-09-2024
 
 #### Psychosis
 
-#### Alzheimer
-see Parkinson's  below.
-
 #### psoriasis
 
 #### chilblains
 
 #### herpes
+
+### Alzheimer
+Much similar to Parkinson's below.
 
 ### Parkinson's
 Parkinson's conventional medical diagnosis is a result of a continued, uninterrupted, and prolonged period of time targeting the main neurosensory senses, in particular, [Auditory overload](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression); [Visual overload](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression), and [neuromuscular](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression) (touch) in more than one area\zone of the victim's body. During wireless aggressions, the victim is subject to hate speech and harassment (auditory overload) during the night and day. Plus, another type of aggression, one that causes sudden awakening and imbalances in sleep cycles and circadian rhythm cycles in particular during night night and also during periods of deep relaxation throughout the day. This aggression is so intense, to the point, the victim gives up on trying to recover due to physical and emotional fatigue.   
