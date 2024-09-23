@@ -32,7 +32,7 @@ Last update: 23-09-2024
 
 #### Schizophrenia
 
-### Psychosis
+#### Psychosis
 
 ### Psoriasis
 Skin type of reaction caused by some type of wireless aggression. In a continued and uninterrupted form. When the source of the aggression is turned OFF (man-made) or ceases to exist (Naturally occurring) this medical condition will heal fast. 
