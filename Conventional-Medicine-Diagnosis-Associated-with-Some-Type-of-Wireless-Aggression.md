@@ -34,6 +34,14 @@ Last update: 23-09-2024
 
 #### Psychosis
 
+#### Alzheimer
+
+#### psoriasis
+
+#### chilblains
+
+#### herpes
+
 ### Parkinson's
 Parkinson's conventional medical diagnosis is a result of a continued, uninterrupted, and prolonged period of time targeting the main neurosensory senses, in particular, Auditory; Visual, and neuromuscular (touch) in more than one area\zone of the victim's body being targeted. During wireless aggressions, the victim is subject to hate speech and harassment (auditory overload) during the night and day. Plus, another type of aggression, one that causes sudden awakening and imbalances in sleep cycles and circadian rhythm cycles in particular during night night and also during periods of deep relaxation throughout the day. This aggression is so intense, to the point, the victim gives up on trying to recover due to physical and emotional fatigue.   
 
@@ -48,14 +56,6 @@ Complementary therapies that assist during treatment and cure:
 - Hot Water Springs
 - Hiking in a mountain
 - Ocean water and Beach
-
-#### Alzheimer
-
-#### psoriasis
-
-#### chilblains
-
-#### herpes
 
 ### Lhermitte’s
 Electric shock sensations are mostly associated with Lhermitte’s. It occurs because the immune system attacks the nerve fibers and destroys myelin, which slows down signals that travel between nerves. You might feel it when you flex your neck. Lhermitte’s is not life-threatening but feels inconvenient.
