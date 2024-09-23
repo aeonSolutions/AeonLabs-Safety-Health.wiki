@@ -35,13 +35,16 @@ Last update: 23-09-2024
 #### Psychosis
 
 ### Psoriasis
-Skin type of reaction caused by some type of wireless aggression. In a continued and uninterrupted form. When the source of the aggression is turned OFF (man-made) or ceases to exist (Naturally occurring) this medical condition will heal fast. 
+Skin type of reaction caused by some type of wireless aggression, in a continued and uninterrupted form. When the source of the aggression is turned OFF (man-made) or ceases to exist (Naturally occurring) this medical condition will heal fast. 
 
 ### Chilblains
-Below the skin type of damage caused by some type of wireless aggression. In a continued and uninterrupted form. When the source of the aggression is turned OFF (man-made) or ceases to exist (Naturally occurring) this medical condition will heal fast. 
+Below the skin type of damage caused by some type of wireless aggression, in a continued and uninterrupted form. When the source of the aggression is turned OFF (man-made) or ceases to exist (Naturally occurring) this medical condition will heal fast. 
+
+### Cutaneous Eruptions
+A type of wireless aggression in a continued and uninterrupted form. When the source of the aggression is turned OFF (man-made) or ceases to exist (Naturally occurring) this medical condition will heal fast. 
 
 ### Herpes
-A cutaneous eruption type of wireless aggression. In a continued and uninterrupted form. When the source of the aggression is turned OFF (man-made) or ceases to exist (Naturally occurring) this medical condition will heal fast. 
+A cutaneous eruption type of wireless aggression, in a continued and uninterrupted form. When the source of the aggression is turned OFF (man-made) or ceases to exist (Naturally occurring) this medical condition will heal fast. 
 
 ### Alzheimer
 Much similar to Parkinson's below.
