@@ -59,8 +59,10 @@ Depending on the duration and repetition of the aggression, this type of wireles
 ## Medical Exams
 This type of aggression is known to alter medical exam results (western medicine) towards a particular known "medical condition & diagnostic". <br>
 For instance:
-- diabetes
+- diabetes (more than one area\zone in the victim's body is being targeted)
 - ..
+
+For a list of conventional medical diagnoses [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Conventional-Medicine-Diagnosis-Associated-with-Some-Type-of-Wireless-Aggression).
 
 This means any examination requires previous verification and identification of any ongoing wireless aggression and interference to the patient body, regardless of the nature of the aggression. Click next to read about the [types of wireless aggresions](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression#biological-effects-and-harmful-effects-1). 
 
