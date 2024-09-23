@@ -47,4 +47,8 @@ Last update: 18-09-2024
 #### Lhermitte’s
 Electric shock sensations are mostly associated with Lhermitte’s. It occurs because the immune system attacks the nerve fibers and destroys myelin, which slows down signals that travel between nerves. You might feel it when you flex your neck. Lhermitte’s is not life-threatening but feels inconvenient.
 
+### Stone Man decease
+A medical diagnosis with root cause in a severe and extreme type of wireless neuromuscular aggression in a continued and uninterrupted way. <br>
+Read more about this medical diagnosis: <br>
+[The Stone Man disease: fibrodysplasia ossificans progressiva: imaging revisited](www.ncbi.nlm.nih.gov/pmc/articles/PMC4543882/)
 </div>
