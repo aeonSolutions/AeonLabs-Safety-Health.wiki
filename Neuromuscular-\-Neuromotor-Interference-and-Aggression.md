@@ -21,14 +21,14 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 23-09-2024
+Last update: 24-09-2024
 </p>
 
 
 <div align="justify">
 A wireless, at a distance, electromagnetic attack can be as serious and harmful to the health of a person and victim as simple instantaneous crackling sounds, heard and understood as something insignificant to the health of the human being.
 
-Localized muscle interference, at a distance and wirelessly has the capability to interact with a particular muscle in the victim's body causing some type of muscle reaction (contraction/relaxation). go to the section "[Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)" to learn more about "Neuromuscular \ Neuromotor Interference and Aggressions".
+Localized muscle interference, at a distance and wirelessly has the capability to interact with a particular muscle in the victim's body causing some type of muscle reaction (contraction/relaxation). To learn more about this type of wireless attack, about "Neuromuscular \ Neuromotor Interference and Aggressions" go to the section "[Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)".
 
 <p align="center">
   <a href="https://github.com/aeonSolutions/AeonLabs-Safety-Health/blob/main/media/extreme_muscle_tension_hand.jpg">
