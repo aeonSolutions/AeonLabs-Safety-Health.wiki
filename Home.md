@@ -82,6 +82,8 @@ The digital picture below depicts how the "new" wireless aggressions happen near
 - [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
 - [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
+## 🔸 Earth's Natural Wireless Aggressions
+Solar Activity, Kp 
 
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
 &nbsp;&nbsp;The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity, capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
