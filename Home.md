@@ -82,7 +82,7 @@ The digital picture below depicts how the "new" wireless aggressions happen near
 - [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
 - [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
-## 🔸 Earth's Natural Wireless Aggressions
+## 🔸 How Can Earth's Natural Wireless Aggressions be Detected
 Solar Activity, Kp 
 
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
