@@ -25,19 +25,19 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update:18-09-2024
+Last update:26-09-2024
 </p>
 
 <div align="justify">
 
 ## 🔸Purpose of this Open Project
-&nbsp;&nbsp; The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is in the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
+&nbsp;&nbsp; The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
 
 &nbsp;&nbsp; Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
 
 ***Read the "How to Proceed" section below to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist***. To continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Home/_edit#how-to-proceed-in-the-case-of-an-aggression).  
 
-&nbsp;&nbsp; This repository is intended and provides useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
+&nbsp;&nbsp; This repository is intended and provide useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being. With a special focus on the following conventional medical diagnostics:
 - Skin-related illnesses* such as psoriasis, chilblains, herpes
 - Hair and beard "illnesses" such as "gray hair", and hair loss
 - all illnesses related to the neurobiology of a person where it is included the fields of psychology and psychiatry such as "Depression", Schizophrenia, Psychosis, Parkinson's, Alzheimer
@@ -45,7 +45,7 @@ Last update:18-09-2024
 - All types of [neuromuscular illnesses](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression) such as sclerosis
 - All medical diagnoses related to the "5 senses" such as vision, hearing, touch, and taste
 - All types of [sensory overload, interference, and manipulation](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression) 
-  - A.D.H.D. a sensory overload type of wireless aggression in a continued manner
+  - A.D.H.D. is a sensory overload type of wireless aggression in a continued manner
   - [Sleep unbalances and disorders](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Tinnitus-and-Insomnias)
   - Circadian Rhtyms unbalances and disorders
 
@@ -57,7 +57,7 @@ Last update:18-09-2024
 &nbsp;&nbsp; Simply, because the victim is not capable of turning off the devices that attack him/her repetitively and recurrently. All because the victim does not have a device capable of detecting and monitoring this type of invisible and wireless aggression. And as if it weren't enough, it's a mandatory condition, to have some daily record, a #LogBook, a #history of occurrences of this type of aggression, capable of serving as evidence, preferably one that can be used in "real-time" and remotely by authorities and law enforcement. 
 
 #### Quantum Electrodynamics
-&nbsp;&nbsp;Quantum Electrodynamics (QED) is defined as the most successful quantum field theory, particularly applied to simple atoms, enabling highly accurate theoretical predictions and precise experimental measurements in the field of precision physics.<sub> AI-generated definition based on: [Physics Reports, 2005](https://www.sciencedirect.com/science/article/pii/S0370157305003637) </sub> <br>
+&nbsp;&nbsp; Quantum Electrodynamics (QED) is defined as the most successful quantum field theory, particularly applied to simple atoms, enabling highly accurate theoretical predictions and precise experimental measurements in the field of precision physics.<sub> AI-generated definition based on: [Physics Reports, 2005](https://www.sciencedirect.com/science/article/pii/S0370157305003637) </sub> <br>
 
 The digital picture below depicts how the "new" wireless aggressions happen near a person's body.
 
@@ -86,15 +86,15 @@ The digital picture below depicts how the "new" wireless aggressions happen near
 Solar Activity, Kp 
 
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
-&nbsp;&nbsp;The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity, capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
+&nbsp;&nbsp; The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity, capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
 
 *Wireless aggression* defines an act of aggression at a distance, most of the time invisible to the human eye,  that is able to cause some kind and type of biological damage to one's health.  These aggressions can occur naturally, without human action, the result of Nature's natural activity, this means there's no human intent to cause harm or crime, or it can be planned and executed with criminous intent and to cause harm and even death.    
 
-&nbsp;&nbsp;This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
+&nbsp;&nbsp; This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
 [continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
 
 #### Known Devices and Gadgets
-&nbsp;&nbsp;List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
+&nbsp;&nbsp; List of known devices and gadgets known to be used to cause physical harm. [Click here to open](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/List-of-known-devices-and-gadgets-known-to-be-used-to-cause-physical-harm)
 
 Also, make sure to read the discussions. Link below.
 
@@ -106,7 +106,7 @@ Also, make sure to read the discussions. Link below.
 </div>
 
 #### Digital Twins & Software to Model EM Radiation
-&nbsp;&nbsp;Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
+&nbsp;&nbsp; Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed... <br>
 [Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
 
 ## 🔸 Preventive Mindset
@@ -150,7 +150,7 @@ in return were given support and assistance on all things wireless related to ab
 <br>
 
 ## 🔸 When Someone is Involved in Some Kind of Aggression at a Distance
-&nbsp;&nbsp;Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that it is even harder to detect it.  
+&nbsp;&nbsp; Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that it is even harder to detect it.  
 
 Wireless invisible aggressions' main target is the neurobiology in a person's body. The fast and easier targets are the sensing ability, for instance, listening \ hearing, seeing, feeling touching, and smelling.  The wireless aggressions that mimic natural patterns, frequencies, vibrations, and radiation are the ones used to deceive and steal someone. For instance, natural nature sounds such as water in a river, artificial sun rays from a hot summer day, and many more. 
 
@@ -170,10 +170,10 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 &nbsp;&nbsp; If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository ([read more here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/The-minimum-requirement-of-having-a-data-repository) ). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
 
 ⚠️ **Only after you have the data measurements is advised to go to a conventional medical doctor/medicine.** On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [ click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health‐related-wearables,-Gear-and-Clothing) to open it. <br>
-⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** <br>
+⚠️ **In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you** and also for automated systems and algorithms to detected and take action. When publishing a photo, [make sure to label it](https://en.wikipedia.org/wiki/Labeled_data) to highlight affected areas or spots where the aggression and damage occurred. <br>
 
 ### What to do and react in case of a wireless aggression
-&nbsp;&nbsp;When the wireless aggression is electromagnetic in nature, there's the tendency to be still and not move. This reaction is one of fear and ignorance and it will cause more harm than good. It is important to react immediately and move to a different location, preferably one where the power and intensity of the radiation are much lower or absent...
+&nbsp;&nbsp; When the wireless aggression is electromagnetic in nature, there's the tendency to be still and not move. This reaction is one of fear and ignorance and it will cause more harm than good. It is important to react immediately and move to a different location, preferably one where the power and intensity of the radiation are much lower or absent...
 
 [Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
 
@@ -181,7 +181,7 @@ In a simplistic way, whenever someone denies or refuses to talk about any type o
 <br>
 
 ## 🔸 Where to Complaint, Where & How to Report
-&nbsp;&nbsp;Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complain to the local police, simply because they are not trained and prepared to receive this type of "bio-terrorism" complaint. When possible **ALWAYS** use the online complaint forms.  
+&nbsp;&nbsp; Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complain to the local police, simply because they are not trained and prepared to receive this type of "bio-terrorism" complaint. When possible **ALWAYS** use the online complaint forms.  
 
 To continue reading, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Where-to-Complaint,-Where-&-How-to-Report).
 
