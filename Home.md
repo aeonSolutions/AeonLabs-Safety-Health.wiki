@@ -27,7 +27,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update:26-09-2024
+Last update:29-09-2024
 </p>
 
 <div align="justify">
@@ -85,7 +85,10 @@ The digital picture below depicts how the "new" wireless aggressions happen near
 - [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
 ## 🔸 How Can Earth's Natural Wireless Aggressions be Detected
-Solar Activity, Kp 
+On the 1st and 2nd of September 1859, one of the largest geomagnetic storms (as recorded by ground-based [magnetometers](https://en.m.wikipedia.org/wiki/Magnetometer)) occurred.[[6]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-6) Estimates of the storm strength ([Dst](https://en.m.wikipedia.org/wiki/Disturbance_storm_time_index)) range from −0.80 to −1.75 [μT](https://en.m.wikipedia.org/wiki/Microtesla).[[7]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-7). The geomagnetic storm was associated with a very bright [solar flare](https://en.m.wikipedia.org/wiki/Solar_flare) on 1 September 1859. It was observed and recorded independently by British astronomers [Richard Carrington](https://en.m.wikipedia.org/wiki/Richard_Christopher_Carrington) and [Richard Hodgson](https://en.m.wikipedia.org/wiki/Richard_Hodgson_(publisher))—the first records of a solar flare. A geomagnetic storm of this magnitude occurring today has the potential to cause widespread electrical disruptions, [blackouts](https://en.m.wikipedia.org/wiki/Power_outage) and damage due to extended cuts of the [electrical power grid](https://en.m.wikipedia.org/wiki/Electrical_power_grid).[[3]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-Lloyds-AER-2013-NA-risk-3)[[4]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-4)[[5]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-Phillips-2014-07-23-supstrm-5) <br>
+
+The K-scale is a quasi-logarithmic scale derived from the maximum fluctuation R (in units of [nano](https://en.wikipedia.org/wiki/Nano-)[teslas](https://en.wikipedia.org/wiki/Tesla_(unit)), nT) in the horizontal component of [Earth's magnetic field](https://en.wikipedia.org/wiki/Earth%27s_magnetic_field) observed on a magnetometer relative to a quiet day during a three-hour interval. The conversion table from maximum fluctuation to K-index varies from observatory to observatory in such a way that the historical rate of occurrence of certain levels of K are about the same at all observatories. The official planetary Kp-index is derived by calculating a weighted average of K-indices from a network of 13 geomagnetic observatories at mid-latitude locations. Continue reading about the [K-Index on Wikipedia](https://en.wikipedia.org/wiki/K-index). 
+
 
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
 &nbsp;&nbsp; The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity, capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
