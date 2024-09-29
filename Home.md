@@ -93,6 +93,8 @@ The K-scale is a quasi-logarithmic scale derived from the maximum fluctuation R 
 To view the current planetary K<ub>p</sub> Index go to the National Oceanic and Atmospheric Administration (NOOA) website (updated every 3h)<br>
 https://www.swpc.noaa.gov/products/planetary-k-index
 
+To learn what the number in the K<sub>p</sub> Index means go [here](https://www.spaceweatherlive.com/en/help/the-kp-index.html).
+
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
 &nbsp;&nbsp; The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity as being capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
 
