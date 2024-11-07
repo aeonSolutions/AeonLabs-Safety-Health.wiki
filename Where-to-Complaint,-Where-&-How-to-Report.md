@@ -50,12 +50,13 @@ Stay safe.
 
 ### Portugal 
 If you are a Portuguese citizen, only on the [Portuguese army website](https://canaldadenuncia.exercito.pt/?nav=pBeIW7qH) is possible to raise a complaint about "Bio-Terrorism". It is an early development platform that lacks many important features. 
+There's also "[Policia Judiciaria](http://www.pj.pt)," particularly the "[counter-terrorism unit](https://www.policiajudiciaria.pt/unct/)." However, they do not have an online platform with a "history of records of complaints" suitable for this type of bio-terrorism, so my best advice is to use the one from the Portuguese Army.  
 
 ### Belgium
 If you have been confronted with a terrorist attack abroad, you will find information on the Belgium [website](http://www.attentatsetranger.be/) and also https://victimes.cfwb.be/vous-etes-victime-de/acte-terroriste/
 
 ### Report Cybercrime
-If you have fallen victim to cybercrime, click on the Europol link below to be redirected to the reporting website of your country. 
+If you have been a victim of cybercrime, click on the Europol link below to be redirected to your country's reporting website. 
 
 https://www.europol.europa.eu/report-a-crime/report-cybercrime-online
 
