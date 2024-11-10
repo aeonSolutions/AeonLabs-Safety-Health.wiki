@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 08-08-2024
+Last update: 10-11-2024
 </p>
 
 <div align="justify">
@@ -67,6 +67,22 @@ What happens when the detector is the body of a person or animal?
    </a> <br>
  View on YouTube the videos by the Plasma Channel 
 </p>
+
+
+### [Benn Jordan](https://www.youtube.com/@BennJordan) channel on Youtube
+
+
+<div align="center">
+
+<a href="https://www.youtube.com/watch?v=zy_ctHNLan8">"The Controversial Sound Only 2% Of People Hear"</a>
+
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=zy_ctHNLan8" target="_blank">
+    <img width="30%" src="http://img.youtube.com/vi/zy_ctHNLan8/mqdefault.jpg" alt="Watch the video"  border="1" />
+  </a>
+ <br>
+ View on YouTube the video 
+
+</div>
 
 
 </div>
