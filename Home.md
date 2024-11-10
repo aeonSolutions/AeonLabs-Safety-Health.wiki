@@ -27,13 +27,13 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update:29-09-2024
+Last update:10-11-2024
 </p>
 
 <div align="justify">
 
 ## 🔸Purpose of this Open Project
-&nbsp;&nbsp; The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists on all Complementary Medicines. 
+&nbsp;&nbsp; The main purpose of this repository, here on GitHub, is to provide useful easy to easy-to-understand information about wireless aggressions that are the root cause of many illnesses treated by conventional medicines, some with success with complete healing, others with total failure and death. The reason for that is the root cause of the illness, regardless of whether being a gadget, device, or any other, in particular when it continues to target and hit the victim for a prolonged period of time, repeating the physical damage it causes to the human body, adding to the illness diagnosed by Medical Doctors, Physicians, and Nurses. The same applies to therapists in all complementary medicine. 
 
 &nbsp;&nbsp; Another very important key characteristic of these types of wireless aggression is they are invisible and so small, targeting and causing damage at a lower dimension where the celular dimension exists, at the molecular and atomic levels and dimensions. The aggression itself is invisible and so is the biological damage it causes. This poses an even greater concern when one starts to talk about human longevity with good health.  
 
@@ -135,11 +135,11 @@ To read more about the Safety Usage of the Smart Devices Provided on this reposi
 
 ## 🔸Total Cost of this Project
 The current total cost of this project, to date, is listed below:
-- Work hours dedicated to this project: >500 w.h <br>
+- Work hours dedicated to this project: >510 w.h <br>
   This includes research and study about Bio EM RF, building this repository, and other useless miscellaneous online tasks. <br>
   hardware electronics assembly and testing, several times.
 - Electronic components  >500 eur
-- Other materials ~440 eur
+- Other materials ~490 eur
 
 <p align="center">
     <a href="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/become_a_sponsor/aeonlabs-github-sponsorship-agreement.docx">
