@@ -21,10 +21,12 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 04-08-2024
+Last update: 10-11-2024
 </p>
 
 <div align="justify">
+
+### Belgium 
 
 - [Federal Public Service (FPS) Health, Food Chain Safety and Environment](https://www.health.belgium.be/en) <br>
 
@@ -42,7 +44,11 @@ You're curious about the world? Then this is the place for you. Here you'll be a
 - [USA's National Library of Medicine](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6496334/)
 - [NASA's Introduction to the Electromagnetic Spectrum](https://science.nasa.gov/ems/01_intro/)
 
-# 
+### Portugal
+- [Autoridade Nacional de Telecomunicacoes (ANACOM)](https://www.anacom.pt/render.jsp?categoryId=347117)
+
+
+### Other Useful websites and links  
 
 -[Sound from ultrasound](https://en.wikipedia.org/wiki/Sound_from_ultrasound) (Wikipedia)
 
