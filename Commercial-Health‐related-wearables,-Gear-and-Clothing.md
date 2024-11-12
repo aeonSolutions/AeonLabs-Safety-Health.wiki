@@ -21,7 +21,7 @@
 <p align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health-Related-Wearables?_x_tr_sl=auto&_x_tr_tl=sv&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 11-09-2024
+Last update: 12-11-2024
 </p>
 
 <div align="justify">
