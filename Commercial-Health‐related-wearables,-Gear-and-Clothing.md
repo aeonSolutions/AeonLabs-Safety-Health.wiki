@@ -60,14 +60,27 @@ Any polar winter, impermeable jacket is capable of providing good protection aga
 
 <br>
 
+### Wireless Lightning Detector
+A Wireless Lightning Detector is useful for detecting electric and magnetic fields near a person's body. 
+
+<div align="center">
+  <a href="https://s.click.aliexpress.com/e/_DkBk8EZ" target="_blank">
+    <img height="150" src=http://ae01.alicdn.com/kf/S095c6d764e7544f29e2ba8a3509c4522g.jpg_80x80.jpg" />
+  </a> <br>
+  Click to buy one on AliExpress
+</div>
+
+<br>
+
 ### Electromagnetic Field Detector
 <sup> [Buy one here](https://s.click.aliexpress.com/e/_DC66von) </sup> <br>
-An Electromagnetic Field (EMF) Detector is useful to measure electric fields and magnetic fields near a person's body. 
+An electromagnetic field (EMF) detector is useful for measuring electric and magnetic fields near a person's body. 
 
 <div align="center">
   <a href="https://s.click.aliexpress.com/e/_DC66von" target="_blank">
      <img height="150" src=http://ae01.alicdn.com/kf/Sdb6433842fc848b89c37392c95f5764ay.jpg_80x80.jpg" />
-  </a>
+  </a> <br>
+  Click to buy one on AliExpress
 </div>
 
 For the past year, I've been using the  K7 EMF Meter sold on AliExpress (see Photo above). To take measurements build a table like the one below to note measurements in a particular area of a person's body. Making static measurements, with the EMF detector is well documented on the internet, however, some types of wireless aggressions change in both location and time, in milliseconds and even less, this means to be detected one needs to move the EMF detector from one place to another, short distance of 50mm or less, in a repetitive movement. The digital picture below depicts how the "new" wireless aggressions happen near a person's body.
