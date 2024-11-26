@@ -70,6 +70,11 @@ The digital picture below depicts how the "new" wireless aggressions happen near
   <sup> <b>The "new" digital pictures of an Aura show how the new wireless aggressions happen near a person's body<b> </sup>
 </div>
 
+## 🔸Definition of a Wireless Aggression
+&nbsp;&nbsp; The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity as being capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
+
+*Wireless aggression* defines an act of aggression at a distance, most of the time invisible to the human eye,  that is able to cause some kind and type of biological damage to one's health.  These aggressions can occur naturally, without human action, the result of Nature's natural activity, this means there's no human intent to cause harm or crime, or it can be planned and executed with criminous intent and to cause harm and even death.   
+
 ## 🔸Energy, Frequency & Vibration
 
 - [Electricity & Magnetism](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Electricity-&-Magnetism)
@@ -98,10 +103,6 @@ https://www.swpc.noaa.gov/products/planetary-k-index
 To learn what the number in the K<sub>p</sub> Index means go [here](https://www.spaceweatherlive.com/en/help/the-kp-index.html).
 
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
-&nbsp;&nbsp; The definition of *wireless* in this repository goes beyond WIFI and internet communications without the need for wires. Instead, it defines all electromagnetic and photonic activity as being capable of moving from one place to another regardless of medium, for instance, water, air in the atmosphere, and any other material. This type of *wireless activity* exists naturally in the surrounding environment, part of nature on planet Earth, or it can be artificially produced by humans. 
-
-*Wireless aggression* defines an act of aggression at a distance, most of the time invisible to the human eye,  that is able to cause some kind and type of biological damage to one's health.  These aggressions can occur naturally, without human action, the result of Nature's natural activity, this means there's no human intent to cause harm or crime, or it can be planned and executed with criminous intent and to cause harm and even death.    
-
 &nbsp;&nbsp; This is an extensive and time-consuming subject that requires an understanding of key concepts from a multitude of areas of knowledge, from classical physics to electrical engineering, photonics, computer sciences, quantum physics, and even conventional and non-conventional medicines. On the link below is a short summarized description of many types of wireless aggressions possible... <br>
 [continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/How-can-directed-energy-weapons,-such-as-microwaves-and-lasers,-be-detected).
 
