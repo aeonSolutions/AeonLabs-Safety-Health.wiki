@@ -39,7 +39,9 @@ Last update:10-11-2024
 
 ***Read the "How to Proceed" section below to learn how to proceed before calling the emergency number 122 (EU) \ 911(USA), before going to a Medical Doctor or Therapist***. To continue reading [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Home/_edit#how-to-proceed-in-the-case-of-an-aggression).  
 
-&nbsp;&nbsp; This repository is intended and provide useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being, for instance, attacking with some type electromagnetic coronal detonation with intent to produce faint light or even sound noise and effects. With a special focus on the following conventional medical diagnostics:
+&nbsp;&nbsp; This repository is intended to provide useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being, for instance, attacking with some type electromagnetic coronal detonation with intent to produce faint light or even sound noise and effects to scare or threaten someone. 
+
+&nbsp;&nbsp; This repository focuses on the following conventional medical diagnostics:
 - Skin-related illnesses* such as psoriasis, chilblains, herpes
 - Hair and beard "illnesses" such as "gray hair", and hair loss
 - all illnesses related to the neurobiology of a person where it is included the fields of psychology and psychiatry such as "Depression", Schizophrenia, Psychosis, Parkinson's, Alzheimer
